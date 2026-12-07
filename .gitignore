@@ -1,0 +1,20 @@
+# Downloaded source data
+/data/raw/
+
+# Python environments and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
