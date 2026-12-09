@@ -22,7 +22,7 @@ Loconomy는 서울의 주거 시장과 상업 시장 데이터를 연결해 지�
 
 - 서울 전체의 아파트·오피스텔·연립 및 다세대와 개별 상권·업종을 분석합니다. 행정동을 공통 결합 단위로 사용합니다.
 - 2021~2025년과 2026년 최신 가용 자료를 수집 대상으로 삼습니다. 분기별로 분석하고 지역 가격과 쇠퇴 위험은 향후 1~4분기를 예측합니다.
-- 핵심 기능 33개를 포함합니다. 회원가입 없이 지도에서 시작해 상세 분석과 최대 3개 대상 비교를 이용합니다.
+- 핵심 기능 33개를 포함합니다. 회원가입 없이 지도에서 시작해 상세 분석과 동일 유형 최대 3개 대상 비교를 이용합니다.
 
 ### 개발 전 문서
 
@@ -32,6 +32,8 @@ Loconomy는 서울의 주거 시장과 상업 시장 데이터를 연결해 지�
 | [MVP 범위](docs/planning/mvp-scope.md) | [머신러닝 설계](docs/design/ml-design.md) |
 | [기능 요구사항](docs/planning/functional-requirements.md) | [UI/UX 설계](docs/design/ui-ux-design.md) |
 | [완료 및 검수 기준](docs/planning/acceptance-criteria.md) | [기술 스택과 로컬 개발 전략](docs/design/tech-stack.md) · [데이터 출처와 공개 시점](docs/DATA_SOURCES.md) |
+
+- 아키텍처 초안 — [시스템 아키텍처](docs/architecture/system-architecture.md) · [데이터 흐름](docs/architecture/data-flow.md) · [모듈 경계](docs/architecture/module-boundaries.md) · [의사결정 기록](docs/architecture/decision-log.md)
 
 ```mermaid
 flowchart TD
@@ -203,7 +205,7 @@ flowchart TD
 | 영역 | 설계 방향 |
 | --- | --- |
 | 프런트엔드 | Next.js App Router, React, TypeScript, Tailwind CSS, shadcn/ui |
-| 지도·차트 | MapLibre GL JS, react-map-gl, GeoJSON, Apache ECharts. 배경 지도·지오코딩 공급자는 검토 중 |
+| 지도·차트 | MapLibre GL JS, react-map-gl, 버전별 정적 행정 경계 GeoJSON, FastAPI 동적 지표, Apache ECharts. 배경 지도·지오코딩 공급자는 검토 중 |
 | 백엔드 | Python, FastAPI, Pydantic, REST API + OpenAPI |
 | 저장·접근 | PostgreSQL + PostGIS, SQLAlchemy, GeoAlchemy2, Psycopg 3, Alembic |
 | 데이터·ML | Python 모듈형 ETL, Parquet/GeoParquet, Pandera, scikit-learn, MLflow, SHAP |
@@ -224,18 +226,28 @@ flowchart LR
 
 ## 8. 개발 로드맵
 
-기술 스택을 바탕으로 시스템 아키텍처에서 모듈 경계, 데이터 흐름과 API·DB 계약을 구체화합니다. 이후 로컬에서 기능을 통합하고 실측한 뒤 배포 환경을 선정합니다.
+| Project Phase | 작업 영역 |
+| --- | --- |
+| 01 | 서비스 기획 및 MVP 정의 |
+| 02 | 기술 스택 선정 |
+| 03 | 시스템 아키텍처 설계 |
+| 04 | 상세 설계 |
+| 05 | 개발 환경 구축 |
+| 06 | 데이터 수집 및 EDA |
+| 07 | 머신러닝 개발 및 검증 |
+| 08 | 백엔드 개발 |
+| 09 | 프런트엔드 개발 |
+| 10 | 통합 테스트 및 배포 검토 |
 
-| Phase | 목표 | 완료 기준 |
+Project Phase 06~09는 마일스톤별로 반복하는 작업 영역입니다. 공식 데이터에서 ETL·PostGIS·ML·FastAPI·Next.js/MapLibre까지 최소 범위를 먼저 연결합니다.
+
+| Milestone | 버전 | 범위 |
 | --- | --- | --- |
-| 0 | 데이터 타당성 | 라이선스·스키마·샘플 결합 검증 |
-| 1 | Data Engineering | 재현 가능한 통합 데이터셋 |
-| 2 | EDA & Research | 가설별 검증 결과 및 한계 기록 |
-| 3 | ML | 기준 모델과 후보 모델 학습 |
-| 4 | Evaluation | Ablation, 시간·공간 검증, 오류 분석 |
-| 5 | Web | 지도 탐색, 주거·상권·교차 분석 및 비교 기능 |
-| 6 | MLOps | 갱신·검증·재학습 자동화 |
-| 7 | LLM | 근거 기반 자연어 질의 및 지역 비교 |
+| 01 · Core Vertical Slice | v0.1 Preview | 서울 전체 아파트 매매와 핵심 업종 3~5개를 연결해 지도·상세·교차 분석을 검증합니다. |
+| 02 · Domain Expansion | v0.5 Preview | 오피스텔·연립/다세대·전월세, 추가 업종·피처, 시장 유형과 시차 분석을 확장합니다. |
+| 03 · MVP Completion | v1.0 | 비교·목적별 지표를 완성하고 33개 기능과 필수 데이터·모델 범위를 로컬에서 검수합니다. |
+
+머신러닝 내부 작업 순서는 **ML Stage**, 프로젝트 단계는 **Project Phase**, 서비스 통합 단위는 **Milestone**으로 표기합니다. 식별자는 작업 `TASK-XXX`, 아키텍처 결정 `ADR-XXX`, 기능 요구사항 `R-XX`·`C-XX`·`X-XX`·`M-XX`·`D-XX`, 머신러닝 과제 `ML-01`~`ML-03`, 분석 과제 `AN-01`을 사용합니다. [마일스톤과 Preview 정책](docs/planning/mvp-scope.md#개발-마일스톤) · [기능별 일정](docs/planning/functional-requirements.md)
 
 ## 9. 모노레포 구조 초안
 
@@ -261,4 +273,4 @@ loconomy/
 
 ## 10. 차별화 목표 및 현재 상태
 
-MVP 범위, 개발 전 요구사항과 기술 스택 초안을 문서화했고 아파트 매매와 커피·음료 업종으로 서울 전체의 일부 결합 가능성을 확인했습니다. MVP 전체 데이터 커버리지와 모델 성능은 검증 대상입니다. 시스템 아키텍처와 API·DB 설계의 세부 결정은 [MVP 범위](docs/planning/mvp-scope.md#후속-결정)에 정리했습니다.
+현재 **Project Phase 03 — 시스템 아키텍처 설계**입니다. 오너가 승인한 TASK-001-R1 정책을 문서에 반영했으며 단계 종료는 오너 검토 후 확정합니다. 서울 아파트 매매와 커피·음료 업종의 과거 데이터 결합은 일부 검증했습니다. 전체 데이터 확보 범위, 시점 검증 및 모델 성능은 후속 검증 대상입니다. v1.0은 로컬에서 판정하고 배포 환경은 전체 서비스 완성과 실측 이후 선정합니다. [의사결정 기록](docs/architecture/decision-log.md)
