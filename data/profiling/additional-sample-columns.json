@@ -1,0 +1,6988 @@
+[
+  {
+    "file": "commercial-change-area-2021q1.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "STDR_YYQU_CD",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_CD",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TRDAR_CD_NM",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TRDAR_CHNGE_IX",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "TRDAR_CHNGE_IX_NM",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "OPR_SALE_MT_AVRG",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "CLS_SALE_MT_AVRG",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SU_OPR_SALE_MT_AVRG",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "SU_CLS_SALE_MT_AVRG",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "commercial-change-area-2024q1.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "STDR_YYQU_CD",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_CD",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TRDAR_CD_NM",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TRDAR_CHNGE_IX",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "TRDAR_CHNGE_IX_NM",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "OPR_SALE_MT_AVRG",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "CLS_SALE_MT_AVRG",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "SU_OPR_SALE_MT_AVRG",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "SU_CLS_SALE_MT_AVRG",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "commercial-change-area-2025q4.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "STDR_YYQU_CD",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_CD",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TRDAR_CD_NM",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TRDAR_CHNGE_IX",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "TRDAR_CHNGE_IX_NM",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "OPR_SALE_MT_AVRG",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "CLS_SALE_MT_AVRG",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SU_OPR_SALE_MT_AVRG",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "SU_CLS_SALE_MT_AVRG",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "commercial-change-area-2026q2.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "STDR_YYQU_CD",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_CD",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TRDAR_CD_NM",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TRDAR_CHNGE_IX",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "TRDAR_CHNGE_IX_NM",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "OPR_SALE_MT_AVRG",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "CLS_SALE_MT_AVRG",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "SU_OPR_SALE_MT_AVRG",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "SU_CLS_SALE_MT_AVRG",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "commercial-change-dong-sample.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "STDR_YYQU_CD",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "ADSTRD_CD",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "ADSTRD_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "TRDAR_CHNGE_IX",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "TRDAR_CHNGE_IX_NM",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "OPR_SALE_MT_AVRG",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "CLS_SALE_MT_AVRG",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "SU_OPR_SALE_MT_AVRG",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "SU_CLS_SALE_MT_AVRG",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-base-rate-2021.json",
+    "rows": 3,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE1",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_NAME1",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE2",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME2",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE3",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME3",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE4",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME4",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "WGT",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "TIME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "DATA_VALUE",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-base-rate-2024.json",
+    "rows": 3,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE1",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_NAME1",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE2",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME2",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE3",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME3",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE4",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME4",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "WGT",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "TIME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "DATA_VALUE",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-base-rate-2025.json",
+    "rows": 3,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE1",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_NAME1",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE2",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME2",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE3",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME3",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE4",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME4",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "WGT",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "TIME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "DATA_VALUE",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-base-rate-2026.json",
+    "rows": 2,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE1",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_NAME1",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE2",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME2",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE3",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME3",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE4",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME4",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "WGT",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "TIME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "DATA_VALUE",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-ccsi-2026.json",
+    "rows": 2,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE1",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_NAME1",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE2",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_NAME2",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE3",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME3",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE4",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME4",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "WGT",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "TIME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "DATA_VALUE",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-codebook-121Y002.json",
+    "rows": 10,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_CODE",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_NAME",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "ITEM_NAME",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "P_ITEM_CODE",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "P_ITEM_NAME",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "CYCLE",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "START_TIME",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "END_TIME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "DATA_CNT",
+        "position": 12,
+        "pandas_dtype": "int64",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "WEIGHT",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-codebook-121Y006.json",
+    "rows": 10,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_CODE",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_NAME",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "ITEM_NAME",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "P_ITEM_CODE",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "P_ITEM_NAME",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "CYCLE",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "START_TIME",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "END_TIME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "DATA_CNT",
+        "position": 12,
+        "pandas_dtype": "int64",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "WEIGHT",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-codebook-511Y002.json",
+    "rows": 10,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_CODE",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_NAME",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 10
+      },
+      {
+        "name": "ITEM_NAME",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 10
+      },
+      {
+        "name": "P_ITEM_CODE",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "P_ITEM_NAME",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "CYCLE",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "START_TIME",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "END_TIME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "DATA_CNT",
+        "position": 12,
+        "pandas_dtype": "int64",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "WEIGHT",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-codebook-511Y003.json",
+    "rows": 10,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_CODE",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_NAME",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 10
+      },
+      {
+        "name": "ITEM_NAME",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 10
+      },
+      {
+        "name": "P_ITEM_CODE",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "P_ITEM_NAME",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "CYCLE",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "START_TIME",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "END_TIME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "DATA_CNT",
+        "position": 12,
+        "pandas_dtype": "int64",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "WEIGHT",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-codebook-722Y001.json",
+    "rows": 10,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_CODE",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_NAME",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "ITEM_NAME",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "P_ITEM_CODE",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "P_ITEM_NAME",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "CYCLE",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "START_TIME",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 9
+      },
+      {
+        "name": "END_TIME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 7
+      },
+      {
+        "name": "DATA_CNT",
+        "position": 12,
+        "pandas_dtype": "int64",
+        "null_or_blank": 0,
+        "unique_nonnull": 10
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "WEIGHT",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-codebook-901Y009.json",
+    "rows": 10,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_CODE",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_NAME",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "ITEM_NAME",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "P_ITEM_CODE",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "P_ITEM_NAME",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "CYCLE",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "START_TIME",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "END_TIME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "DATA_CNT",
+        "position": 12,
+        "pandas_dtype": "int64",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "WEIGHT",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-cpi-2026.json",
+    "rows": 2,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE1",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_NAME1",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE2",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME2",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE3",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME3",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE4",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME4",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "WGT",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TIME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "DATA_VALUE",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-extra-121Y006.json",
+    "rows": 10,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_CODE",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_NAME",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "ITEM_NAME",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "P_ITEM_CODE",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "P_ITEM_NAME",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "CYCLE",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "START_TIME",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "END_TIME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "DATA_CNT",
+        "position": 12,
+        "pandas_dtype": "int64",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "WEIGHT",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-extra-511Y002.json",
+    "rows": 10,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_CODE",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_NAME",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 10
+      },
+      {
+        "name": "ITEM_NAME",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 10
+      },
+      {
+        "name": "P_ITEM_CODE",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "P_ITEM_NAME",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "CYCLE",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "START_TIME",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "END_TIME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "DATA_CNT",
+        "position": 12,
+        "pandas_dtype": "int64",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "WEIGHT",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-extra2-121Y006.json",
+    "rows": 10,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_CODE",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_NAME",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "ITEM_NAME",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "P_ITEM_CODE",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "P_ITEM_NAME",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "CYCLE",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "START_TIME",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "END_TIME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "DATA_CNT",
+        "position": 12,
+        "pandas_dtype": "int64",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "WEIGHT",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-extra2-511Y002.json",
+    "rows": 10,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_CODE",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRP_NAME",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 10
+      },
+      {
+        "name": "ITEM_NAME",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 10
+      },
+      {
+        "name": "P_ITEM_CODE",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "P_ITEM_NAME",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "CYCLE",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "START_TIME",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "END_TIME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "DATA_CNT",
+        "position": 12,
+        "pandas_dtype": "int64",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "WEIGHT",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 10,
+        "unique_nonnull": 0
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-lending-rate-2026.json",
+    "rows": 1,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE1",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_NAME1",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE2",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME2",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE3",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME3",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE4",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME4",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "WGT",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "TIME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "DATA_VALUE",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "ecos-mortgage-rate-2026.json",
+    "rows": 1,
+    "columns": [
+      {
+        "name": "STAT_CODE",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "STAT_NAME",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE1",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_NAME1",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ITEM_CODE2",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME2",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE3",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME3",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_CODE4",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ITEM_NAME4",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "UNIT_NAME",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "WGT",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "TIME",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "DATA_VALUE",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "estimated-sales-seoul-admin-dong-2026q2.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "STDR_YYQU_CD",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ADSTRD_CD",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ADSTRD_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "SVC_INDUTY_CD",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SVC_INDUTY_CD_NM",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "THSMON_SELNG_AMT",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "THSMON_SELNG_CO",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "MDWK_SELNG_AMT",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "WKEND_SELNG_AMT",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "MON_SELNG_AMT",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TUES_SELNG_AMT",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "WED_SELNG_AMT",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "THUR_SELNG_AMT",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FRI_SELNG_AMT",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SAT_SELNG_AMT",
+        "position": 15,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SUN_SELNG_AMT",
+        "position": 16,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_00_06_SELNG_AMT",
+        "position": 17,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_06_11_SELNG_AMT",
+        "position": 18,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_11_14_SELNG_AMT",
+        "position": 19,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_14_17_SELNG_AMT",
+        "position": 20,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_17_21_SELNG_AMT",
+        "position": 21,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_21_24_SELNG_AMT",
+        "position": 22,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "ML_SELNG_AMT",
+        "position": 23,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FML_SELNG_AMT",
+        "position": 24,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_10_SELNG_AMT",
+        "position": 25,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_20_SELNG_AMT",
+        "position": 26,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_30_SELNG_AMT",
+        "position": 27,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_40_SELNG_AMT",
+        "position": 28,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_50_SELNG_AMT",
+        "position": 29,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_60_ABOVE_SELNG_AMT",
+        "position": 30,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "MDWK_SELNG_CO",
+        "position": 31,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "WKEND_SELNG_CO",
+        "position": 32,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "MON_SELNG_CO",
+        "position": 33,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TUES_SELNG_CO",
+        "position": 34,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "WED_SELNG_CO",
+        "position": 35,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "THUR_SELNG_CO",
+        "position": 36,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FRI_SELNG_CO",
+        "position": 37,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SAT_SELNG_CO",
+        "position": 38,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SUN_SELNG_CO",
+        "position": 39,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_00_06_SELNG_CO",
+        "position": 40,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_06_11_SELNG_CO",
+        "position": 41,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_11_14_SELNG_CO",
+        "position": 42,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_14_17_SELNG_CO",
+        "position": 43,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_17_21_SELNG_CO",
+        "position": 44,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_21_24_SELNG_CO",
+        "position": 45,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "ML_SELNG_CO",
+        "position": 46,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FML_SELNG_CO",
+        "position": 47,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_10_SELNG_CO",
+        "position": 48,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_20_SELNG_CO",
+        "position": 49,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_30_SELNG_CO",
+        "position": 50,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_40_SELNG_CO",
+        "position": 51,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_50_SELNG_CO",
+        "position": 52,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_60_ABOVE_SELNG_CO",
+        "position": 53,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "estimated-sales-seoul-admin-dong-sample.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "STDR_YYQU_CD",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ADSTRD_CD",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "ADSTRD_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "SVC_INDUTY_CD",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "SVC_INDUTY_CD_NM",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "THSMON_SELNG_AMT",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "THSMON_SELNG_CO",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "MDWK_SELNG_AMT",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "WKEND_SELNG_AMT",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "MON_SELNG_AMT",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TUES_SELNG_AMT",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "WED_SELNG_AMT",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "THUR_SELNG_AMT",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FRI_SELNG_AMT",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SAT_SELNG_AMT",
+        "position": 15,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SUN_SELNG_AMT",
+        "position": 16,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_00_06_SELNG_AMT",
+        "position": 17,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TMZON_06_11_SELNG_AMT",
+        "position": 18,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_11_14_SELNG_AMT",
+        "position": 19,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_14_17_SELNG_AMT",
+        "position": 20,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_17_21_SELNG_AMT",
+        "position": 21,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_21_24_SELNG_AMT",
+        "position": 22,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "ML_SELNG_AMT",
+        "position": 23,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FML_SELNG_AMT",
+        "position": 24,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_10_SELNG_AMT",
+        "position": 25,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_20_SELNG_AMT",
+        "position": 26,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_30_SELNG_AMT",
+        "position": 27,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_40_SELNG_AMT",
+        "position": 28,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_50_SELNG_AMT",
+        "position": 29,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_60_ABOVE_SELNG_AMT",
+        "position": 30,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "MDWK_SELNG_CO",
+        "position": 31,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "WKEND_SELNG_CO",
+        "position": 32,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "MON_SELNG_CO",
+        "position": 33,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TUES_SELNG_CO",
+        "position": 34,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "WED_SELNG_CO",
+        "position": 35,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "THUR_SELNG_CO",
+        "position": 36,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FRI_SELNG_CO",
+        "position": 37,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SAT_SELNG_CO",
+        "position": 38,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SUN_SELNG_CO",
+        "position": 39,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_00_06_SELNG_CO",
+        "position": 40,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TMZON_06_11_SELNG_CO",
+        "position": 41,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_11_14_SELNG_CO",
+        "position": 42,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_14_17_SELNG_CO",
+        "position": 43,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_17_21_SELNG_CO",
+        "position": 44,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_21_24_SELNG_CO",
+        "position": 45,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "ML_SELNG_CO",
+        "position": 46,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FML_SELNG_CO",
+        "position": 47,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_10_SELNG_CO",
+        "position": 48,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_20_SELNG_CO",
+        "position": 49,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_30_SELNG_CO",
+        "position": 50,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_40_SELNG_CO",
+        "position": 51,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_50_SELNG_CO",
+        "position": 52,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_60_ABOVE_SELNG_CO",
+        "position": 53,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "estimated-sales-seoul-commercial-area-2021.zip",
+    "rows": 89150,
+    "columns": [
+      {
+        "name": "기준_년분기_코드",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_구분_코드",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_구분_코드_명",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_코드",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1580
+      },
+      {
+        "name": "상권_코드_명",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1580
+      },
+      {
+        "name": "서비스_업종_코드",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 63
+      },
+      {
+        "name": "서비스_업종_코드_명",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 63
+      },
+      {
+        "name": "당월_매출_금액",
+        "position": 8,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 87471
+      },
+      {
+        "name": "당월_매출_건수",
+        "position": 9,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 36332
+      },
+      {
+        "name": "주중_매출_금액",
+        "position": 10,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 88336
+      },
+      {
+        "name": "주말_매출_금액",
+        "position": 11,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 81431
+      },
+      {
+        "name": "월요일_매출_금액",
+        "position": 12,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 83461
+      },
+      {
+        "name": "화요일_매출_금액",
+        "position": 13,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 83726
+      },
+      {
+        "name": "수요일_매출_금액",
+        "position": 14,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 83936
+      },
+      {
+        "name": "목요일_매출_금액",
+        "position": 15,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 83905
+      },
+      {
+        "name": "금요일_매출_금액",
+        "position": 16,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 84134
+      },
+      {
+        "name": "토요일_매출_금액",
+        "position": 17,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 80403
+      },
+      {
+        "name": "일요일_매출_금액",
+        "position": 18,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 65194
+      },
+      {
+        "name": "시간대_00~06_매출_금액",
+        "position": 19,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 25088
+      },
+      {
+        "name": "시간대_06~11_매출_금액",
+        "position": 20,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 66380
+      },
+      {
+        "name": "시간대_11~14_매출_금액",
+        "position": 21,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 81008
+      },
+      {
+        "name": "시간대_14~17_매출_금액",
+        "position": 22,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 84951
+      },
+      {
+        "name": "시간대_17~21_매출_금액",
+        "position": 23,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 85292
+      },
+      {
+        "name": "시간대_21~24_매출_금액",
+        "position": 24,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 59139
+      },
+      {
+        "name": "남성_매출_금액",
+        "position": 25,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 86368
+      },
+      {
+        "name": "여성_매출_금액",
+        "position": 26,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 86890
+      },
+      {
+        "name": "연령대_10_매출_금액",
+        "position": 27,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 51227
+      },
+      {
+        "name": "연령대_20_매출_금액",
+        "position": 28,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 76777
+      },
+      {
+        "name": "연령대_30_매출_금액",
+        "position": 29,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 81911
+      },
+      {
+        "name": "연령대_40_매출_금액",
+        "position": 30,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 84277
+      },
+      {
+        "name": "연령대_50_매출_금액",
+        "position": 31,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 84016
+      },
+      {
+        "name": "연령대_60_이상_매출_금액",
+        "position": 32,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 80484
+      },
+      {
+        "name": "주중_매출_건수",
+        "position": 33,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 32980
+      },
+      {
+        "name": "주말_매출_건수",
+        "position": 34,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 21056
+      },
+      {
+        "name": "월요일_매출_건수",
+        "position": 35,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17176
+      },
+      {
+        "name": "화요일_매출_건수",
+        "position": 36,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17108
+      },
+      {
+        "name": "수요일_매출_건수",
+        "position": 37,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17254
+      },
+      {
+        "name": "목요일_매출_건수",
+        "position": 38,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17217
+      },
+      {
+        "name": "금요일_매출_건수",
+        "position": 39,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17814
+      },
+      {
+        "name": "토요일_매출_건수",
+        "position": 40,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 16806
+      },
+      {
+        "name": "일요일_매출_건수",
+        "position": 41,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 14198
+      },
+      {
+        "name": "시간대_건수~06_매출_건수",
+        "position": 42,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6100
+      },
+      {
+        "name": "시간대_건수~11_매출_건수",
+        "position": 43,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 15163
+      },
+      {
+        "name": "시간대_건수~14_매출_건수",
+        "position": 44,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 21716
+      },
+      {
+        "name": "시간대_건수~17_매출_건수",
+        "position": 45,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 20134
+      },
+      {
+        "name": "시간대_건수~21_매출_건수",
+        "position": 46,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 22986
+      },
+      {
+        "name": "시간대_건수~24_매출_건수",
+        "position": 47,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 12360
+      },
+      {
+        "name": "남성_매출_건수",
+        "position": 48,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 28338
+      },
+      {
+        "name": "여성_매출_건수",
+        "position": 49,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 27185
+      },
+      {
+        "name": "연령대_10_매출_건수",
+        "position": 50,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 5354
+      },
+      {
+        "name": "연령대_20_매출_건수",
+        "position": 51,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 18854
+      },
+      {
+        "name": "연령대_30_매출_건수",
+        "position": 52,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 19685
+      },
+      {
+        "name": "연령대_40_매출_건수",
+        "position": 53,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 19187
+      },
+      {
+        "name": "연령대_50_매출_건수",
+        "position": 54,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 18719
+      },
+      {
+        "name": "연령대_60_이상_매출_건수",
+        "position": 55,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 16088
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "estimated-sales-seoul-commercial-area-2024.zip",
+    "rows": 87179,
+    "columns": [
+      {
+        "name": "기준_년분기_코드",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_구분_코드",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_구분_코드_명",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_코드",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1581
+      },
+      {
+        "name": "상권_코드_명",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1581
+      },
+      {
+        "name": "서비스_업종_코드",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 62
+      },
+      {
+        "name": "서비스_업종_코드_명",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 62
+      },
+      {
+        "name": "당월_매출_금액",
+        "position": 8,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 84845
+      },
+      {
+        "name": "당월_매출_건수",
+        "position": 9,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 35995
+      },
+      {
+        "name": "주중_매출_금액",
+        "position": 10,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 86195
+      },
+      {
+        "name": "주말_매출_금액",
+        "position": 11,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 79692
+      },
+      {
+        "name": "월요일_매출_금액",
+        "position": 12,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 81391
+      },
+      {
+        "name": "화요일_매출_금액",
+        "position": 13,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 81835
+      },
+      {
+        "name": "수요일_매출_금액",
+        "position": 14,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 81841
+      },
+      {
+        "name": "목요일_매출_금액",
+        "position": 15,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 81958
+      },
+      {
+        "name": "금요일_매출_금액",
+        "position": 16,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 82179
+      },
+      {
+        "name": "토요일_매출_금액",
+        "position": 17,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 78519
+      },
+      {
+        "name": "일요일_매출_금액",
+        "position": 18,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 63889
+      },
+      {
+        "name": "시간대_00~06_매출_금액",
+        "position": 19,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 31902
+      },
+      {
+        "name": "시간대_06~11_매출_금액",
+        "position": 20,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 67383
+      },
+      {
+        "name": "시간대_11~14_매출_금액",
+        "position": 21,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 79143
+      },
+      {
+        "name": "시간대_14~17_매출_금액",
+        "position": 22,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 82541
+      },
+      {
+        "name": "시간대_17~21_매출_금액",
+        "position": 23,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 83116
+      },
+      {
+        "name": "시간대_21~24_매출_금액",
+        "position": 24,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 56433
+      },
+      {
+        "name": "남성_매출_금액",
+        "position": 25,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 84298
+      },
+      {
+        "name": "여성_매출_금액",
+        "position": 26,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 84920
+      },
+      {
+        "name": "연령대_10_매출_금액",
+        "position": 27,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 46285
+      },
+      {
+        "name": "연령대_20_매출_금액",
+        "position": 28,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 72235
+      },
+      {
+        "name": "연령대_30_매출_금액",
+        "position": 29,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 79136
+      },
+      {
+        "name": "연령대_40_매출_금액",
+        "position": 30,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 81794
+      },
+      {
+        "name": "연령대_50_매출_금액",
+        "position": 31,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 82019
+      },
+      {
+        "name": "연령대_60_이상_매출_금액",
+        "position": 32,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 79538
+      },
+      {
+        "name": "주중_매출_건수",
+        "position": 33,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 32637
+      },
+      {
+        "name": "주말_매출_건수",
+        "position": 34,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 21118
+      },
+      {
+        "name": "월요일_매출_건수",
+        "position": 35,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17390
+      },
+      {
+        "name": "화요일_매출_건수",
+        "position": 36,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17410
+      },
+      {
+        "name": "수요일_매출_건수",
+        "position": 37,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17042
+      },
+      {
+        "name": "목요일_매출_건수",
+        "position": 38,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17242
+      },
+      {
+        "name": "금요일_매출_건수",
+        "position": 39,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17778
+      },
+      {
+        "name": "토요일_매출_건수",
+        "position": 40,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 16856
+      },
+      {
+        "name": "일요일_매출_건수",
+        "position": 41,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 14218
+      },
+      {
+        "name": "시간대_건수~06_매출_건수",
+        "position": 42,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 7788
+      },
+      {
+        "name": "시간대_건수~11_매출_건수",
+        "position": 43,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 15716
+      },
+      {
+        "name": "시간대_건수~14_매출_건수",
+        "position": 44,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 21793
+      },
+      {
+        "name": "시간대_건수~17_매출_건수",
+        "position": 45,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 19764
+      },
+      {
+        "name": "시간대_건수~21_매출_건수",
+        "position": 46,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 22305
+      },
+      {
+        "name": "시간대_건수~24_매출_건수",
+        "position": 47,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 12650
+      },
+      {
+        "name": "남성_매출_건수",
+        "position": 48,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 28068
+      },
+      {
+        "name": "여성_매출_건수",
+        "position": 49,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 27232
+      },
+      {
+        "name": "연령대_10_매출_건수",
+        "position": 50,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4827
+      },
+      {
+        "name": "연령대_20_매출_건수",
+        "position": 51,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 16601
+      },
+      {
+        "name": "연령대_30_매출_건수",
+        "position": 52,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 19787
+      },
+      {
+        "name": "연령대_40_매출_건수",
+        "position": 53,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 19119
+      },
+      {
+        "name": "연령대_50_매출_건수",
+        "position": 54,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 19361
+      },
+      {
+        "name": "연령대_60_이상_매출_건수",
+        "position": 55,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 18323
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "estimated-sales-seoul-commercial-area-2025.zip",
+    "rows": 85732,
+    "columns": [
+      {
+        "name": "기준_년분기_코드",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_구분_코드",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_구분_코드_명",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_코드",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1577
+      },
+      {
+        "name": "상권_코드_명",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1577
+      },
+      {
+        "name": "서비스_업종_코드",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 62
+      },
+      {
+        "name": "서비스_업종_코드_명",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 62
+      },
+      {
+        "name": "당월_매출_금액",
+        "position": 8,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 83412
+      },
+      {
+        "name": "당월_매출_건수",
+        "position": 9,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 35128
+      },
+      {
+        "name": "주중_매출_금액",
+        "position": 10,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 84781
+      },
+      {
+        "name": "주말_매출_금액",
+        "position": 11,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 78424
+      },
+      {
+        "name": "월요일_매출_금액",
+        "position": 12,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 79979
+      },
+      {
+        "name": "화요일_매출_금액",
+        "position": 13,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 80220
+      },
+      {
+        "name": "수요일_매출_금액",
+        "position": 14,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 80468
+      },
+      {
+        "name": "목요일_매출_금액",
+        "position": 15,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 80404
+      },
+      {
+        "name": "금요일_매출_금액",
+        "position": 16,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 80688
+      },
+      {
+        "name": "토요일_매출_금액",
+        "position": 17,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 77264
+      },
+      {
+        "name": "일요일_매출_금액",
+        "position": 18,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 63192
+      },
+      {
+        "name": "시간대_00~06_매출_금액",
+        "position": 19,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 30452
+      },
+      {
+        "name": "시간대_06~11_매출_금액",
+        "position": 20,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 66286
+      },
+      {
+        "name": "시간대_11~14_매출_금액",
+        "position": 21,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 77830
+      },
+      {
+        "name": "시간대_14~17_매출_금액",
+        "position": 22,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 81201
+      },
+      {
+        "name": "시간대_17~21_매출_금액",
+        "position": 23,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 81520
+      },
+      {
+        "name": "시간대_21~24_매출_금액",
+        "position": 24,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 54623
+      },
+      {
+        "name": "남성_매출_금액",
+        "position": 25,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 82773
+      },
+      {
+        "name": "여성_매출_금액",
+        "position": 26,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 83500
+      },
+      {
+        "name": "연령대_10_매출_금액",
+        "position": 27,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 44712
+      },
+      {
+        "name": "연령대_20_매출_금액",
+        "position": 28,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 70294
+      },
+      {
+        "name": "연령대_30_매출_금액",
+        "position": 29,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 77385
+      },
+      {
+        "name": "연령대_40_매출_금액",
+        "position": 30,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 80067
+      },
+      {
+        "name": "연령대_50_매출_금액",
+        "position": 31,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 80619
+      },
+      {
+        "name": "연령대_60_이상_매출_금액",
+        "position": 32,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 78470
+      },
+      {
+        "name": "주중_매출_건수",
+        "position": 33,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 31911
+      },
+      {
+        "name": "주말_매출_건수",
+        "position": 34,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 20805
+      },
+      {
+        "name": "월요일_매출_건수",
+        "position": 35,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 16989
+      },
+      {
+        "name": "화요일_매출_건수",
+        "position": 36,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 16795
+      },
+      {
+        "name": "수요일_매출_건수",
+        "position": 37,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 16953
+      },
+      {
+        "name": "목요일_매출_건수",
+        "position": 38,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 16947
+      },
+      {
+        "name": "금요일_매출_건수",
+        "position": 39,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17507
+      },
+      {
+        "name": "토요일_매출_건수",
+        "position": 40,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 16568
+      },
+      {
+        "name": "일요일_매출_건수",
+        "position": 41,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 14076
+      },
+      {
+        "name": "시간대_건수~06_매출_건수",
+        "position": 42,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 7561
+      },
+      {
+        "name": "시간대_건수~11_매출_건수",
+        "position": 43,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 15440
+      },
+      {
+        "name": "시간대_건수~14_매출_건수",
+        "position": 44,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 21381
+      },
+      {
+        "name": "시간대_건수~17_매출_건수",
+        "position": 45,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 19519
+      },
+      {
+        "name": "시간대_건수~21_매출_건수",
+        "position": 46,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 21623
+      },
+      {
+        "name": "시간대_건수~24_매출_건수",
+        "position": 47,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 12104
+      },
+      {
+        "name": "남성_매출_건수",
+        "position": 48,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 27419
+      },
+      {
+        "name": "여성_매출_건수",
+        "position": 49,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 26623
+      },
+      {
+        "name": "연령대_10_매출_건수",
+        "position": 50,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4517
+      },
+      {
+        "name": "연령대_20_매출_건수",
+        "position": 51,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 15577
+      },
+      {
+        "name": "연령대_30_매출_건수",
+        "position": 52,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 19283
+      },
+      {
+        "name": "연령대_40_매출_건수",
+        "position": 53,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 18555
+      },
+      {
+        "name": "연령대_50_매출_건수",
+        "position": 54,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 19087
+      },
+      {
+        "name": "연령대_60_이상_매출_건수",
+        "position": 55,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 18711
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "estimated-sales-seoul-commercial-area-2026q2.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "STDR_YYQU_CD",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "TRDAR_SE_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "TRDAR_CD",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TRDAR_CD_NM",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SVC_INDUTY_CD",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "SVC_INDUTY_CD_NM",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "THSMON_SELNG_AMT",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "THSMON_SELNG_CO",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "MDWK_SELNG_AMT",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "WKEND_SELNG_AMT",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "MON_SELNG_AMT",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "TUES_SELNG_AMT",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "WED_SELNG_AMT",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "THUR_SELNG_AMT",
+        "position": 15,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "FRI_SELNG_AMT",
+        "position": 16,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SAT_SELNG_AMT",
+        "position": 17,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "SUN_SELNG_AMT",
+        "position": 18,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "TMZON_00_06_SELNG_AMT",
+        "position": 19,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TMZON_06_11_SELNG_AMT",
+        "position": 20,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "TMZON_11_14_SELNG_AMT",
+        "position": 21,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_14_17_SELNG_AMT",
+        "position": 22,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_17_21_SELNG_AMT",
+        "position": 23,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "TMZON_21_24_SELNG_AMT",
+        "position": 24,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "ML_SELNG_AMT",
+        "position": 25,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FML_SELNG_AMT",
+        "position": 26,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_10_SELNG_AMT",
+        "position": 27,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "AGRDE_20_SELNG_AMT",
+        "position": 28,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "AGRDE_30_SELNG_AMT",
+        "position": 29,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_40_SELNG_AMT",
+        "position": 30,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_50_SELNG_AMT",
+        "position": 31,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "AGRDE_60_ABOVE_SELNG_AMT",
+        "position": 32,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "MDWK_SELNG_CO",
+        "position": 33,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "WKEND_SELNG_CO",
+        "position": 34,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "MON_SELNG_CO",
+        "position": 35,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "TUES_SELNG_CO",
+        "position": 36,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "WED_SELNG_CO",
+        "position": 37,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "THUR_SELNG_CO",
+        "position": 38,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "FRI_SELNG_CO",
+        "position": 39,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SAT_SELNG_CO",
+        "position": 40,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "SUN_SELNG_CO",
+        "position": 41,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "TMZON_00_06_SELNG_CO",
+        "position": 42,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TMZON_06_11_SELNG_CO",
+        "position": 43,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "TMZON_11_14_SELNG_CO",
+        "position": 44,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "TMZON_14_17_SELNG_CO",
+        "position": 45,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "TMZON_17_21_SELNG_CO",
+        "position": 46,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "TMZON_21_24_SELNG_CO",
+        "position": 47,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "ML_SELNG_CO",
+        "position": 48,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FML_SELNG_CO",
+        "position": 49,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_10_SELNG_CO",
+        "position": 50,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "AGRDE_20_SELNG_CO",
+        "position": 51,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "AGRDE_30_SELNG_CO",
+        "position": 52,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_40_SELNG_CO",
+        "position": 53,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "AGRDE_50_SELNG_CO",
+        "position": 54,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "AGRDE_60_ABOVE_SELNG_CO",
+        "position": 55,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "resident-population-national-2021-12.csv",
+    "rows": 3857,
+    "columns": [
+      {
+        "name": "행정구역",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3857
+      },
+      {
+        "name": "2021년12월_총인구수",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3608
+      },
+      {
+        "name": "2021년12월_세대수",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3383
+      },
+      {
+        "name": "2021년12월_세대당 인구",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 182
+      },
+      {
+        "name": "2021년12월_남자 인구수",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3345
+      },
+      {
+        "name": "2021년12월_여자 인구수",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3406
+      },
+      {
+        "name": "2021년12월_남여 비율",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 82
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "resident-population-national-2024-12.csv",
+    "rows": 3913,
+    "columns": [
+      {
+        "name": "행정구역",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3913
+      },
+      {
+        "name": "2024년12월_총인구수",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3631
+      },
+      {
+        "name": "2024년12월_세대수",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3443
+      },
+      {
+        "name": "2024년12월_세대당 인구",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 179
+      },
+      {
+        "name": "2024년12월_남자 인구수",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3439
+      },
+      {
+        "name": "2024년12월_여자 인구수",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3420
+      },
+      {
+        "name": "2024년12월_남여 비율",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 86
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "resident-population-national-2025-12.csv",
+    "rows": 3917,
+    "columns": [
+      {
+        "name": "행정구역",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3917
+      },
+      {
+        "name": "2025년12월_총인구수",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3641
+      },
+      {
+        "name": "2025년12월_세대수",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3430
+      },
+      {
+        "name": "2025년12월_세대당 인구",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 182
+      },
+      {
+        "name": "2025년12월_남자 인구수",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3444
+      },
+      {
+        "name": "2025년12월_여자 인구수",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3427
+      },
+      {
+        "name": "2025년12월_남여 비율",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 93
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "resident-population-national-2026-11.csv",
+    "rows": 3925,
+    "columns": [
+      {
+        "name": "행정구역",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3925
+      },
+      {
+        "name": "2026년11월_총인구수",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3638
+      },
+      {
+        "name": "2026년11월_세대수",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3407
+      },
+      {
+        "name": "2026년11월_세대당 인구",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 181
+      },
+      {
+        "name": "2026년11월_남자 인구수",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3409
+      },
+      {
+        "name": "2026년11월_여자 인구수",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3410
+      },
+      {
+        "name": "2026년11월_남여 비율",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 86
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "rt-apt-2026-seongdong.csv",
+    "rows": 18,
+    "columns": [
+      {
+        "name": "NO",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 18
+      },
+      {
+        "name": "시군구",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 8
+      },
+      {
+        "name": "번지",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 13
+      },
+      {
+        "name": "본번",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 13
+      },
+      {
+        "name": "부번",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "단지명",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 12
+      },
+      {
+        "name": "전용면적(㎡)",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 13
+      },
+      {
+        "name": "계약년월",
+        "position": 8,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "계약일",
+        "position": 9,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 7
+      },
+      {
+        "name": "거래금액(만원)",
+        "position": 10,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17
+      },
+      {
+        "name": "동",
+        "position": 11,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "층",
+        "position": 12,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 13
+      },
+      {
+        "name": "매수자",
+        "position": 13,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "매도자",
+        "position": 14,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "건축년도",
+        "position": 15,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 10
+      },
+      {
+        "name": "도로명",
+        "position": 16,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 13
+      },
+      {
+        "name": "해제사유발생일",
+        "position": 17,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "거래유형",
+        "position": 18,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "중개사소재지",
+        "position": 19,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "등기일자",
+        "position": 20,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "rt-apt-rent-2026-seongdong.csv",
+    "rows": 141,
+    "columns": [
+      {
+        "name": "NO",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 141
+      },
+      {
+        "name": "시군구",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 14
+      },
+      {
+        "name": "번지",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 63
+      },
+      {
+        "name": "본번",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 61
+      },
+      {
+        "name": "부번",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "단지명",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 61
+      },
+      {
+        "name": "전월세구분",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "전용면적(㎡)",
+        "position": 8,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 66
+      },
+      {
+        "name": "계약년월",
+        "position": 9,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "계약일",
+        "position": 10,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 7
+      },
+      {
+        "name": "보증금(만원)",
+        "position": 11,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 77
+      },
+      {
+        "name": "월세금(만원)",
+        "position": 12,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 43
+      },
+      {
+        "name": "층",
+        "position": 13,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 22
+      },
+      {
+        "name": "건축년도",
+        "position": 14,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 29
+      },
+      {
+        "name": "도로명",
+        "position": 15,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 62
+      },
+      {
+        "name": "계약기간",
+        "position": 16,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 13
+      },
+      {
+        "name": "계약구분",
+        "position": 17,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "갱신요구권 사용",
+        "position": 18,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "종전계약 보증금(만원)",
+        "position": 19,
+        "pandas_dtype": "string",
+        "null_or_blank": 76,
+        "unique_nonnull": 46
+      },
+      {
+        "name": "종전계약 월세(만원)",
+        "position": 20,
+        "pandas_dtype": "string",
+        "null_or_blank": 76,
+        "unique_nonnull": 27
+      },
+      {
+        "name": "주택유형",
+        "position": 21,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "rt-off-rent-2026-seongdong.csv",
+    "rows": 28,
+    "columns": [
+      {
+        "name": "NO",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 28
+      },
+      {
+        "name": "시군구",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 10
+      },
+      {
+        "name": "번지",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 22
+      },
+      {
+        "name": "본번",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17
+      },
+      {
+        "name": "부번",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17
+      },
+      {
+        "name": "단지명",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 22
+      },
+      {
+        "name": "전월세구분",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "전용면적(㎡)",
+        "position": 8,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 24
+      },
+      {
+        "name": "계약년월",
+        "position": 9,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "계약일",
+        "position": 10,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "보증금(만원)",
+        "position": 11,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 20
+      },
+      {
+        "name": "월세금(만원)",
+        "position": 12,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 18
+      },
+      {
+        "name": "층",
+        "position": 13,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 14
+      },
+      {
+        "name": "건축년도",
+        "position": 14,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 13
+      },
+      {
+        "name": "도로명",
+        "position": 15,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 22
+      },
+      {
+        "name": "계약기간",
+        "position": 16,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 8
+      },
+      {
+        "name": "계약구분",
+        "position": 17,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "갱신요구권 사용",
+        "position": 18,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "종전계약 보증금(만원)",
+        "position": 19,
+        "pandas_dtype": "string",
+        "null_or_blank": 20,
+        "unique_nonnull": 8
+      },
+      {
+        "name": "종전계약 월세(만원)",
+        "position": 20,
+        "pandas_dtype": "string",
+        "null_or_blank": 20,
+        "unique_nonnull": 6
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "rt-off-sale-2026-seongdong.csv",
+    "rows": 6,
+    "columns": [
+      {
+        "name": "NO",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "시군구",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "번지",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "본번",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "부번",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "단지명",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "전용면적(㎡)",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "계약년월",
+        "position": 8,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "계약일",
+        "position": 9,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "거래금액(만원)",
+        "position": 10,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "층",
+        "position": 11,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "매수",
+        "position": 12,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "매도",
+        "position": 13,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "건축년도",
+        "position": 14,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "도로명",
+        "position": 15,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "해제사유발생일",
+        "position": 16,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "거래유형",
+        "position": 17,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "중개사소재지",
+        "position": 18,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "rt-villa-rent-2026-seongdong.csv",
+    "rows": 31,
+    "columns": [
+      {
+        "name": "NO",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 31
+      },
+      {
+        "name": "시군구",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 13
+      },
+      {
+        "name": "번지",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 30
+      },
+      {
+        "name": "본번",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 23
+      },
+      {
+        "name": "부번",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 25
+      },
+      {
+        "name": "건물명",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 30
+      },
+      {
+        "name": "전월세구분",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "전용면적(㎡)",
+        "position": 8,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 30
+      },
+      {
+        "name": "계약년월",
+        "position": 9,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "계약일",
+        "position": 10,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 7
+      },
+      {
+        "name": "보증금(만원)",
+        "position": 11,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 22
+      },
+      {
+        "name": "월세금(만원)",
+        "position": 12,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 15
+      },
+      {
+        "name": "층",
+        "position": 13,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 9
+      },
+      {
+        "name": "건축년도",
+        "position": 14,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 17
+      },
+      {
+        "name": "도로명",
+        "position": 15,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 30
+      },
+      {
+        "name": "계약기간",
+        "position": 16,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "계약구분",
+        "position": 17,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "갱신요구권 사용",
+        "position": 18,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "종전계약 보증금(만원)",
+        "position": 19,
+        "pandas_dtype": "string",
+        "null_or_blank": 21,
+        "unique_nonnull": 9
+      },
+      {
+        "name": "종전계약 월세(만원)",
+        "position": 20,
+        "pandas_dtype": "string",
+        "null_or_blank": 21,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "주택유형",
+        "position": 21,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "rt-villa-sale-2026-seongdong.csv",
+    "rows": 6,
+    "columns": [
+      {
+        "name": "NO",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "시군구",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "번지",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "본번",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "부번",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "건물명",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "전용면적(㎡)",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "대지권면적(㎡)",
+        "position": 8,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "계약년월",
+        "position": 9,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "계약일",
+        "position": 10,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "거래금액(만원)",
+        "position": 11,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "층",
+        "position": 12,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "매수자",
+        "position": 13,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "매도자",
+        "position": 14,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "건축년도",
+        "position": 15,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "도로명",
+        "position": 16,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 6
+      },
+      {
+        "name": "해제사유발생일",
+        "position": 17,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "거래유형",
+        "position": 18,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "중개사소재지",
+        "position": 19,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "등기일자",
+        "position": 20,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "seoul-building-title-oa22424.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "PLAT_PLC",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SGG_CD_NM",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "STDG_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "PLOT_SE_CD_NM",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "MN_LOTNO",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SUB_LOTNO",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SPAREA_NM",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 5,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "BLCK_NO",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 5,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "LT_NO",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 5,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "NA_ROAD_CD_NM",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "NA_STDG_CD_NM",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "NA_GUGSE_CD_NM",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "NA_MN_LOTNO",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "NA_SUB_LOTNO",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "BDRG_SN",
+        "position": 15,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "LDGR_SE_CD_NM",
+        "position": 16,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "LDGR_KIND_CD_NM",
+        "position": 17,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "DNG_NM",
+        "position": 18,
+        "pandas_dtype": "object",
+        "null_or_blank": 3,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "MANX_SE_CD_NM",
+        "position": 19,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "SIAR",
+        "position": 20,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "BDAR",
+        "position": 21,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "BDCVRT",
+        "position": 22,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "GFA",
+        "position": 23,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FART_CMPTTN_GFA",
+        "position": 24,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FART",
+        "position": 25,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "STRCT_CD_NM",
+        "position": 26,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "ETC_STRCT_INFO",
+        "position": 27,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "MN_USG_CD_NM",
+        "position": 28,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "ETC_USG_CN",
+        "position": 29,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "ROOF_CD_NM",
+        "position": 30,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ETC_ROOF_NM",
+        "position": 31,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "HH_CNT",
+        "position": 32,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "FML_CNT",
+        "position": 33,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "HO_CNT",
+        "position": 34,
+        "pandas_dtype": "object",
+        "null_or_blank": 4,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "GRND_NOFL",
+        "position": 35,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "UDGD_NOFL",
+        "position": 36,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "HG",
+        "position": 37,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "PSNGR_ELVTR_CNT",
+        "position": 38,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "EUSE_ELVTR_CNT",
+        "position": 39,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ANX_BDST_CNT",
+        "position": 40,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ANX_BDST_AREA",
+        "position": 41,
+        "pandas_dtype": "object",
+        "null_or_blank": 2,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TOL_DNG_GFA",
+        "position": 42,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "INDR_MCNCL_CNTOM",
+        "position": 43,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "INDR_MCNCL_AREA",
+        "position": 44,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "OTDR_MCNCL_CNTOM",
+        "position": 45,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "OTDR_MCNCL_AREA",
+        "position": 46,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "INDR_SFPRPL_CNTOM",
+        "position": 47,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "INDR_SFPRPL_AREA",
+        "position": 48,
+        "pandas_dtype": "object",
+        "null_or_blank": 1,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "OTDR_SFPRPL_CNTOM",
+        "position": 49,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "OTDR_SFPRPL_AREA",
+        "position": 50,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "PRMSN_YMD",
+        "position": 51,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "BGNCST_YMD",
+        "position": 52,
+        "pandas_dtype": "object",
+        "null_or_blank": 4,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "USE_APRV_YMD",
+        "position": 53,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "ENRG_EFCY_GRD_VL",
+        "position": 54,
+        "pandas_dtype": "object",
+        "null_or_blank": 5,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ENRG_RTRDT",
+        "position": 55,
+        "pandas_dtype": "object",
+        "null_or_blank": 5,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "EPI_SCR",
+        "position": 56,
+        "pandas_dtype": "object",
+        "null_or_blank": 5,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ECFRD_BDST_GRD_VL",
+        "position": 57,
+        "pandas_dtype": "object",
+        "null_or_blank": 5,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "ECFRD_BDST_CERT_SCR",
+        "position": 58,
+        "pandas_dtype": "object",
+        "null_or_blank": 5,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "INTG_BDST_GRD_VL",
+        "position": 59,
+        "pandas_dtype": "object",
+        "null_or_blank": 5,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "INTG_BDST_CERT_SCR",
+        "position": 60,
+        "pandas_dtype": "object",
+        "null_or_blank": 5,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "RSER_DESIGN_APLCN_YN",
+        "position": 61,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "RSER_ABLT_CN",
+        "position": 62,
+        "pandas_dtype": "object",
+        "null_or_blank": 5,
+        "unique_nonnull": 0
+      },
+      {
+        "name": "WORK_DTTM",
+        "position": 63,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "stores-seoul-admin-dong-2026q2.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "STDR_YYQU_CD",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ADSTRD_CD",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "ADSTRD_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SVC_INDUTY_CD",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SVC_INDUTY_CD_NM",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SIMILR_INDUTY_STOR_CO",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "STOR_CO",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FRC_STOR_CO",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "OPBIZ_RT",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "OPBIZ_STOR_CO",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "CLSBIZ_RT",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "CLSBIZ_STOR_CO",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "stores-seoul-admin-dong-sample.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "STDR_YYQU_CD",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ADSTRD_CD",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "ADSTRD_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "SVC_INDUTY_CD",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SVC_INDUTY_CD_NM",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SIMILR_INDUTY_STOR_CO",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "STOR_CO",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "FRC_STOR_CO",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "OPBIZ_RT",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "OPBIZ_STOR_CO",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "CLSBIZ_RT",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "CLSBIZ_STOR_CO",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "stores-seoul-commercial-area-2021.zip",
+    "rows": 303880,
+    "columns": [
+      {
+        "name": "기준_년분기_코드",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_구분_코드",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_구분_코드_명",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_코드",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1650
+      },
+      {
+        "name": "상권_코드_명",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1650
+      },
+      {
+        "name": "서비스_업종_코드",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 100
+      },
+      {
+        "name": "서비스_업종_코드_명",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 100
+      },
+      {
+        "name": "점포_수",
+        "position": 8,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 503
+      },
+      {
+        "name": "유사_업종_점포_수",
+        "position": 9,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 526
+      },
+      {
+        "name": "개업_율",
+        "position": 10,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 57
+      },
+      {
+        "name": "개업_점포_수",
+        "position": 11,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 56
+      },
+      {
+        "name": "폐업_률",
+        "position": 12,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 55
+      },
+      {
+        "name": "폐업_점포_수",
+        "position": 13,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 52
+      },
+      {
+        "name": "프랜차이즈_점포_수",
+        "position": 14,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 89
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "stores-seoul-commercial-area-2024.zip",
+    "rows": 306889,
+    "columns": [
+      {
+        "name": "기준_년분기_코드",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_구분_코드",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_구분_코드_명",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "상권_코드",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1650
+      },
+      {
+        "name": "상권_코드_명",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1650
+      },
+      {
+        "name": "서비스_업종_코드",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 100
+      },
+      {
+        "name": "서비스_업종_코드_명",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 100
+      },
+      {
+        "name": "점포_수",
+        "position": 8,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 534
+      },
+      {
+        "name": "유사_업종_점포_수",
+        "position": 9,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 542
+      },
+      {
+        "name": "개업_율",
+        "position": 10,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 52
+      },
+      {
+        "name": "개업_점포_수",
+        "position": 11,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 41
+      },
+      {
+        "name": "폐업_률",
+        "position": 12,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 60
+      },
+      {
+        "name": "폐업_점포_수",
+        "position": 13,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 58
+      },
+      {
+        "name": "프랜차이즈_점포_수",
+        "position": 14,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 96
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "stores-seoul-commercial-area-2025.zip",
+    "rows": 304775,
+    "columns": [
+      {
+        "name": "stdr_yyqu_cd",
+        "position": 1,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "trdar_se_cd",
+        "position": 2,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "trdar_se_cd_nm",
+        "position": 3,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "trdar_cd",
+        "position": 4,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1650
+      },
+      {
+        "name": "trdar_cd_nm",
+        "position": 5,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 1650
+      },
+      {
+        "name": "svc_induty_cd",
+        "position": 6,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 100
+      },
+      {
+        "name": "svc_induty_cd_nm",
+        "position": 7,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 100
+      },
+      {
+        "name": "stor_co",
+        "position": 8,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 515
+      },
+      {
+        "name": "similr_induty_stor_co",
+        "position": 9,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 530
+      },
+      {
+        "name": "opbiz_rt",
+        "position": 10,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 52
+      },
+      {
+        "name": "opbiz_stor_co",
+        "position": 11,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 28
+      },
+      {
+        "name": "clsbiz_rt",
+        "position": 12,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 60
+      },
+      {
+        "name": "clsbiz_stor_co",
+        "position": 13,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 55
+      },
+      {
+        "name": "frc_stor_co",
+        "position": 14,
+        "pandas_dtype": "string",
+        "null_or_blank": 0,
+        "unique_nonnull": 92
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "stores-seoul-commercial-area-2026q2-area-3110008.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "STDR_YYQU_CD",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_CD",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_CD_NM",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "SVC_INDUTY_CD",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SVC_INDUTY_CD_NM",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SIMILR_INDUTY_STOR_CO",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "STOR_CO",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FRC_STOR_CO",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "OPBIZ_RT",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "OPBIZ_STOR_CO",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      },
+      {
+        "name": "CLSBIZ_RT",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "CLSBIZ_STOR_CO",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "stores-seoul-commercial-area-2026q2-area-3130167.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "STDR_YYQU_CD",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_CD",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_CD_NM",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "SVC_INDUTY_CD",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SVC_INDUTY_CD_NM",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SIMILR_INDUTY_STOR_CO",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "STOR_CO",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FRC_STOR_CO",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "OPBIZ_RT",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "OPBIZ_STOR_CO",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      },
+      {
+        "name": "CLSBIZ_RT",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "CLSBIZ_STOR_CO",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 2
+      }
+    ],
+    "full_duplicates_after_first": 0
+  },
+  {
+    "file": "stores-seoul-commercial-area-2026q2.xml",
+    "rows": 5,
+    "columns": [
+      {
+        "name": "STDR_YYQU_CD",
+        "position": 1,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD",
+        "position": 2,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_SE_CD_NM",
+        "position": 3,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_CD",
+        "position": 4,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "TRDAR_CD_NM",
+        "position": 5,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 1
+      },
+      {
+        "name": "SVC_INDUTY_CD",
+        "position": 6,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SVC_INDUTY_CD_NM",
+        "position": 7,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "SIMILR_INDUTY_STOR_CO",
+        "position": 8,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "STOR_CO",
+        "position": 9,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "FRC_STOR_CO",
+        "position": 10,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "OPBIZ_RT",
+        "position": 11,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "OPBIZ_STOR_CO",
+        "position": 12,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 4
+      },
+      {
+        "name": "CLSBIZ_RT",
+        "position": 13,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 5
+      },
+      {
+        "name": "CLSBIZ_STOR_CO",
+        "position": 14,
+        "pandas_dtype": "object",
+        "null_or_blank": 0,
+        "unique_nonnull": 3
+      }
+    ],
+    "full_duplicates_after_first": 0
+  }
+]

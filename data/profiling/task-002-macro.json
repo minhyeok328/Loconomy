@@ -1,0 +1,3966 @@
+{
+  "inputs": [
+    {
+      "path": "data/raw/task-002/ecos-base-rate-2021.json",
+      "source_id": "E-BASE",
+      "encoding": "UTF-8",
+      "rows": 3,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE1",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME1",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE2",
+          "position": 5,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME2",
+          "position": 6,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE3",
+          "position": 7,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME3",
+          "position": 8,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE4",
+          "position": 9,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME4",
+          "position": 10,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WGT",
+          "position": 12,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "TIME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "period code as string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_VALUE",
+          "position": 14,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "numeric parseable string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": 0.5,
+          "numeric_max": 0.5
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "ITEM_CODE1",
+        "ITEM_CODE2",
+        "ITEM_CODE3",
+        "ITEM_CODE4",
+        "TIME"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-base-rate-2024.json",
+      "source_id": "E-BASE",
+      "encoding": "UTF-8",
+      "rows": 3,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE1",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME1",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE2",
+          "position": 5,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME2",
+          "position": 6,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE3",
+          "position": 7,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME3",
+          "position": 8,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE4",
+          "position": 9,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME4",
+          "position": 10,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WGT",
+          "position": 12,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "TIME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "period code as string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_VALUE",
+          "position": 14,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "numeric parseable string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": 3.5,
+          "numeric_max": 3.5
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "ITEM_CODE1",
+        "ITEM_CODE2",
+        "ITEM_CODE3",
+        "ITEM_CODE4",
+        "TIME"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-base-rate-2025.json",
+      "source_id": "E-BASE",
+      "encoding": "UTF-8",
+      "rows": 3,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE1",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME1",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE2",
+          "position": 5,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME2",
+          "position": 6,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE3",
+          "position": 7,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME3",
+          "position": 8,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE4",
+          "position": 9,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME4",
+          "position": 10,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WGT",
+          "position": 12,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "TIME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "period code as string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_VALUE",
+          "position": 14,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "numeric parseable string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": 2.75,
+          "numeric_max": 3.0
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "ITEM_CODE1",
+        "ITEM_CODE2",
+        "ITEM_CODE3",
+        "ITEM_CODE4",
+        "TIME"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-base-rate-2026.json",
+      "source_id": "E-BASE",
+      "encoding": "UTF-8",
+      "rows": 2,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE1",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME1",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE2",
+          "position": 5,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME2",
+          "position": 6,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE3",
+          "position": 7,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME3",
+          "position": 8,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE4",
+          "position": 9,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME4",
+          "position": 10,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WGT",
+          "position": 12,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "TIME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "period code as string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_VALUE",
+          "position": 14,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "numeric parseable string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": 3.0,
+          "numeric_max": 3.25
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "ITEM_CODE1",
+        "ITEM_CODE2",
+        "ITEM_CODE3",
+        "ITEM_CODE4",
+        "TIME"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-codebook-722Y001.json",
+      "source_id": "E-BASE",
+      "encoding": "UTF-8",
+      "rows": 10,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_CODE",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_NAME",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE",
+          "position": 5,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME",
+          "position": 6,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_CODE",
+          "position": 7,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_NAME",
+          "position": 8,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "CYCLE",
+          "position": 9,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "START_TIME",
+          "position": 10,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 9,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "END_TIME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 7,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_CNT",
+          "position": 12,
+          "wire_types": [
+            "int"
+          ],
+          "pandas_dtype": "int64",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 10,
+          "numeric_min": 19.0,
+          "numeric_max": 12021.0
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WEIGHT",
+          "position": 14,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "GRP_CODE",
+        "ITEM_CODE",
+        "CYCLE"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-codebook-121Y006.json",
+      "source_id": "E-LOAN",
+      "encoding": "UTF-8",
+      "rows": 10,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_CODE",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_NAME",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE",
+          "position": 5,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME",
+          "position": 6,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_CODE",
+          "position": 7,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_NAME",
+          "position": 8,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "CYCLE",
+          "position": 9,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "START_TIME",
+          "position": 10,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "END_TIME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_CNT",
+          "position": 12,
+          "wire_types": [
+            "int"
+          ],
+          "pandas_dtype": "int64",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": 30.0,
+          "numeric_max": 370.0
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WEIGHT",
+          "position": 14,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "GRP_CODE",
+        "ITEM_CODE",
+        "CYCLE"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-codebook-121Y002.json",
+      "source_id": "ECOS-REFERENCE",
+      "encoding": "UTF-8",
+      "rows": 10,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_CODE",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_NAME",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE",
+          "position": 5,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME",
+          "position": 6,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_CODE",
+          "position": 7,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_NAME",
+          "position": 8,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "CYCLE",
+          "position": 9,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "START_TIME",
+          "position": 10,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "END_TIME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_CNT",
+          "position": 12,
+          "wire_types": [
+            "int"
+          ],
+          "pandas_dtype": "int64",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": 30.0,
+          "numeric_max": 370.0
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WEIGHT",
+          "position": 14,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "GRP_CODE",
+        "ITEM_CODE",
+        "CYCLE"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-codebook-511Y002.json",
+      "source_id": "E-CCSI",
+      "encoding": "UTF-8",
+      "rows": 10,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_CODE",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_NAME",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE",
+          "position": 5,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 10,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME",
+          "position": 6,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 10,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_CODE",
+          "position": 7,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_NAME",
+          "position": 8,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "CYCLE",
+          "position": 9,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "START_TIME",
+          "position": 10,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "END_TIME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_CNT",
+          "position": 12,
+          "wire_types": [
+            "int"
+          ],
+          "pandas_dtype": "int64",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": 4862.0,
+          "numeric_max": 4862.0
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 13,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WEIGHT",
+          "position": 14,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "GRP_CODE",
+        "ITEM_CODE",
+        "CYCLE"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-codebook-511Y003.json",
+      "source_id": "ECOS-REFERENCE",
+      "encoding": "UTF-8",
+      "rows": 10,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_CODE",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_NAME",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE",
+          "position": 5,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 10,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME",
+          "position": 6,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 10,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_CODE",
+          "position": 7,
+          "wire_types": [
+            "NoneType",
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 0.1,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_NAME",
+          "position": 8,
+          "wire_types": [
+            "NoneType",
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 0.1,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "CYCLE",
+          "position": 9,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "START_TIME",
+          "position": 10,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "END_TIME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_CNT",
+          "position": 12,
+          "wire_types": [
+            "int"
+          ],
+          "pandas_dtype": "int64",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": 167.0,
+          "numeric_max": 167.0
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WEIGHT",
+          "position": 14,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "GRP_CODE",
+        "ITEM_CODE",
+        "CYCLE"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-codebook-901Y009.json",
+      "source_id": "E-CPI",
+      "encoding": "UTF-8",
+      "rows": 10,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_CODE",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_NAME",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE",
+          "position": 5,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME",
+          "position": 6,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_CODE",
+          "position": 7,
+          "wire_types": [
+            "NoneType",
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 0.3,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_NAME",
+          "position": 8,
+          "wire_types": [
+            "NoneType",
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 3,
+          "null_ratio": 0.3,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "CYCLE",
+          "position": 9,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "START_TIME",
+          "position": 10,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 6,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "END_TIME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_CNT",
+          "position": 12,
+          "wire_types": [
+            "int"
+          ],
+          "pandas_dtype": "int64",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 6,
+          "numeric_min": 41.0,
+          "numeric_max": 743.0
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WEIGHT",
+          "position": 14,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "GRP_CODE",
+        "ITEM_CODE",
+        "CYCLE"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-cpi-2026.json",
+      "source_id": "E-CPI",
+      "encoding": "UTF-8",
+      "rows": 2,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE1",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME1",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE2",
+          "position": 5,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME2",
+          "position": 6,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE3",
+          "position": 7,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME3",
+          "position": 8,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE4",
+          "position": 9,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME4",
+          "position": 10,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WGT",
+          "position": 12,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "TIME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "period code as string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_VALUE",
+          "position": 14,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "numeric parseable string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": 120.4,
+          "numeric_max": 120.73
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "ITEM_CODE1",
+        "ITEM_CODE2",
+        "ITEM_CODE3",
+        "ITEM_CODE4",
+        "TIME"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-lending-rate-2026.json",
+      "source_id": "E-LOAN",
+      "encoding": "UTF-8",
+      "rows": 1,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE1",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME1",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE2",
+          "position": 5,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME2",
+          "position": 6,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE3",
+          "position": 7,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME3",
+          "position": 8,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE4",
+          "position": 9,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME4",
+          "position": 10,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WGT",
+          "position": 12,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "TIME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "period code as string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_VALUE",
+          "position": 14,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "numeric parseable string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": 4.64,
+          "numeric_max": 4.64
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "ITEM_CODE1",
+        "ITEM_CODE2",
+        "ITEM_CODE3",
+        "ITEM_CODE4",
+        "TIME"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-extra-121Y006.json",
+      "source_id": "E-LOAN",
+      "encoding": "UTF-8",
+      "rows": 10,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_CODE",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_NAME",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE",
+          "position": 5,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME",
+          "position": 6,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_CODE",
+          "position": 7,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_NAME",
+          "position": 8,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "CYCLE",
+          "position": 9,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "START_TIME",
+          "position": 10,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "END_TIME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_CNT",
+          "position": 12,
+          "wire_types": [
+            "int"
+          ],
+          "pandas_dtype": "int64",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": 30.0,
+          "numeric_max": 370.0
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WEIGHT",
+          "position": 14,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "GRP_CODE",
+        "ITEM_CODE",
+        "CYCLE"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-extra2-121Y006.json",
+      "source_id": "E-MORT",
+      "encoding": "UTF-8",
+      "rows": 10,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_CODE",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_NAME",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE",
+          "position": 5,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME",
+          "position": 6,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_CODE",
+          "position": 7,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_NAME",
+          "position": 8,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "CYCLE",
+          "position": 9,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "START_TIME",
+          "position": 10,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "END_TIME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_CNT",
+          "position": 12,
+          "wire_types": [
+            "int"
+          ],
+          "pandas_dtype": "int64",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": 25.0,
+          "numeric_max": 302.0
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WEIGHT",
+          "position": 14,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "GRP_CODE",
+        "ITEM_CODE",
+        "CYCLE"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-extra-511Y002.json",
+      "source_id": "E-CCSI",
+      "encoding": "UTF-8",
+      "rows": 10,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_CODE",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_NAME",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE",
+          "position": 5,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 10,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME",
+          "position": 6,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 10,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_CODE",
+          "position": 7,
+          "wire_types": [
+            "NoneType",
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 0.1,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_NAME",
+          "position": 8,
+          "wire_types": [
+            "NoneType",
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 0.1,
+          "distinct_nonnull": 3,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "CYCLE",
+          "position": 9,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "START_TIME",
+          "position": 10,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "END_TIME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_CNT",
+          "position": 12,
+          "wire_types": [
+            "int"
+          ],
+          "pandas_dtype": "int64",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 4,
+          "numeric_min": 221.0,
+          "numeric_max": 4862.0
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 13,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WEIGHT",
+          "position": 14,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "GRP_CODE",
+        "ITEM_CODE",
+        "CYCLE"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-extra2-511Y002.json",
+      "source_id": "E-CCSI",
+      "encoding": "UTF-8",
+      "rows": 10,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_CODE",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "GRP_NAME",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE",
+          "position": 5,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 10,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME",
+          "position": 6,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 10,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_CODE",
+          "position": 7,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "P_ITEM_NAME",
+          "position": 8,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "CYCLE",
+          "position": 9,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "START_TIME",
+          "position": 10,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "END_TIME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_CNT",
+          "position": 12,
+          "wire_types": [
+            "int"
+          ],
+          "pandas_dtype": "int64",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": 3674.0,
+          "numeric_max": 4862.0
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 13,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WEIGHT",
+          "position": 14,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 10,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "GRP_CODE",
+        "ITEM_CODE",
+        "CYCLE"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-mortgage-rate-2026.json",
+      "source_id": "E-MORT",
+      "encoding": "UTF-8",
+      "rows": 1,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE1",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME1",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE2",
+          "position": 5,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME2",
+          "position": 6,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE3",
+          "position": 7,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME3",
+          "position": 8,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE4",
+          "position": 9,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME4",
+          "position": 10,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 11,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WGT",
+          "position": 12,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 1,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "TIME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "period code as string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_VALUE",
+          "position": 14,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "numeric parseable string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": 4.98,
+          "numeric_max": 4.98
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "ITEM_CODE1",
+        "ITEM_CODE2",
+        "ITEM_CODE3",
+        "ITEM_CODE4",
+        "TIME"
+      ],
+      "duplicate_key_rows": 0
+    },
+    {
+      "path": "data/raw/task-002/ecos-ccsi-2026.json",
+      "source_id": "E-CCSI",
+      "encoding": "UTF-8",
+      "rows": 2,
+      "columns": 14,
+      "fields": [
+        {
+          "field": "STAT_CODE",
+          "position": 1,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "STAT_NAME",
+          "position": 2,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE1",
+          "position": 3,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME1",
+          "position": 4,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE2",
+          "position": 5,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME2",
+          "position": 6,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 1,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE3",
+          "position": 7,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME3",
+          "position": 8,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_CODE4",
+          "position": 9,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "ITEM_NAME4",
+          "position": 10,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "UNIT_NAME",
+          "position": 11,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "WGT",
+          "position": 12,
+          "wire_types": [
+            "NoneType"
+          ],
+          "pandas_dtype": "object",
+          "inference": null,
+          "null_count": 2,
+          "null_ratio": 1.0,
+          "distinct_nonnull": 0,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "TIME",
+          "position": 13,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "period code as string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": null,
+          "numeric_max": null
+        },
+        {
+          "field": "DATA_VALUE",
+          "position": 14,
+          "wire_types": [
+            "str"
+          ],
+          "pandas_dtype": "object",
+          "inference": "numeric parseable string",
+          "null_count": 0,
+          "null_ratio": 0.0,
+          "distinct_nonnull": 2,
+          "numeric_min": 103.1,
+          "numeric_max": 105.4
+        }
+      ],
+      "duplicate_full_excess": 0,
+      "key": [
+        "STAT_CODE",
+        "ITEM_CODE1",
+        "ITEM_CODE2",
+        "ITEM_CODE3",
+        "ITEM_CODE4",
+        "TIME"
+      ],
+      "duplicate_key_rows": 0
+    }
+  ],
+  "base_rate_observed_column_order_variants": [
+    [
+      "STAT_CODE",
+      "STAT_NAME",
+      "ITEM_CODE1",
+      "ITEM_NAME1",
+      "ITEM_CODE2",
+      "ITEM_NAME2",
+      "ITEM_CODE3",
+      "ITEM_NAME3",
+      "ITEM_CODE4",
+      "ITEM_NAME4",
+      "UNIT_NAME",
+      "WGT",
+      "TIME",
+      "DATA_VALUE"
+    ]
+  ],
+  "calendar_join": {
+    "join_id": "J10-MACRO",
+    "scope": "ECOS nationwide monthly samples to 2021Q1–2026Q4 calendar; no spatial join",
+    "status": "PARTIALLY_VERIFIED",
+    "key": "validated YYYYMM -> analysis quarter (calendar Q-DEC)",
+    "cardinality": "many_to_one",
+    "before_left": 17,
+    "before_right": 24,
+    "invalid_month_rows": 0,
+    "after_left": 17,
+    "matched": 17,
+    "unmatched": 0,
+    "match_rate": 1.0,
+    "duplicate_right_key_rows": 0,
+    "duplicate_monthly_business_key_rows": 0,
+    "fan_out_rows": 0,
+    "measurement_values_preserved": true,
+    "matched_calendar_quarters": [
+      "2021Q1",
+      "2024Q1",
+      "2025Q1",
+      "2026Q4"
+    ],
+    "quarter_coverage": [
+      {
+        "source_id": "E-BASE",
+        "quarter": "2021Q1",
+        "rows": 3,
+        "distinct_months": 3,
+        "complete_month_coverage": true
+      },
+      {
+        "source_id": "E-BASE",
+        "quarter": "2024Q1",
+        "rows": 3,
+        "distinct_months": 3,
+        "complete_month_coverage": true
+      },
+      {
+        "source_id": "E-BASE",
+        "quarter": "2025Q1",
+        "rows": 3,
+        "distinct_months": 3,
+        "complete_month_coverage": true
+      },
+      {
+        "source_id": "E-BASE",
+        "quarter": "2026Q4",
+        "rows": 2,
+        "distinct_months": 2,
+        "complete_month_coverage": false
+      },
+      {
+        "source_id": "E-CCSI",
+        "quarter": "2026Q4",
+        "rows": 2,
+        "distinct_months": 2,
+        "complete_month_coverage": false
+      },
+      {
+        "source_id": "E-CPI",
+        "quarter": "2026Q4",
+        "rows": 2,
+        "distinct_months": 2,
+        "complete_month_coverage": false
+      },
+      {
+        "source_id": "E-LOAN",
+        "quarter": "2026Q4",
+        "rows": 1,
+        "distinct_months": 1,
+        "complete_month_coverage": false
+      },
+      {
+        "source_id": "E-MORT",
+        "quarter": "2026Q4",
+        "rows": 1,
+        "distinct_months": 1,
+        "complete_month_coverage": false
+      }
+    ],
+    "limitations": [
+      "Only sample coverage",
+      "No model aggregation or broadcasting",
+      "No published vintage proved",
+      "No population or Seoul CPI included"
+    ]
+  }
+}

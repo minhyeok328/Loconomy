@@ -1,0 +1,14 @@
+{
+  "source_id": "S-BUILDING",
+  "dataset_id": "OA-22424",
+  "path": "data/raw/task-002/seoul-building-title-oa22424.xml",
+  "detail_url": "https://data.seoul.go.kr/dataList/OA-22424/A/1/datasetView.do",
+  "request_url_template": "http://openapi.seoul.go.kr:8088/{auth}/xml/vBigDjrTitle/1/5/",
+  "request_method": "GET",
+  "authentication": "공급자 공개 예제 인증",
+  "collected_at": "2026-12-09T20:51:09.455882+09:00",
+  "published_at": null,
+  "bytes": 9873,
+  "sha256": "92b24fe4693e11547045c9275c889555b737749d5f3f36f2cc6d8bb9b3e7b852",
+  "response_rows": 5
+}
