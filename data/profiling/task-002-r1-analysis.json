@@ -1,0 +1,397 @@
+{
+  "years_read": [
+    {
+      "scope": "dong",
+      "year": 2021,
+      "store_rows": 140395,
+      "sales_rows": 70071,
+      "matched_keys": 70071,
+      "sales_only_rows": 0,
+      "store_left_after": 140395,
+      "outer_rows": 140395,
+      "sales_zero_rows_in_source": 0,
+      "sales_null_rows_in_source": 0,
+      "files": [
+        "data/raw/estimated-sales-seoul-admin-dong-2021.zip",
+        "data/raw/stores-seoul-admin-dong-2021.zip"
+      ]
+    },
+    {
+      "scope": "dong",
+      "year": 2022,
+      "store_rows": 140621,
+      "sales_rows": 69440,
+      "matched_keys": 69440,
+      "sales_only_rows": 0,
+      "store_left_after": 140621,
+      "outer_rows": 140621,
+      "sales_zero_rows_in_source": 0,
+      "sales_null_rows_in_source": 0,
+      "files": [
+        "data/raw/estimated-sales-seoul-admin-dong-2022.zip",
+        "data/raw/stores-seoul-admin-dong-2022.zip"
+      ]
+    },
+    {
+      "scope": "dong",
+      "year": 2023,
+      "store_rows": 141235,
+      "sales_rows": 68643,
+      "matched_keys": 68643,
+      "sales_only_rows": 0,
+      "store_left_after": 141235,
+      "outer_rows": 141235,
+      "sales_zero_rows_in_source": 0,
+      "sales_null_rows_in_source": 0,
+      "files": [
+        "data/raw/estimated-sales-seoul-admin-dong-2023.zip",
+        "data/raw/stores-seoul-admin-dong-2023.zip"
+      ]
+    },
+    {
+      "scope": "dong",
+      "year": 2024,
+      "store_rows": 141001,
+      "sales_rows": 67900,
+      "matched_keys": 67900,
+      "sales_only_rows": 0,
+      "store_left_after": 141001,
+      "outer_rows": 141001,
+      "sales_zero_rows_in_source": 0,
+      "sales_null_rows_in_source": 0,
+      "files": [
+        "data/raw/estimated-sales-seoul-admin-dong-2024.zip",
+        "data/raw/stores-seoul-admin-dong-2024.zip"
+      ]
+    },
+    {
+      "scope": "dong",
+      "year": 2025,
+      "store_rows": 141218,
+      "sales_rows": 67113,
+      "matched_keys": 67113,
+      "sales_only_rows": 0,
+      "store_left_after": 141218,
+      "outer_rows": 141218,
+      "sales_zero_rows_in_source": 0,
+      "sales_null_rows_in_source": 0,
+      "files": [
+        "data/raw/estimated-sales-seoul-admin-dong-2025.zip",
+        "data/raw/stores-seoul-admin-dong-2025.zip"
+      ]
+    },
+    {
+      "scope": "area",
+      "year": 2021,
+      "store_rows": 303880,
+      "sales_rows": 89150,
+      "matched_keys": 89150,
+      "sales_only_rows": 0,
+      "store_left_after": 303880,
+      "outer_rows": 303880,
+      "sales_zero_rows_in_source": 0,
+      "sales_null_rows_in_source": 0,
+      "files": [
+        "data/raw/task-002/estimated-sales-seoul-commercial-area-2021.zip",
+        "data/raw/task-002/stores-seoul-commercial-area-2021.zip"
+      ]
+    },
+    {
+      "scope": "area",
+      "year": 2022,
+      "store_rows": 305587,
+      "sales_rows": 88834,
+      "matched_keys": 88834,
+      "sales_only_rows": 0,
+      "store_left_after": 305587,
+      "outer_rows": 305587,
+      "sales_zero_rows_in_source": 0,
+      "sales_null_rows_in_source": 0,
+      "files": [
+        "data/raw/task-002-r1/estimated-sales-seoul-commercial-area-2022.zip",
+        "data/raw/task-002-r1/stores-seoul-commercial-area-2022.zip"
+      ]
+    },
+    {
+      "scope": "area",
+      "year": 2023,
+      "store_rows": 307741,
+      "sales_rows": 88246,
+      "matched_keys": 88246,
+      "sales_only_rows": 0,
+      "store_left_after": 307741,
+      "outer_rows": 307741,
+      "sales_zero_rows_in_source": 0,
+      "sales_null_rows_in_source": 0,
+      "files": [
+        "data/raw/task-002-r1/estimated-sales-seoul-commercial-area-2023.zip",
+        "data/raw/task-002-r1/stores-seoul-commercial-area-2023.zip"
+      ]
+    },
+    {
+      "scope": "area",
+      "year": 2024,
+      "store_rows": 306889,
+      "sales_rows": 87179,
+      "matched_keys": 87179,
+      "sales_only_rows": 0,
+      "store_left_after": 306889,
+      "outer_rows": 306889,
+      "sales_zero_rows_in_source": 0,
+      "sales_null_rows_in_source": 0,
+      "files": [
+        "data/raw/task-002/estimated-sales-seoul-commercial-area-2024.zip",
+        "data/raw/task-002/stores-seoul-commercial-area-2024.zip"
+      ]
+    },
+    {
+      "scope": "area",
+      "year": 2025,
+      "store_rows": 304775,
+      "sales_rows": 85732,
+      "matched_keys": 85732,
+      "sales_only_rows": 0,
+      "store_left_after": 304775,
+      "outer_rows": 304775,
+      "sales_zero_rows_in_source": 0,
+      "sales_null_rows_in_source": 0,
+      "files": [
+        "data/raw/task-002/estimated-sales-seoul-commercial-area-2025.zip",
+        "data/raw/task-002/stores-seoul-commercial-area-2025.zip"
+      ]
+    }
+  ],
+  "ecos": {
+    "E-BASE": {
+      "file": "data/raw/task-002-r1/ecos-e-base-20261210T125418433092.json",
+      "table_code": "722Y001",
+      "item_codes": [
+        "0101000"
+      ],
+      "units": [
+        "연%"
+      ],
+      "rows": 71,
+      "reported_rows": 71,
+      "truncated": false,
+      "columns": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "ITEM_CODE1",
+        "ITEM_NAME1",
+        "ITEM_CODE2",
+        "ITEM_NAME2",
+        "ITEM_CODE3",
+        "ITEM_NAME3",
+        "ITEM_CODE4",
+        "ITEM_NAME4",
+        "UNIT_NAME",
+        "WGT",
+        "TIME",
+        "DATA_VALUE"
+      ],
+      "dtype": {
+        "STAT_CODE": "object",
+        "STAT_NAME": "object",
+        "ITEM_CODE1": "object",
+        "ITEM_NAME1": "object",
+        "ITEM_CODE2": "object",
+        "ITEM_NAME2": "object",
+        "ITEM_CODE3": "object",
+        "ITEM_NAME3": "object",
+        "ITEM_CODE4": "object",
+        "ITEM_NAME4": "object",
+        "UNIT_NAME": "object",
+        "WGT": "object",
+        "TIME": "object",
+        "DATA_VALUE": "object"
+      },
+      "start_month": "2021-01",
+      "end_month": "2026-11",
+      "missing_months": [],
+      "invalid_months": 0,
+      "invalid_values": 0,
+      "duplicate_key_rows": 0,
+      "complete_quarters": 23,
+      "partial_quarters": {
+        "2026Q4": 2
+      },
+      "previous_task_overlapping_months": 11,
+      "months_changed_from_previous_task": []
+    },
+    "E-MORT": {
+      "file": "data/raw/task-002-r1/ecos-e-mort-20261210T125418433092.json",
+      "table_code": "121Y006",
+      "item_codes": [
+        "BECBLA0302"
+      ],
+      "units": [
+        "연리%"
+      ],
+      "rows": 70,
+      "reported_rows": 70,
+      "truncated": false,
+      "columns": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "ITEM_CODE1",
+        "ITEM_NAME1",
+        "ITEM_CODE2",
+        "ITEM_NAME2",
+        "ITEM_CODE3",
+        "ITEM_NAME3",
+        "ITEM_CODE4",
+        "ITEM_NAME4",
+        "UNIT_NAME",
+        "WGT",
+        "TIME",
+        "DATA_VALUE"
+      ],
+      "dtype": {
+        "STAT_CODE": "object",
+        "STAT_NAME": "object",
+        "ITEM_CODE1": "object",
+        "ITEM_NAME1": "object",
+        "ITEM_CODE2": "object",
+        "ITEM_NAME2": "object",
+        "ITEM_CODE3": "object",
+        "ITEM_NAME3": "object",
+        "ITEM_CODE4": "object",
+        "ITEM_NAME4": "object",
+        "UNIT_NAME": "object",
+        "WGT": "object",
+        "TIME": "object",
+        "DATA_VALUE": "object"
+      },
+      "start_month": "2021-01",
+      "end_month": "2026-10",
+      "missing_months": [],
+      "invalid_months": 0,
+      "invalid_values": 0,
+      "duplicate_key_rows": 0,
+      "complete_quarters": 23,
+      "partial_quarters": {
+        "2026Q4": 1
+      },
+      "previous_task_overlapping_months": 1,
+      "months_changed_from_previous_task": []
+    },
+    "E-CPI": {
+      "file": "data/raw/task-002-r1/ecos-e-cpi-20261210T125418433092.json",
+      "table_code": "901Y009",
+      "item_codes": [
+        "0"
+      ],
+      "units": [
+        "2020=100"
+      ],
+      "rows": 71,
+      "reported_rows": 71,
+      "truncated": false,
+      "columns": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "ITEM_CODE1",
+        "ITEM_NAME1",
+        "ITEM_CODE2",
+        "ITEM_NAME2",
+        "ITEM_CODE3",
+        "ITEM_NAME3",
+        "ITEM_CODE4",
+        "ITEM_NAME4",
+        "UNIT_NAME",
+        "WGT",
+        "TIME",
+        "DATA_VALUE"
+      ],
+      "dtype": {
+        "STAT_CODE": "object",
+        "STAT_NAME": "object",
+        "ITEM_CODE1": "object",
+        "ITEM_NAME1": "object",
+        "ITEM_CODE2": "object",
+        "ITEM_NAME2": "object",
+        "ITEM_CODE3": "object",
+        "ITEM_NAME3": "object",
+        "ITEM_CODE4": "object",
+        "ITEM_NAME4": "object",
+        "UNIT_NAME": "object",
+        "WGT": "object",
+        "TIME": "object",
+        "DATA_VALUE": "object"
+      },
+      "start_month": "2021-01",
+      "end_month": "2026-11",
+      "missing_months": [],
+      "invalid_months": 0,
+      "invalid_values": 0,
+      "duplicate_key_rows": 0,
+      "complete_quarters": 23,
+      "partial_quarters": {
+        "2026Q4": 2
+      },
+      "previous_task_overlapping_months": 2,
+      "months_changed_from_previous_task": []
+    },
+    "E-CCSI": {
+      "file": "data/raw/task-002-r1/ecos-e-ccsi-20261210T125418433092.json",
+      "table_code": "511Y002",
+      "item_codes": [
+        "FME",
+        "99988"
+      ],
+      "units": [
+        null
+      ],
+      "rows": 71,
+      "reported_rows": 71,
+      "truncated": false,
+      "columns": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "ITEM_CODE1",
+        "ITEM_NAME1",
+        "ITEM_CODE2",
+        "ITEM_NAME2",
+        "ITEM_CODE3",
+        "ITEM_NAME3",
+        "ITEM_CODE4",
+        "ITEM_NAME4",
+        "UNIT_NAME",
+        "WGT",
+        "TIME",
+        "DATA_VALUE"
+      ],
+      "dtype": {
+        "STAT_CODE": "object",
+        "STAT_NAME": "object",
+        "ITEM_CODE1": "object",
+        "ITEM_NAME1": "object",
+        "ITEM_CODE2": "object",
+        "ITEM_NAME2": "object",
+        "ITEM_CODE3": "object",
+        "ITEM_NAME3": "object",
+        "ITEM_CODE4": "object",
+        "ITEM_NAME4": "object",
+        "UNIT_NAME": "object",
+        "WGT": "object",
+        "TIME": "object",
+        "DATA_VALUE": "object"
+      },
+      "start_month": "2021-01",
+      "end_month": "2026-11",
+      "missing_months": [],
+      "invalid_months": 0,
+      "invalid_values": 0,
+      "duplicate_key_rows": 0,
+      "complete_quarters": 23,
+      "partial_quarters": {
+        "2026Q4": 2
+      },
+      "previous_task_overlapping_months": 2,
+      "months_changed_from_previous_task": []
+    }
+  },
+  "complete_cpi_quarters": 23,
+  "forecasts_or_model_training": false
+}

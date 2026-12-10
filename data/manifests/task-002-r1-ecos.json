@@ -1,0 +1,386 @@
+{
+  "credential_environment_variable": "ECOS_API_KEY",
+  "checked_at": "2026-12-10T12:54:19+09:00",
+  "files": [
+    {
+      "source_id": "E-BASE",
+      "url_template": "https://ecos.bok.or.kr/api/StatisticSearch/{redacted}/json/kr/1/100/722Y001/M/202101/202612/0101000",
+      "method": "GET",
+      "parameters": {
+        "table": "722Y001",
+        "items": [
+          "0101000"
+        ],
+        "periodicity": "M",
+        "start": "202101",
+        "end": "202612",
+        "rows": [
+          1,
+          100
+        ]
+      },
+      "checked_at": "2026-12-10T12:54:18+09:00",
+      "series": "E-BASE",
+      "credential_present": true,
+      "http_status": 200,
+      "api_code": null,
+      "reported_rows": 71,
+      "returned_rows": 71,
+      "fields": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "ITEM_CODE1",
+        "ITEM_NAME1",
+        "ITEM_CODE2",
+        "ITEM_NAME2",
+        "ITEM_CODE3",
+        "ITEM_NAME3",
+        "ITEM_CODE4",
+        "ITEM_NAME4",
+        "UNIT_NAME",
+        "WGT",
+        "TIME",
+        "DATA_VALUE"
+      ],
+      "authenticated_data_returned": true,
+      "path": "data/raw/task-002-r1/ecos-e-base-20261210T125418433092.json",
+      "collected_at": "2026-12-10T12:54:18+09:00",
+      "size_bytes": 23338,
+      "sha256": "091ebe406edaa1bd5d6d6f9856eab1ee6f06f953674380a7e1cef01aea99e677",
+      "published_at": null
+    },
+    {
+      "source_id": "E-MORT",
+      "url_template": "https://ecos.bok.or.kr/api/StatisticSearch/{redacted}/json/kr/1/100/121Y006/M/202101/202612/BECBLA0302",
+      "method": "GET",
+      "parameters": {
+        "table": "121Y006",
+        "items": [
+          "BECBLA0302"
+        ],
+        "periodicity": "M",
+        "start": "202101",
+        "end": "202612",
+        "rows": [
+          1,
+          100
+        ]
+      },
+      "checked_at": "2026-12-10T12:54:18+09:00",
+      "series": "E-MORT",
+      "credential_present": true,
+      "http_status": 200,
+      "api_code": null,
+      "reported_rows": 70,
+      "returned_rows": 70,
+      "fields": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "ITEM_CODE1",
+        "ITEM_NAME1",
+        "ITEM_CODE2",
+        "ITEM_NAME2",
+        "ITEM_CODE3",
+        "ITEM_NAME3",
+        "ITEM_CODE4",
+        "ITEM_NAME4",
+        "UNIT_NAME",
+        "WGT",
+        "TIME",
+        "DATA_VALUE"
+      ],
+      "authenticated_data_returned": true,
+      "path": "data/raw/task-002-r1/ecos-e-mort-20261210T125418433092.json",
+      "collected_at": "2026-12-10T12:54:18+09:00",
+      "size_bytes": 23566,
+      "sha256": "c07670a393cb13a79defafd09789911d4ead11cbeed0698816ff862a698362cf",
+      "published_at": null
+    },
+    {
+      "source_id": "E-CPI",
+      "url_template": "https://ecos.bok.or.kr/api/StatisticSearch/{redacted}/json/kr/1/100/901Y009/M/202101/202612/0",
+      "method": "GET",
+      "parameters": {
+        "table": "901Y009",
+        "items": [
+          "0"
+        ],
+        "periodicity": "M",
+        "start": "202101",
+        "end": "202612",
+        "rows": [
+          1,
+          100
+        ]
+      },
+      "checked_at": "2026-12-10T12:54:18+09:00",
+      "series": "E-CPI",
+      "credential_present": true,
+      "http_status": 200,
+      "api_code": null,
+      "reported_rows": 71,
+      "returned_rows": 71,
+      "fields": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "ITEM_CODE1",
+        "ITEM_NAME1",
+        "ITEM_CODE2",
+        "ITEM_NAME2",
+        "ITEM_CODE3",
+        "ITEM_NAME3",
+        "ITEM_CODE4",
+        "ITEM_NAME4",
+        "UNIT_NAME",
+        "WGT",
+        "TIME",
+        "DATA_VALUE"
+      ],
+      "authenticated_data_returned": true,
+      "path": "data/raw/task-002-r1/ecos-e-cpi-20261210T125418433092.json",
+      "collected_at": "2026-12-10T12:54:18+09:00",
+      "size_bytes": 20704,
+      "sha256": "711de509e0b944f20108cb1060d08360a92cdbffa75e656b18e7870b4215f2fa",
+      "published_at": null
+    },
+    {
+      "source_id": "E-CCSI",
+      "url_template": "https://ecos.bok.or.kr/api/StatisticSearch/{redacted}/json/kr/1/100/511Y002/M/202101/202612/FME/99988",
+      "method": "GET",
+      "parameters": {
+        "table": "511Y002",
+        "items": [
+          "FME",
+          "99988"
+        ],
+        "periodicity": "M",
+        "start": "202101",
+        "end": "202612",
+        "rows": [
+          1,
+          100
+        ]
+      },
+      "checked_at": "2026-12-10T12:54:18+09:00",
+      "series": "E-CCSI",
+      "credential_present": true,
+      "http_status": 200,
+      "api_code": null,
+      "reported_rows": 71,
+      "returned_rows": 71,
+      "fields": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "ITEM_CODE1",
+        "ITEM_NAME1",
+        "ITEM_CODE2",
+        "ITEM_NAME2",
+        "ITEM_CODE3",
+        "ITEM_NAME3",
+        "ITEM_CODE4",
+        "ITEM_NAME4",
+        "UNIT_NAME",
+        "WGT",
+        "TIME",
+        "DATA_VALUE"
+      ],
+      "authenticated_data_returned": true,
+      "path": "data/raw/task-002-r1/ecos-e-ccsi-20261210T125418433092.json",
+      "collected_at": "2026-12-10T12:54:19+09:00",
+      "size_bytes": 23088,
+      "sha256": "69cc449f6d457f49ac9881f49e1582b8d6bb5773f5c8ecc5567372beb5771843",
+      "published_at": null
+    }
+  ],
+  "requests": [
+    {
+      "source_id": "E-BASE",
+      "url_template": "https://ecos.bok.or.kr/api/StatisticSearch/{redacted}/json/kr/1/100/722Y001/M/202101/202612/0101000",
+      "method": "GET",
+      "parameters": {
+        "table": "722Y001",
+        "items": [
+          "0101000"
+        ],
+        "periodicity": "M",
+        "start": "202101",
+        "end": "202612",
+        "rows": [
+          1,
+          100
+        ]
+      },
+      "checked_at": "2026-12-10T12:54:18+09:00",
+      "series": "E-BASE",
+      "credential_present": true,
+      "http_status": 200,
+      "api_code": null,
+      "reported_rows": 71,
+      "returned_rows": 71,
+      "fields": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "ITEM_CODE1",
+        "ITEM_NAME1",
+        "ITEM_CODE2",
+        "ITEM_NAME2",
+        "ITEM_CODE3",
+        "ITEM_NAME3",
+        "ITEM_CODE4",
+        "ITEM_NAME4",
+        "UNIT_NAME",
+        "WGT",
+        "TIME",
+        "DATA_VALUE"
+      ],
+      "authenticated_data_returned": true,
+      "path": "data/raw/task-002-r1/ecos-e-base-20261210T125418433092.json",
+      "collected_at": "2026-12-10T12:54:18+09:00",
+      "size_bytes": 23338,
+      "sha256": "091ebe406edaa1bd5d6d6f9856eab1ee6f06f953674380a7e1cef01aea99e677",
+      "published_at": null
+    },
+    {
+      "source_id": "E-MORT",
+      "url_template": "https://ecos.bok.or.kr/api/StatisticSearch/{redacted}/json/kr/1/100/121Y006/M/202101/202612/BECBLA0302",
+      "method": "GET",
+      "parameters": {
+        "table": "121Y006",
+        "items": [
+          "BECBLA0302"
+        ],
+        "periodicity": "M",
+        "start": "202101",
+        "end": "202612",
+        "rows": [
+          1,
+          100
+        ]
+      },
+      "checked_at": "2026-12-10T12:54:18+09:00",
+      "series": "E-MORT",
+      "credential_present": true,
+      "http_status": 200,
+      "api_code": null,
+      "reported_rows": 70,
+      "returned_rows": 70,
+      "fields": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "ITEM_CODE1",
+        "ITEM_NAME1",
+        "ITEM_CODE2",
+        "ITEM_NAME2",
+        "ITEM_CODE3",
+        "ITEM_NAME3",
+        "ITEM_CODE4",
+        "ITEM_NAME4",
+        "UNIT_NAME",
+        "WGT",
+        "TIME",
+        "DATA_VALUE"
+      ],
+      "authenticated_data_returned": true,
+      "path": "data/raw/task-002-r1/ecos-e-mort-20261210T125418433092.json",
+      "collected_at": "2026-12-10T12:54:18+09:00",
+      "size_bytes": 23566,
+      "sha256": "c07670a393cb13a79defafd09789911d4ead11cbeed0698816ff862a698362cf",
+      "published_at": null
+    },
+    {
+      "source_id": "E-CPI",
+      "url_template": "https://ecos.bok.or.kr/api/StatisticSearch/{redacted}/json/kr/1/100/901Y009/M/202101/202612/0",
+      "method": "GET",
+      "parameters": {
+        "table": "901Y009",
+        "items": [
+          "0"
+        ],
+        "periodicity": "M",
+        "start": "202101",
+        "end": "202612",
+        "rows": [
+          1,
+          100
+        ]
+      },
+      "checked_at": "2026-12-10T12:54:18+09:00",
+      "series": "E-CPI",
+      "credential_present": true,
+      "http_status": 200,
+      "api_code": null,
+      "reported_rows": 71,
+      "returned_rows": 71,
+      "fields": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "ITEM_CODE1",
+        "ITEM_NAME1",
+        "ITEM_CODE2",
+        "ITEM_NAME2",
+        "ITEM_CODE3",
+        "ITEM_NAME3",
+        "ITEM_CODE4",
+        "ITEM_NAME4",
+        "UNIT_NAME",
+        "WGT",
+        "TIME",
+        "DATA_VALUE"
+      ],
+      "authenticated_data_returned": true,
+      "path": "data/raw/task-002-r1/ecos-e-cpi-20261210T125418433092.json",
+      "collected_at": "2026-12-10T12:54:18+09:00",
+      "size_bytes": 20704,
+      "sha256": "711de509e0b944f20108cb1060d08360a92cdbffa75e656b18e7870b4215f2fa",
+      "published_at": null
+    },
+    {
+      "source_id": "E-CCSI",
+      "url_template": "https://ecos.bok.or.kr/api/StatisticSearch/{redacted}/json/kr/1/100/511Y002/M/202101/202612/FME/99988",
+      "method": "GET",
+      "parameters": {
+        "table": "511Y002",
+        "items": [
+          "FME",
+          "99988"
+        ],
+        "periodicity": "M",
+        "start": "202101",
+        "end": "202612",
+        "rows": [
+          1,
+          100
+        ]
+      },
+      "checked_at": "2026-12-10T12:54:18+09:00",
+      "series": "E-CCSI",
+      "credential_present": true,
+      "http_status": 200,
+      "api_code": null,
+      "reported_rows": 71,
+      "returned_rows": 71,
+      "fields": [
+        "STAT_CODE",
+        "STAT_NAME",
+        "ITEM_CODE1",
+        "ITEM_NAME1",
+        "ITEM_CODE2",
+        "ITEM_NAME2",
+        "ITEM_CODE3",
+        "ITEM_NAME3",
+        "ITEM_CODE4",
+        "ITEM_NAME4",
+        "UNIT_NAME",
+        "WGT",
+        "TIME",
+        "DATA_VALUE"
+      ],
+      "authenticated_data_returned": true,
+      "path": "data/raw/task-002-r1/ecos-e-ccsi-20261210T125418433092.json",
+      "collected_at": "2026-12-10T12:54:19+09:00",
+      "size_bytes": 23088,
+      "sha256": "69cc449f6d457f49ac9881f49e1582b8d6bb5773f5c8ecc5567372beb5771843",
+      "published_at": null
+    }
+  ]
+}

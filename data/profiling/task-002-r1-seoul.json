@@ -1,0 +1,6564 @@
+{
+  "annual_files": {
+    "C-SALES-DONG": {
+      "2021": {
+        "path": "data/raw/estimated-sales-seoul-admin-dong-2021.zip",
+        "member": "서울시_상권분석서비스(추정매출-행정동)_2021년.csv",
+        "rows": 70071,
+        "columns": [
+          "기준_년분기_코드",
+          "행정동_코드",
+          "행정동_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "당월_매출_금액",
+          "당월_매출_건수",
+          "주중_매출_금액",
+          "주말_매출_금액",
+          "월요일_매출_금액",
+          "화요일_매출_금액",
+          "수요일_매출_금액",
+          "목요일_매출_금액",
+          "금요일_매출_금액",
+          "토요일_매출_금액",
+          "일요일_매출_금액",
+          "시간대_00~06_매출_금액",
+          "시간대_06~11_매출_금액",
+          "시간대_11~14_매출_금액",
+          "시간대_14~17_매출_금액",
+          "시간대_17~21_매출_금액",
+          "시간대_21~24_매출_금액",
+          "남성_매출_금액",
+          "여성_매출_금액",
+          "연령대_10_매출_금액",
+          "연령대_20_매출_금액",
+          "연령대_30_매출_금액",
+          "연령대_40_매출_금액",
+          "연령대_50_매출_금액",
+          "연령대_60_이상_매출_금액",
+          "주중_매출_건수",
+          "주말_매출_건수",
+          "월요일_매출_건수",
+          "화요일_매출_건수",
+          "수요일_매출_건수",
+          "목요일_매출_건수",
+          "금요일_매출_건수",
+          "토요일_매출_건수",
+          "일요일_매출_건수",
+          "시간대_건수~06_매출_건수",
+          "시간대_건수~11_매출_건수",
+          "시간대_건수~14_매출_건수",
+          "시간대_건수~17_매출_건수",
+          "시간대_건수~21_매출_건수",
+          "시간대_건수~24_매출_건수",
+          "남성_매출_건수",
+          "여성_매출_건수",
+          "연령대_10_매출_건수",
+          "연령대_20_매출_건수",
+          "연령대_30_매출_건수",
+          "연령대_40_매출_건수",
+          "연령대_50_매출_건수",
+          "연령대_60_이상_매출_건수"
+        ],
+        "periods": {
+          "20211": {
+            "rows": 17536,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 3,
+            "max_industries_per_region": 61
+          },
+          "20212": {
+            "rows": 17541,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 3,
+            "max_industries_per_region": 60
+          },
+          "20213": {
+            "rows": 17514,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 3,
+            "max_industries_per_region": 59
+          },
+          "20214": {
+            "rows": 17480,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 3,
+            "max_industries_per_region": 59
+          }
+        }
+      },
+      "2022": {
+        "path": "data/raw/estimated-sales-seoul-admin-dong-2022.zip",
+        "member": "서울시_상권분석서비스(추정매출-행정동)_2022년.csv",
+        "rows": 69440,
+        "columns": [
+          "기준_년분기_코드",
+          "행정동_코드",
+          "행정동_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "당월_매출_금액",
+          "당월_매출_건수",
+          "주중_매출_금액",
+          "주말_매출_금액",
+          "월요일_매출_금액",
+          "화요일_매출_금액",
+          "수요일_매출_금액",
+          "목요일_매출_금액",
+          "금요일_매출_금액",
+          "토요일_매출_금액",
+          "일요일_매출_금액",
+          "시간대_00~06_매출_금액",
+          "시간대_06~11_매출_금액",
+          "시간대_11~14_매출_금액",
+          "시간대_14~17_매출_금액",
+          "시간대_17~21_매출_금액",
+          "시간대_21~24_매출_금액",
+          "남성_매출_금액",
+          "여성_매출_금액",
+          "연령대_10_매출_금액",
+          "연령대_20_매출_금액",
+          "연령대_30_매출_금액",
+          "연령대_40_매출_금액",
+          "연령대_50_매출_금액",
+          "연령대_60_이상_매출_금액",
+          "주중_매출_건수",
+          "주말_매출_건수",
+          "월요일_매출_건수",
+          "화요일_매출_건수",
+          "수요일_매출_건수",
+          "목요일_매출_건수",
+          "금요일_매출_건수",
+          "토요일_매출_건수",
+          "일요일_매출_건수",
+          "시간대_건수~06_매출_건수",
+          "시간대_건수~11_매출_건수",
+          "시간대_건수~14_매출_건수",
+          "시간대_건수~17_매출_건수",
+          "시간대_건수~21_매출_건수",
+          "시간대_건수~24_매출_건수",
+          "남성_매출_건수",
+          "여성_매출_건수",
+          "연령대_10_매출_건수",
+          "연령대_20_매출_건수",
+          "연령대_30_매출_건수",
+          "연령대_40_매출_건수",
+          "연령대_50_매출_건수",
+          "연령대_60_이상_매출_건수"
+        ],
+        "periods": {
+          "20221": {
+            "rows": 17394,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 3,
+            "max_industries_per_region": 60
+          },
+          "20222": {
+            "rows": 17401,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 3,
+            "max_industries_per_region": 61
+          },
+          "20223": {
+            "rows": 17346,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 3,
+            "max_industries_per_region": 59
+          },
+          "20224": {
+            "rows": 17299,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 2,
+            "max_industries_per_region": 59
+          }
+        }
+      },
+      "2023": {
+        "path": "data/raw/estimated-sales-seoul-admin-dong-2023.zip",
+        "member": "서울시_상권분석서비스(추정매출-행정동)_2023년.csv",
+        "rows": 68643,
+        "columns": [
+          "기준_년분기_코드",
+          "행정동_코드",
+          "행정동_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "당월_매출_금액",
+          "당월_매출_건수",
+          "주중_매출_금액",
+          "주말_매출_금액",
+          "월요일_매출_금액",
+          "화요일_매출_금액",
+          "수요일_매출_금액",
+          "목요일_매출_금액",
+          "금요일_매출_금액",
+          "토요일_매출_금액",
+          "일요일_매출_금액",
+          "시간대_00~06_매출_금액",
+          "시간대_06~11_매출_금액",
+          "시간대_11~14_매출_금액",
+          "시간대_14~17_매출_금액",
+          "시간대_17~21_매출_금액",
+          "시간대_21~24_매출_금액",
+          "남성_매출_금액",
+          "여성_매출_금액",
+          "연령대_10_매출_금액",
+          "연령대_20_매출_금액",
+          "연령대_30_매출_금액",
+          "연령대_40_매출_금액",
+          "연령대_50_매출_금액",
+          "연령대_60_이상_매출_금액",
+          "주중_매출_건수",
+          "주말_매출_건수",
+          "월요일_매출_건수",
+          "화요일_매출_건수",
+          "수요일_매출_건수",
+          "목요일_매출_건수",
+          "금요일_매출_건수",
+          "토요일_매출_건수",
+          "일요일_매출_건수",
+          "시간대_건수~06_매출_건수",
+          "시간대_건수~11_매출_건수",
+          "시간대_건수~14_매출_건수",
+          "시간대_건수~17_매출_건수",
+          "시간대_건수~21_매출_건수",
+          "시간대_건수~24_매출_건수",
+          "남성_매출_건수",
+          "여성_매출_건수",
+          "연령대_10_매출_건수",
+          "연령대_20_매출_건수",
+          "연령대_30_매출_건수",
+          "연령대_40_매출_건수",
+          "연령대_50_매출_건수",
+          "연령대_60_이상_매출_건수"
+        ],
+        "periods": {
+          "20231": {
+            "rows": 17188,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 2,
+            "max_industries_per_region": 60
+          },
+          "20232": {
+            "rows": 17196,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 2,
+            "max_industries_per_region": 60
+          },
+          "20233": {
+            "rows": 17137,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 3,
+            "max_industries_per_region": 60
+          },
+          "20234": {
+            "rows": 17122,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 2,
+            "max_industries_per_region": 60
+          }
+        }
+      },
+      "2024": {
+        "path": "data/raw/estimated-sales-seoul-admin-dong-2024.zip",
+        "member": "서울시 상권분석서비스(추정매출-행정동)_2024년.csv",
+        "rows": 67900,
+        "columns": [
+          "기준_년분기_코드",
+          "행정동_코드",
+          "행정동_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "당월_매출_금액",
+          "당월_매출_건수",
+          "주중_매출_금액",
+          "주말_매출_금액",
+          "월요일_매출_금액",
+          "화요일_매출_금액",
+          "수요일_매출_금액",
+          "목요일_매출_금액",
+          "금요일_매출_금액",
+          "토요일_매출_금액",
+          "일요일_매출_금액",
+          "시간대_00~06_매출_금액",
+          "시간대_06~11_매출_금액",
+          "시간대_11~14_매출_금액",
+          "시간대_14~17_매출_금액",
+          "시간대_17~21_매출_금액",
+          "시간대_21~24_매출_금액",
+          "남성_매출_금액",
+          "여성_매출_금액",
+          "연령대_10_매출_금액",
+          "연령대_20_매출_금액",
+          "연령대_30_매출_금액",
+          "연령대_40_매출_금액",
+          "연령대_50_매출_금액",
+          "연령대_60_이상_매출_금액",
+          "주중_매출_건수",
+          "주말_매출_건수",
+          "월요일_매출_건수",
+          "화요일_매출_건수",
+          "수요일_매출_건수",
+          "목요일_매출_건수",
+          "금요일_매출_건수",
+          "토요일_매출_건수",
+          "일요일_매출_건수",
+          "시간대_건수~06_매출_건수",
+          "시간대_건수~11_매출_건수",
+          "시간대_건수~14_매출_건수",
+          "시간대_건수~17_매출_건수",
+          "시간대_건수~21_매출_건수",
+          "시간대_건수~24_매출_건수",
+          "남성_매출_건수",
+          "여성_매출_건수",
+          "연령대_10_매출_건수",
+          "연령대_20_매출_건수",
+          "연령대_30_매출_건수",
+          "연령대_40_매출_건수",
+          "연령대_50_매출_건수",
+          "연령대_60_이상_매출_건수"
+        ],
+        "periods": {
+          "20241": {
+            "rows": 17044,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 3,
+            "max_industries_per_region": 58
+          },
+          "20242": {
+            "rows": 17048,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 3,
+            "max_industries_per_region": 59
+          },
+          "20243": {
+            "rows": 16937,
+            "regions": 424,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 2,
+            "max_industries_per_region": 58
+          },
+          "20244": {
+            "rows": 16871,
+            "regions": 424,
+            "industries": 62,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 2,
+            "max_industries_per_region": 58
+          }
+        }
+      },
+      "2025": {
+        "path": "data/raw/estimated-sales-seoul-admin-dong-2025.zip",
+        "member": "서울시 상권분석서비스(추정매출-행정동)_2025년.csv",
+        "rows": 67113,
+        "columns": [
+          "기준_년분기_코드",
+          "행정동_코드",
+          "행정동_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "당월_매출_금액",
+          "당월_매출_건수",
+          "주중_매출_금액",
+          "주말_매출_금액",
+          "월요일_매출_금액",
+          "화요일_매출_금액",
+          "수요일_매출_금액",
+          "목요일_매출_금액",
+          "금요일_매출_금액",
+          "토요일_매출_금액",
+          "일요일_매출_금액",
+          "시간대_00~06_매출_금액",
+          "시간대_06~11_매출_금액",
+          "시간대_11~14_매출_금액",
+          "시간대_14~17_매출_금액",
+          "시간대_17~21_매출_금액",
+          "시간대_21~24_매출_금액",
+          "남성_매출_금액",
+          "여성_매출_금액",
+          "연령대_10_매출_금액",
+          "연령대_20_매출_금액",
+          "연령대_30_매출_금액",
+          "연령대_40_매출_금액",
+          "연령대_50_매출_금액",
+          "연령대_60_이상_매출_금액",
+          "주중_매출_건수",
+          "주말_매출_건수",
+          "월요일_매출_건수",
+          "화요일_매출_건수",
+          "수요일_매출_건수",
+          "목요일_매출_건수",
+          "금요일_매출_건수",
+          "토요일_매출_건수",
+          "일요일_매출_건수",
+          "시간대_건수~06_매출_건수",
+          "시간대_건수~11_매출_건수",
+          "시간대_건수~14_매출_건수",
+          "시간대_건수~17_매출_건수",
+          "시간대_건수~21_매출_건수",
+          "시간대_건수~24_매출_건수",
+          "남성_매출_건수",
+          "여성_매출_건수",
+          "연령대_10_매출_건수",
+          "연령대_20_매출_건수",
+          "연령대_30_매출_건수",
+          "연령대_40_매출_건수",
+          "연령대_50_매출_건수",
+          "연령대_60_이상_매출_건수"
+        ],
+        "periods": {
+          "20251": {
+            "rows": 16770,
+            "regions": 425,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 2,
+            "max_industries_per_region": 58
+          },
+          "20252": {
+            "rows": 16794,
+            "regions": 425,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 2,
+            "max_industries_per_region": 59
+          },
+          "20253": {
+            "rows": 16831,
+            "regions": 425,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 2,
+            "max_industries_per_region": 60
+          },
+          "20254": {
+            "rows": 16718,
+            "regions": 425,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 2,
+            "max_industries_per_region": 60
+          }
+        }
+      }
+    },
+    "C-STORES-DONG": {
+      "2021": {
+        "path": "data/raw/stores-seoul-admin-dong-2021.zip",
+        "member": "서울시_상권분석서비스(점포-행정동)_2021년.csv",
+        "rows": 140395,
+        "columns": [
+          "기준_년분기_코드",
+          "행정동_코드",
+          "행정동_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "점포_수",
+          "유사_업종_점포_수",
+          "개업_율",
+          "개업_점포_수",
+          "폐업_률",
+          "폐업_점포_수",
+          "프랜차이즈_점포_수"
+        ],
+        "periods": {
+          "20211": {
+            "rows": 35105,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 19,
+            "max_industries_per_region": 99
+          },
+          "20212": {
+            "rows": 35088,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 18,
+            "max_industries_per_region": 99
+          },
+          "20213": {
+            "rows": 35081,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 19,
+            "max_industries_per_region": 98
+          },
+          "20214": {
+            "rows": 35121,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 19,
+            "max_industries_per_region": 98
+          }
+        }
+      },
+      "2022": {
+        "path": "data/raw/stores-seoul-admin-dong-2022.zip",
+        "member": "서울시_상권분석서비스(점포-행정동)_2022년.csv",
+        "rows": 140621,
+        "columns": [
+          "기준_년분기_코드",
+          "행정동_코드",
+          "행정동_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "점포_수",
+          "유사_업종_점포_수",
+          "개업_율",
+          "개업_점포_수",
+          "폐업_률",
+          "폐업_점포_수",
+          "프랜차이즈_점포_수"
+        ],
+        "periods": {
+          "20221": {
+            "rows": 35124,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 18,
+            "max_industries_per_region": 98
+          },
+          "20222": {
+            "rows": 35129,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 18,
+            "max_industries_per_region": 99
+          },
+          "20223": {
+            "rows": 35160,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 18,
+            "max_industries_per_region": 99
+          },
+          "20224": {
+            "rows": 35208,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 18,
+            "max_industries_per_region": 99
+          }
+        }
+      },
+      "2023": {
+        "path": "data/raw/stores-seoul-admin-dong-2023.zip",
+        "member": "서울시 상권분석서비스(점포-행정동)_2023년.csv",
+        "rows": 141235,
+        "columns": [
+          "기준_년분기_코드",
+          "행정동_코드",
+          "행정동_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "점포_수",
+          "유사_업종_점포_수",
+          "개업_율",
+          "개업_점포_수",
+          "폐업_률",
+          "폐업_점포_수",
+          "프랜차이즈_점포_수"
+        ],
+        "periods": {
+          "20231": {
+            "rows": 35261,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 17,
+            "max_industries_per_region": 99
+          },
+          "20232": {
+            "rows": 35282,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 17,
+            "max_industries_per_region": 99
+          },
+          "20233": {
+            "rows": 35331,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 17,
+            "max_industries_per_region": 99
+          },
+          "20234": {
+            "rows": 35361,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 17,
+            "max_industries_per_region": 99
+          }
+        }
+      },
+      "2024": {
+        "path": "data/raw/stores-seoul-admin-dong-2024.zip",
+        "member": "서울시 상권분석서비스(점포-행정동)_2024년.csv",
+        "rows": 141001,
+        "columns": [
+          "기준_년분기_코드",
+          "행정동_코드",
+          "행정동_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "점포_수",
+          "유사_업종_점포_수",
+          "개업_율",
+          "개업_점포_수",
+          "폐업_률",
+          "폐업_점포_수",
+          "프랜차이즈_점포_수"
+        ],
+        "periods": {
+          "20241": {
+            "rows": 35330,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 17,
+            "max_industries_per_region": 99
+          },
+          "20242": {
+            "rows": 35267,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 16,
+            "max_industries_per_region": 99
+          },
+          "20243": {
+            "rows": 35207,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 16,
+            "max_industries_per_region": 99
+          },
+          "20244": {
+            "rows": 35197,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 19,
+            "max_industries_per_region": 100
+          }
+        }
+      },
+      "2025": {
+        "path": "data/raw/stores-seoul-admin-dong-2025.zip",
+        "member": "서울시 상권분석서비스(점포-행정동)_2025년.csv",
+        "rows": 141218,
+        "columns": [
+          "기준_년분기_코드",
+          "행정동_코드",
+          "행정동_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "점포_수",
+          "유사_업종_점포_수",
+          "개업_율",
+          "개업_점포_수",
+          "폐업_률",
+          "폐업_점포_수",
+          "프랜차이즈_점포_수"
+        ],
+        "periods": {
+          "20251": {
+            "rows": 35281,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 38,
+            "max_industries_per_region": 100
+          },
+          "20252": {
+            "rows": 35294,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 41,
+            "max_industries_per_region": 100
+          },
+          "20253": {
+            "rows": 35326,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 42,
+            "max_industries_per_region": 100
+          },
+          "20254": {
+            "rows": 35317,
+            "regions": 425,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 43,
+            "max_industries_per_region": 100
+          }
+        }
+      }
+    },
+    "C-SALES-AREA": {
+      "2021": {
+        "path": "data/raw/task-002/estimated-sales-seoul-commercial-area-2021.zip",
+        "member": "서울시_상권분석서비스(추정매출-상권)_2021년.csv",
+        "rows": 89150,
+        "columns": [
+          "기준_년분기_코드",
+          "상권_구분_코드",
+          "상권_구분_코드_명",
+          "상권_코드",
+          "상권_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "당월_매출_금액",
+          "당월_매출_건수",
+          "주중_매출_금액",
+          "주말_매출_금액",
+          "월요일_매출_금액",
+          "화요일_매출_금액",
+          "수요일_매출_금액",
+          "목요일_매출_금액",
+          "금요일_매출_금액",
+          "토요일_매출_금액",
+          "일요일_매출_금액",
+          "시간대_00~06_매출_금액",
+          "시간대_06~11_매출_금액",
+          "시간대_11~14_매출_금액",
+          "시간대_14~17_매출_금액",
+          "시간대_17~21_매출_금액",
+          "시간대_21~24_매출_금액",
+          "남성_매출_금액",
+          "여성_매출_금액",
+          "연령대_10_매출_금액",
+          "연령대_20_매출_금액",
+          "연령대_30_매출_금액",
+          "연령대_40_매출_금액",
+          "연령대_50_매출_금액",
+          "연령대_60_이상_매출_금액",
+          "주중_매출_건수",
+          "주말_매출_건수",
+          "월요일_매출_건수",
+          "화요일_매출_건수",
+          "수요일_매출_건수",
+          "목요일_매출_건수",
+          "금요일_매출_건수",
+          "토요일_매출_건수",
+          "일요일_매출_건수",
+          "시간대_건수~06_매출_건수",
+          "시간대_건수~11_매출_건수",
+          "시간대_건수~14_매출_건수",
+          "시간대_건수~17_매출_건수",
+          "시간대_건수~21_매출_건수",
+          "시간대_건수~24_매출_건수",
+          "남성_매출_건수",
+          "여성_매출_건수",
+          "연령대_10_매출_건수",
+          "연령대_20_매출_건수",
+          "연령대_30_매출_건수",
+          "연령대_40_매출_건수",
+          "연령대_50_매출_건수",
+          "연령대_60_이상_매출_건수"
+        ],
+        "periods": {
+          "20211": {
+            "rows": 22239,
+            "regions": 1574,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 54
+          },
+          "20212": {
+            "rows": 22325,
+            "regions": 1573,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 55
+          },
+          "20213": {
+            "rows": 22232,
+            "regions": 1571,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 54
+          },
+          "20214": {
+            "rows": 22354,
+            "regions": 1570,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 54
+          }
+        }
+      },
+      "2022": {
+        "path": "data/raw/task-002-r1/estimated-sales-seoul-commercial-area-2022.zip",
+        "member": "서울시_상권분석서비스(추정매출-상권)_2022년.csv",
+        "rows": 88834,
+        "columns": [
+          "기준_년분기_코드",
+          "상권_구분_코드",
+          "상권_구분_코드_명",
+          "상권_코드",
+          "상권_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "당월_매출_금액",
+          "당월_매출_건수",
+          "주중_매출_금액",
+          "주말_매출_금액",
+          "월요일_매출_금액",
+          "화요일_매출_금액",
+          "수요일_매출_금액",
+          "목요일_매출_금액",
+          "금요일_매출_금액",
+          "토요일_매출_금액",
+          "일요일_매출_금액",
+          "시간대_00~06_매출_금액",
+          "시간대_06~11_매출_금액",
+          "시간대_11~14_매출_금액",
+          "시간대_14~17_매출_금액",
+          "시간대_17~21_매출_금액",
+          "시간대_21~24_매출_금액",
+          "남성_매출_금액",
+          "여성_매출_금액",
+          "연령대_10_매출_금액",
+          "연령대_20_매출_금액",
+          "연령대_30_매출_금액",
+          "연령대_40_매출_금액",
+          "연령대_50_매출_금액",
+          "연령대_60_이상_매출_금액",
+          "주중_매출_건수",
+          "주말_매출_건수",
+          "월요일_매출_건수",
+          "화요일_매출_건수",
+          "수요일_매출_건수",
+          "목요일_매출_건수",
+          "금요일_매출_건수",
+          "토요일_매출_건수",
+          "일요일_매출_건수",
+          "시간대_건수~06_매출_건수",
+          "시간대_건수~11_매출_건수",
+          "시간대_건수~14_매출_건수",
+          "시간대_건수~17_매출_건수",
+          "시간대_건수~21_매출_건수",
+          "시간대_건수~24_매출_건수",
+          "남성_매출_건수",
+          "여성_매출_건수",
+          "연령대_10_매출_건수",
+          "연령대_20_매출_건수",
+          "연령대_30_매출_건수",
+          "연령대_40_매출_건수",
+          "연령대_50_매출_건수",
+          "연령대_60_이상_매출_건수"
+        ],
+        "periods": {
+          "20221": {
+            "rows": 22255,
+            "regions": 1570,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 53
+          },
+          "20222": {
+            "rows": 22250,
+            "regions": 1571,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 53
+          },
+          "20223": {
+            "rows": 22113,
+            "regions": 1568,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 53
+          },
+          "20224": {
+            "rows": 22216,
+            "regions": 1570,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 54
+          }
+        }
+      },
+      "2023": {
+        "path": "data/raw/task-002-r1/estimated-sales-seoul-commercial-area-2023.zip",
+        "member": "서울시_상권분석서비스(추정매출-상권)_2023년.csv",
+        "rows": 88246,
+        "columns": [
+          "기준_년분기_코드",
+          "상권_구분_코드",
+          "상권_구분_코드_명",
+          "상권_코드",
+          "상권_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "당월_매출_금액",
+          "당월_매출_건수",
+          "주중_매출_금액",
+          "주말_매출_금액",
+          "월요일_매출_금액",
+          "화요일_매출_금액",
+          "수요일_매출_금액",
+          "목요일_매출_금액",
+          "금요일_매출_금액",
+          "토요일_매출_금액",
+          "일요일_매출_금액",
+          "시간대_00~06_매출_금액",
+          "시간대_06~11_매출_금액",
+          "시간대_11~14_매출_금액",
+          "시간대_14~17_매출_금액",
+          "시간대_17~21_매출_금액",
+          "시간대_21~24_매출_금액",
+          "남성_매출_금액",
+          "여성_매출_금액",
+          "연령대_10_매출_금액",
+          "연령대_20_매출_금액",
+          "연령대_30_매출_금액",
+          "연령대_40_매출_금액",
+          "연령대_50_매출_금액",
+          "연령대_60_이상_매출_금액",
+          "주중_매출_건수",
+          "주말_매출_건수",
+          "월요일_매출_건수",
+          "화요일_매출_건수",
+          "수요일_매출_건수",
+          "목요일_매출_건수",
+          "금요일_매출_건수",
+          "토요일_매출_건수",
+          "일요일_매출_건수",
+          "시간대_건수~06_매출_건수",
+          "시간대_건수~11_매출_건수",
+          "시간대_건수~14_매출_건수",
+          "시간대_건수~17_매출_건수",
+          "시간대_건수~21_매출_건수",
+          "시간대_건수~24_매출_건수",
+          "남성_매출_건수",
+          "여성_매출_건수",
+          "연령대_10_매출_건수",
+          "연령대_20_매출_건수",
+          "연령대_30_매출_건수",
+          "연령대_40_매출_건수",
+          "연령대_50_매출_건수",
+          "연령대_60_이상_매출_건수"
+        ],
+        "periods": {
+          "20231": {
+            "rows": 22106,
+            "regions": 1573,
+            "industries": 62,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 54
+          },
+          "20232": {
+            "rows": 22083,
+            "regions": 1574,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 54
+          },
+          "20233": {
+            "rows": 22017,
+            "regions": 1574,
+            "industries": 63,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 54
+          },
+          "20234": {
+            "rows": 22040,
+            "regions": 1572,
+            "industries": 62,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 55
+          }
+        }
+      },
+      "2024": {
+        "path": "data/raw/task-002/estimated-sales-seoul-commercial-area-2024.zip",
+        "member": "서울시 상권분석서비스(추정매출-상권)_2024년.csv",
+        "rows": 87179,
+        "columns": [
+          "기준_년분기_코드",
+          "상권_구분_코드",
+          "상권_구분_코드_명",
+          "상권_코드",
+          "상권_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "당월_매출_금액",
+          "당월_매출_건수",
+          "주중_매출_금액",
+          "주말_매출_금액",
+          "월요일_매출_금액",
+          "화요일_매출_금액",
+          "수요일_매출_금액",
+          "목요일_매출_금액",
+          "금요일_매출_금액",
+          "토요일_매출_금액",
+          "일요일_매출_금액",
+          "시간대_00~06_매출_금액",
+          "시간대_06~11_매출_금액",
+          "시간대_11~14_매출_금액",
+          "시간대_14~17_매출_금액",
+          "시간대_17~21_매출_금액",
+          "시간대_21~24_매출_금액",
+          "남성_매출_금액",
+          "여성_매출_금액",
+          "연령대_10_매출_금액",
+          "연령대_20_매출_금액",
+          "연령대_30_매출_금액",
+          "연령대_40_매출_금액",
+          "연령대_50_매출_금액",
+          "연령대_60_이상_매출_금액",
+          "주중_매출_건수",
+          "주말_매출_건수",
+          "월요일_매출_건수",
+          "화요일_매출_건수",
+          "수요일_매출_건수",
+          "목요일_매출_건수",
+          "금요일_매출_건수",
+          "토요일_매출_건수",
+          "일요일_매출_건수",
+          "시간대_건수~06_매출_건수",
+          "시간대_건수~11_매출_건수",
+          "시간대_건수~14_매출_건수",
+          "시간대_건수~17_매출_건수",
+          "시간대_건수~21_매출_건수",
+          "시간대_건수~24_매출_건수",
+          "남성_매출_건수",
+          "여성_매출_건수",
+          "연령대_10_매출_건수",
+          "연령대_20_매출_건수",
+          "연령대_30_매출_건수",
+          "연령대_40_매출_건수",
+          "연령대_50_매출_건수",
+          "연령대_60_이상_매출_건수"
+        ],
+        "periods": {
+          "20241": {
+            "rows": 21910,
+            "regions": 1570,
+            "industries": 62,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 55
+          },
+          "20242": {
+            "rows": 21887,
+            "regions": 1571,
+            "industries": 62,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 54
+          },
+          "20243": {
+            "rows": 21718,
+            "regions": 1568,
+            "industries": 62,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 54
+          },
+          "20244": {
+            "rows": 21664,
+            "regions": 1570,
+            "industries": 62,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 54
+          }
+        }
+      },
+      "2025": {
+        "path": "data/raw/task-002/estimated-sales-seoul-commercial-area-2025.zip",
+        "member": "서울시 상권분석서비스(추정매출-상권)_2025년.csv",
+        "rows": 85732,
+        "columns": [
+          "기준_년분기_코드",
+          "상권_구분_코드",
+          "상권_구분_코드_명",
+          "상권_코드",
+          "상권_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "당월_매출_금액",
+          "당월_매출_건수",
+          "주중_매출_금액",
+          "주말_매출_금액",
+          "월요일_매출_금액",
+          "화요일_매출_금액",
+          "수요일_매출_금액",
+          "목요일_매출_금액",
+          "금요일_매출_금액",
+          "토요일_매출_금액",
+          "일요일_매출_금액",
+          "시간대_00~06_매출_금액",
+          "시간대_06~11_매출_금액",
+          "시간대_11~14_매출_금액",
+          "시간대_14~17_매출_금액",
+          "시간대_17~21_매출_금액",
+          "시간대_21~24_매출_금액",
+          "남성_매출_금액",
+          "여성_매출_금액",
+          "연령대_10_매출_금액",
+          "연령대_20_매출_금액",
+          "연령대_30_매출_금액",
+          "연령대_40_매출_금액",
+          "연령대_50_매출_금액",
+          "연령대_60_이상_매출_금액",
+          "주중_매출_건수",
+          "주말_매출_건수",
+          "월요일_매출_건수",
+          "화요일_매출_건수",
+          "수요일_매출_건수",
+          "목요일_매출_건수",
+          "금요일_매출_건수",
+          "토요일_매출_건수",
+          "일요일_매출_건수",
+          "시간대_건수~06_매출_건수",
+          "시간대_건수~11_매출_건수",
+          "시간대_건수~14_매출_건수",
+          "시간대_건수~17_매출_건수",
+          "시간대_건수~21_매출_건수",
+          "시간대_건수~24_매출_건수",
+          "남성_매출_건수",
+          "여성_매출_건수",
+          "연령대_10_매출_건수",
+          "연령대_20_매출_건수",
+          "연령대_30_매출_건수",
+          "연령대_40_매출_건수",
+          "연령대_50_매출_건수",
+          "연령대_60_이상_매출_건수"
+        ],
+        "periods": {
+          "20251": {
+            "rows": 21427,
+            "regions": 1572,
+            "industries": 62,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 54
+          },
+          "20252": {
+            "rows": 21452,
+            "regions": 1570,
+            "industries": 62,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 54
+          },
+          "20253": {
+            "rows": 21520,
+            "regions": 1569,
+            "industries": 62,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 54
+          },
+          "20254": {
+            "rows": 21333,
+            "regions": 1565,
+            "industries": 62,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 53
+          }
+        }
+      }
+    },
+    "C-STORES-AREA": {
+      "2021": {
+        "path": "data/raw/task-002/stores-seoul-commercial-area-2021.zip",
+        "member": "서울시_상권분석서비스(점포-상권)_2021년.csv",
+        "rows": 303880,
+        "columns": [
+          "기준_년분기_코드",
+          "상권_구분_코드",
+          "상권_구분_코드_명",
+          "상권_코드",
+          "상권_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "점포_수",
+          "유사_업종_점포_수",
+          "개업_율",
+          "개업_점포_수",
+          "폐업_률",
+          "폐업_점포_수",
+          "프랜차이즈_점포_수"
+        ],
+        "periods": {
+          "20211": {
+            "rows": 75891,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 96
+          },
+          "20212": {
+            "rows": 75896,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 96
+          },
+          "20213": {
+            "rows": 75917,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 96
+          },
+          "20214": {
+            "rows": 76176,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 95
+          }
+        }
+      },
+      "2022": {
+        "path": "data/raw/task-002-r1/stores-seoul-commercial-area-2022.zip",
+        "member": "서울시_상권분석서비스(점포-상권)_2022년.csv",
+        "rows": 305587,
+        "columns": [
+          "기준_년분기_코드",
+          "상권_구분_코드",
+          "상권_구분_코드_명",
+          "상권_코드",
+          "상권_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "점포_수",
+          "유사_업종_점포_수",
+          "개업_율",
+          "개업_점포_수",
+          "폐업_률",
+          "폐업_점포_수",
+          "프랜차이즈_점포_수"
+        ],
+        "periods": {
+          "20221": {
+            "rows": 76212,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 95
+          },
+          "20222": {
+            "rows": 76283,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 96
+          },
+          "20223": {
+            "rows": 76493,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 97
+          },
+          "20224": {
+            "rows": 76599,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 98
+          }
+        }
+      },
+      "2023": {
+        "path": "data/raw/task-002-r1/stores-seoul-commercial-area-2023.zip",
+        "member": "서울시_상권분석서비스(점포-상권)_2023년.csv",
+        "rows": 307741,
+        "columns": [
+          "기준_년분기_코드",
+          "상권_구분_코드",
+          "상권_구분_코드_명",
+          "상권_코드",
+          "상권_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "점포_수",
+          "유사_업종_점포_수",
+          "개업_율",
+          "개업_점포_수",
+          "폐업_률",
+          "폐업_점포_수",
+          "프랜차이즈_점포_수"
+        ],
+        "periods": {
+          "20231": {
+            "rows": 76826,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 98
+          },
+          "20232": {
+            "rows": 76871,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 98
+          },
+          "20233": {
+            "rows": 76988,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 98
+          },
+          "20234": {
+            "rows": 77056,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 98
+          }
+        }
+      },
+      "2024": {
+        "path": "data/raw/task-002/stores-seoul-commercial-area-2024.zip",
+        "member": "서울시 상권분석서비스(점포-상권)_2024년.csv",
+        "rows": 306889,
+        "columns": [
+          "기준_년분기_코드",
+          "상권_구분_코드",
+          "상권_구분_코드_명",
+          "상권_코드",
+          "상권_코드_명",
+          "서비스_업종_코드",
+          "서비스_업종_코드_명",
+          "점포_수",
+          "유사_업종_점포_수",
+          "개업_율",
+          "개업_점포_수",
+          "폐업_률",
+          "폐업_점포_수",
+          "프랜차이즈_점포_수"
+        ],
+        "periods": {
+          "20241": {
+            "rows": 77025,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 98
+          },
+          "20242": {
+            "rows": 76824,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 98
+          },
+          "20243": {
+            "rows": 76595,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 98
+          },
+          "20244": {
+            "rows": 76445,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 98
+          }
+        }
+      },
+      "2025": {
+        "path": "data/raw/task-002/stores-seoul-commercial-area-2025.zip",
+        "member": "서울시 상권분석서비스(점포-상권)_2025년.csv",
+        "rows": 304775,
+        "columns": [
+          "stdr_yyqu_cd",
+          "trdar_se_cd",
+          "trdar_se_cd_nm",
+          "trdar_cd",
+          "trdar_cd_nm",
+          "svc_induty_cd",
+          "svc_induty_cd_nm",
+          "stor_co",
+          "similr_induty_stor_co",
+          "opbiz_rt",
+          "opbiz_stor_co",
+          "clsbiz_rt",
+          "clsbiz_stor_co",
+          "frc_stor_co"
+        ],
+        "periods": {
+          "20251": {
+            "rows": 76383,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 98
+          },
+          "20252": {
+            "rows": 76238,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 98
+          },
+          "20253": {
+            "rows": 76169,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 98
+          },
+          "20254": {
+            "rows": 75985,
+            "regions": 1650,
+            "industries": 100,
+            "key_null_rows": 0,
+            "duplicate_key_rows": 0,
+            "min_industries_per_region": 1,
+            "max_industries_per_region": 98
+          }
+        }
+      }
+    }
+  },
+  "api_samples": {
+    "data/raw/task-002/commercial-change-area-2024q1.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20241",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20241"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002/commercial-change-area-2025q4.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20254",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20254"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002/commercial-change-area-2026q2.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20262",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20262"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002/commercial-change-dong-sample.xml": {
+      "source_id": "C-CHANGE-DONG",
+      "requested_quarter": null,
+      "filtered_area": null,
+      "observed_quarters": [
+        "20241",
+        "20242",
+        "20243"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "ADSTRD_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 2,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 9350,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002/estimated-sales-seoul-commercial-area-2026q2.xml": {
+      "source_id": "C-SALES-AREA",
+      "requested_quarter": "20262",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20262"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "THSMON_SELNG_AMT",
+        "THSMON_SELNG_CO",
+        "MDWK_SELNG_AMT",
+        "WKEND_SELNG_AMT",
+        "MON_SELNG_AMT",
+        "TUES_SELNG_AMT",
+        "WED_SELNG_AMT",
+        "THUR_SELNG_AMT",
+        "FRI_SELNG_AMT",
+        "SAT_SELNG_AMT",
+        "SUN_SELNG_AMT",
+        "TMZON_00_06_SELNG_AMT",
+        "TMZON_06_11_SELNG_AMT",
+        "TMZON_11_14_SELNG_AMT",
+        "TMZON_14_17_SELNG_AMT",
+        "TMZON_17_21_SELNG_AMT",
+        "TMZON_21_24_SELNG_AMT",
+        "ML_SELNG_AMT",
+        "FML_SELNG_AMT",
+        "AGRDE_10_SELNG_AMT",
+        "AGRDE_20_SELNG_AMT",
+        "AGRDE_30_SELNG_AMT",
+        "AGRDE_40_SELNG_AMT",
+        "AGRDE_50_SELNG_AMT",
+        "AGRDE_60_ABOVE_SELNG_AMT",
+        "MDWK_SELNG_CO",
+        "WKEND_SELNG_CO",
+        "MON_SELNG_CO",
+        "TUES_SELNG_CO",
+        "WED_SELNG_CO",
+        "THUR_SELNG_CO",
+        "FRI_SELNG_CO",
+        "SAT_SELNG_CO",
+        "SUN_SELNG_CO",
+        "TMZON_00_06_SELNG_CO",
+        "TMZON_06_11_SELNG_CO",
+        "TMZON_11_14_SELNG_CO",
+        "TMZON_14_17_SELNG_CO",
+        "TMZON_17_21_SELNG_CO",
+        "TMZON_21_24_SELNG_CO",
+        "ML_SELNG_CO",
+        "FML_SELNG_CO",
+        "AGRDE_10_SELNG_CO",
+        "AGRDE_20_SELNG_CO",
+        "AGRDE_30_SELNG_CO",
+        "AGRDE_40_SELNG_CO",
+        "AGRDE_50_SELNG_CO",
+        "AGRDE_60_ABOVE_SELNG_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "THSMON_SELNG_AMT": [
+          "integer token"
+        ],
+        "THSMON_SELNG_CO": [
+          "integer token"
+        ],
+        "MDWK_SELNG_AMT": [
+          "integer token"
+        ],
+        "WKEND_SELNG_AMT": [
+          "integer token"
+        ],
+        "MON_SELNG_AMT": [
+          "integer token"
+        ],
+        "TUES_SELNG_AMT": [
+          "integer token"
+        ],
+        "WED_SELNG_AMT": [
+          "integer token"
+        ],
+        "THUR_SELNG_AMT": [
+          "integer token"
+        ],
+        "FRI_SELNG_AMT": [
+          "integer token"
+        ],
+        "SAT_SELNG_AMT": [
+          "integer token"
+        ],
+        "SUN_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_AMT": [
+          "integer token"
+        ],
+        "ML_SELNG_AMT": [
+          "integer token"
+        ],
+        "FML_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_AMT": [
+          "integer token"
+        ],
+        "MDWK_SELNG_CO": [
+          "integer token"
+        ],
+        "WKEND_SELNG_CO": [
+          "integer token"
+        ],
+        "MON_SELNG_CO": [
+          "integer token"
+        ],
+        "TUES_SELNG_CO": [
+          "integer token"
+        ],
+        "WED_SELNG_CO": [
+          "integer token"
+        ],
+        "THUR_SELNG_CO": [
+          "integer token"
+        ],
+        "FRI_SELNG_CO": [
+          "integer token"
+        ],
+        "SAT_SELNG_CO": [
+          "integer token"
+        ],
+        "SUN_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_CO": [
+          "integer token"
+        ],
+        "ML_SELNG_CO": [
+          "integer token"
+        ],
+        "FML_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": 4,
+      "provider_reported_total_count": 21133,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002/stores-seoul-commercial-area-2026q2.xml": {
+      "source_id": "C-STORES-AREA",
+      "requested_quarter": "20262",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20262"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "SIMILR_INDUTY_STOR_CO",
+        "STOR_CO",
+        "FRC_STOR_CO",
+        "OPBIZ_RT",
+        "OPBIZ_STOR_CO",
+        "CLSBIZ_RT",
+        "CLSBIZ_STOR_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "SIMILR_INDUTY_STOR_CO": [
+          "integer token"
+        ],
+        "STOR_CO": [
+          "integer token"
+        ],
+        "FRC_STOR_CO": [
+          "integer token"
+        ],
+        "OPBIZ_RT": [
+          "integer token"
+        ],
+        "OPBIZ_STOR_CO": [
+          "integer token"
+        ],
+        "CLSBIZ_RT": [
+          "integer token"
+        ],
+        "CLSBIZ_STOR_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 1,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 75912,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002/estimated-sales-seoul-admin-dong-sample.xml": {
+      "source_id": "C-SALES-DONG",
+      "requested_quarter": null,
+      "filtered_area": null,
+      "observed_quarters": [
+        "20211"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "ADSTRD_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "THSMON_SELNG_AMT",
+        "THSMON_SELNG_CO",
+        "MDWK_SELNG_AMT",
+        "WKEND_SELNG_AMT",
+        "MON_SELNG_AMT",
+        "TUES_SELNG_AMT",
+        "WED_SELNG_AMT",
+        "THUR_SELNG_AMT",
+        "FRI_SELNG_AMT",
+        "SAT_SELNG_AMT",
+        "SUN_SELNG_AMT",
+        "TMZON_00_06_SELNG_AMT",
+        "TMZON_06_11_SELNG_AMT",
+        "TMZON_11_14_SELNG_AMT",
+        "TMZON_14_17_SELNG_AMT",
+        "TMZON_17_21_SELNG_AMT",
+        "TMZON_21_24_SELNG_AMT",
+        "ML_SELNG_AMT",
+        "FML_SELNG_AMT",
+        "AGRDE_10_SELNG_AMT",
+        "AGRDE_20_SELNG_AMT",
+        "AGRDE_30_SELNG_AMT",
+        "AGRDE_40_SELNG_AMT",
+        "AGRDE_50_SELNG_AMT",
+        "AGRDE_60_ABOVE_SELNG_AMT",
+        "MDWK_SELNG_CO",
+        "WKEND_SELNG_CO",
+        "MON_SELNG_CO",
+        "TUES_SELNG_CO",
+        "WED_SELNG_CO",
+        "THUR_SELNG_CO",
+        "FRI_SELNG_CO",
+        "SAT_SELNG_CO",
+        "SUN_SELNG_CO",
+        "TMZON_00_06_SELNG_CO",
+        "TMZON_06_11_SELNG_CO",
+        "TMZON_11_14_SELNG_CO",
+        "TMZON_14_17_SELNG_CO",
+        "TMZON_17_21_SELNG_CO",
+        "TMZON_21_24_SELNG_CO",
+        "ML_SELNG_CO",
+        "FML_SELNG_CO",
+        "AGRDE_10_SELNG_CO",
+        "AGRDE_20_SELNG_CO",
+        "AGRDE_30_SELNG_CO",
+        "AGRDE_40_SELNG_CO",
+        "AGRDE_50_SELNG_CO",
+        "AGRDE_60_ABOVE_SELNG_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "THSMON_SELNG_AMT": [
+          "integer token"
+        ],
+        "THSMON_SELNG_CO": [
+          "integer token"
+        ],
+        "MDWK_SELNG_AMT": [
+          "integer token"
+        ],
+        "WKEND_SELNG_AMT": [
+          "integer token"
+        ],
+        "MON_SELNG_AMT": [
+          "integer token"
+        ],
+        "TUES_SELNG_AMT": [
+          "integer token"
+        ],
+        "WED_SELNG_AMT": [
+          "integer token"
+        ],
+        "THUR_SELNG_AMT": [
+          "integer token"
+        ],
+        "FRI_SELNG_AMT": [
+          "integer token"
+        ],
+        "SAT_SELNG_AMT": [
+          "integer token"
+        ],
+        "SUN_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_AMT": [
+          "integer token"
+        ],
+        "ML_SELNG_AMT": [
+          "integer token"
+        ],
+        "FML_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_AMT": [
+          "integer token"
+        ],
+        "MDWK_SELNG_CO": [
+          "integer token"
+        ],
+        "WKEND_SELNG_CO": [
+          "integer token"
+        ],
+        "MON_SELNG_CO": [
+          "integer token"
+        ],
+        "TUES_SELNG_CO": [
+          "integer token"
+        ],
+        "WED_SELNG_CO": [
+          "integer token"
+        ],
+        "THUR_SELNG_CO": [
+          "integer token"
+        ],
+        "FRI_SELNG_CO": [
+          "integer token"
+        ],
+        "SAT_SELNG_CO": [
+          "integer token"
+        ],
+        "SUN_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_CO": [
+          "integer token"
+        ],
+        "ML_SELNG_CO": [
+          "integer token"
+        ],
+        "FML_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 4,
+      "industry_codes_in_sample": 4,
+      "provider_reported_total_count": 376485,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002/stores-seoul-admin-dong-sample.xml": {
+      "source_id": "C-STORES-DONG",
+      "requested_quarter": null,
+      "filtered_area": null,
+      "observed_quarters": [
+        "20241"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "ADSTRD_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "SIMILR_INDUTY_STOR_CO",
+        "STOR_CO",
+        "FRC_STOR_CO",
+        "OPBIZ_RT",
+        "OPBIZ_STOR_CO",
+        "CLSBIZ_RT",
+        "CLSBIZ_STOR_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "SIMILR_INDUTY_STOR_CO": [
+          "integer token"
+        ],
+        "STOR_CO": [
+          "integer token"
+        ],
+        "FRC_STOR_CO": [
+          "integer token"
+        ],
+        "OPBIZ_RT": [
+          "integer token"
+        ],
+        "OPBIZ_STOR_CO": [
+          "integer token"
+        ],
+        "CLSBIZ_RT": [
+          "integer token"
+        ],
+        "CLSBIZ_STOR_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 1,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 775084,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002/commercial-change-area-2021q1.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20211",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20211"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002/estimated-sales-seoul-admin-dong-2026q2.xml": {
+      "source_id": "C-SALES-DONG",
+      "requested_quarter": "20262",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20262"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "ADSTRD_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "THSMON_SELNG_AMT",
+        "THSMON_SELNG_CO",
+        "MDWK_SELNG_AMT",
+        "WKEND_SELNG_AMT",
+        "MON_SELNG_AMT",
+        "TUES_SELNG_AMT",
+        "WED_SELNG_AMT",
+        "THUR_SELNG_AMT",
+        "FRI_SELNG_AMT",
+        "SAT_SELNG_AMT",
+        "SUN_SELNG_AMT",
+        "TMZON_00_06_SELNG_AMT",
+        "TMZON_06_11_SELNG_AMT",
+        "TMZON_11_14_SELNG_AMT",
+        "TMZON_14_17_SELNG_AMT",
+        "TMZON_17_21_SELNG_AMT",
+        "TMZON_21_24_SELNG_AMT",
+        "ML_SELNG_AMT",
+        "FML_SELNG_AMT",
+        "AGRDE_10_SELNG_AMT",
+        "AGRDE_20_SELNG_AMT",
+        "AGRDE_30_SELNG_AMT",
+        "AGRDE_40_SELNG_AMT",
+        "AGRDE_50_SELNG_AMT",
+        "AGRDE_60_ABOVE_SELNG_AMT",
+        "MDWK_SELNG_CO",
+        "WKEND_SELNG_CO",
+        "MON_SELNG_CO",
+        "TUES_SELNG_CO",
+        "WED_SELNG_CO",
+        "THUR_SELNG_CO",
+        "FRI_SELNG_CO",
+        "SAT_SELNG_CO",
+        "SUN_SELNG_CO",
+        "TMZON_00_06_SELNG_CO",
+        "TMZON_06_11_SELNG_CO",
+        "TMZON_11_14_SELNG_CO",
+        "TMZON_14_17_SELNG_CO",
+        "TMZON_17_21_SELNG_CO",
+        "TMZON_21_24_SELNG_CO",
+        "ML_SELNG_CO",
+        "FML_SELNG_CO",
+        "AGRDE_10_SELNG_CO",
+        "AGRDE_20_SELNG_CO",
+        "AGRDE_30_SELNG_CO",
+        "AGRDE_40_SELNG_CO",
+        "AGRDE_50_SELNG_CO",
+        "AGRDE_60_ABOVE_SELNG_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "THSMON_SELNG_AMT": [
+          "integer token"
+        ],
+        "THSMON_SELNG_CO": [
+          "integer token"
+        ],
+        "MDWK_SELNG_AMT": [
+          "integer token"
+        ],
+        "WKEND_SELNG_AMT": [
+          "integer token"
+        ],
+        "MON_SELNG_AMT": [
+          "integer token"
+        ],
+        "TUES_SELNG_AMT": [
+          "integer token"
+        ],
+        "WED_SELNG_AMT": [
+          "integer token"
+        ],
+        "THUR_SELNG_AMT": [
+          "integer token"
+        ],
+        "FRI_SELNG_AMT": [
+          "integer token"
+        ],
+        "SAT_SELNG_AMT": [
+          "integer token"
+        ],
+        "SUN_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_AMT": [
+          "integer token"
+        ],
+        "ML_SELNG_AMT": [
+          "integer token"
+        ],
+        "FML_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_AMT": [
+          "integer token"
+        ],
+        "MDWK_SELNG_CO": [
+          "integer token"
+        ],
+        "WKEND_SELNG_CO": [
+          "integer token"
+        ],
+        "MON_SELNG_CO": [
+          "integer token"
+        ],
+        "TUES_SELNG_CO": [
+          "integer token"
+        ],
+        "WED_SELNG_CO": [
+          "integer token"
+        ],
+        "THUR_SELNG_CO": [
+          "integer token"
+        ],
+        "FRI_SELNG_CO": [
+          "integer token"
+        ],
+        "SAT_SELNG_CO": [
+          "integer token"
+        ],
+        "SUN_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_CO": [
+          "integer token"
+        ],
+        "ML_SELNG_CO": [
+          "integer token"
+        ],
+        "FML_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 1,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 16659,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002/stores-seoul-admin-dong-2026q2.xml": {
+      "source_id": "C-STORES-DONG",
+      "requested_quarter": "20262",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20262"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "ADSTRD_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "SIMILR_INDUTY_STOR_CO",
+        "STOR_CO",
+        "FRC_STOR_CO",
+        "OPBIZ_RT",
+        "OPBIZ_STOR_CO",
+        "CLSBIZ_RT",
+        "CLSBIZ_STOR_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "SIMILR_INDUTY_STOR_CO": [
+          "integer token"
+        ],
+        "STOR_CO": [
+          "integer token"
+        ],
+        "FRC_STOR_CO": [
+          "integer token"
+        ],
+        "OPBIZ_RT": [
+          "integer token"
+        ],
+        "OPBIZ_STOR_CO": [
+          "integer token"
+        ],
+        "CLSBIZ_RT": [
+          "integer token"
+        ],
+        "CLSBIZ_STOR_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 35301,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002/stores-seoul-commercial-area-2026q2-area-3110008.xml": {
+      "source_id": "C-STORES-AREA",
+      "requested_quarter": "20262",
+      "filtered_area": "3110008",
+      "observed_quarters": [
+        "20262"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "SIMILR_INDUTY_STOR_CO",
+        "STOR_CO",
+        "FRC_STOR_CO",
+        "OPBIZ_RT",
+        "OPBIZ_STOR_CO",
+        "CLSBIZ_RT",
+        "CLSBIZ_STOR_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "SIMILR_INDUTY_STOR_CO": [
+          "integer token"
+        ],
+        "STOR_CO": [
+          "integer token"
+        ],
+        "FRC_STOR_CO": [
+          "integer token"
+        ],
+        "OPBIZ_RT": [
+          "integer token"
+        ],
+        "OPBIZ_STOR_CO": [
+          "integer token"
+        ],
+        "CLSBIZ_RT": [
+          "integer token"
+        ],
+        "CLSBIZ_STOR_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 1,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 55,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002/stores-seoul-commercial-area-2026q2-area-3130167.xml": {
+      "source_id": "C-STORES-AREA",
+      "requested_quarter": "20262",
+      "filtered_area": "3130167",
+      "observed_quarters": [
+        "20262"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "SIMILR_INDUTY_STOR_CO",
+        "STOR_CO",
+        "FRC_STOR_CO",
+        "OPBIZ_RT",
+        "OPBIZ_STOR_CO",
+        "CLSBIZ_RT",
+        "CLSBIZ_STOR_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "SIMILR_INDUTY_STOR_CO": [
+          "integer token"
+        ],
+        "STOR_CO": [
+          "integer token"
+        ],
+        "FRC_STOR_CO": [
+          "integer token"
+        ],
+        "OPBIZ_RT": [
+          "integer token"
+        ],
+        "OPBIZ_STOR_CO": [
+          "integer token"
+        ],
+        "CLSBIZ_RT": [
+          "integer token"
+        ],
+        "CLSBIZ_STOR_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 1,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 69,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-sales-dong-20224.xml": {
+      "source_id": "C-SALES-DONG",
+      "requested_quarter": "20224",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20224"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "ADSTRD_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "THSMON_SELNG_AMT",
+        "THSMON_SELNG_CO",
+        "MDWK_SELNG_AMT",
+        "WKEND_SELNG_AMT",
+        "MON_SELNG_AMT",
+        "TUES_SELNG_AMT",
+        "WED_SELNG_AMT",
+        "THUR_SELNG_AMT",
+        "FRI_SELNG_AMT",
+        "SAT_SELNG_AMT",
+        "SUN_SELNG_AMT",
+        "TMZON_00_06_SELNG_AMT",
+        "TMZON_06_11_SELNG_AMT",
+        "TMZON_11_14_SELNG_AMT",
+        "TMZON_14_17_SELNG_AMT",
+        "TMZON_17_21_SELNG_AMT",
+        "TMZON_21_24_SELNG_AMT",
+        "ML_SELNG_AMT",
+        "FML_SELNG_AMT",
+        "AGRDE_10_SELNG_AMT",
+        "AGRDE_20_SELNG_AMT",
+        "AGRDE_30_SELNG_AMT",
+        "AGRDE_40_SELNG_AMT",
+        "AGRDE_50_SELNG_AMT",
+        "AGRDE_60_ABOVE_SELNG_AMT",
+        "MDWK_SELNG_CO",
+        "WKEND_SELNG_CO",
+        "MON_SELNG_CO",
+        "TUES_SELNG_CO",
+        "WED_SELNG_CO",
+        "THUR_SELNG_CO",
+        "FRI_SELNG_CO",
+        "SAT_SELNG_CO",
+        "SUN_SELNG_CO",
+        "TMZON_00_06_SELNG_CO",
+        "TMZON_06_11_SELNG_CO",
+        "TMZON_11_14_SELNG_CO",
+        "TMZON_14_17_SELNG_CO",
+        "TMZON_17_21_SELNG_CO",
+        "TMZON_21_24_SELNG_CO",
+        "ML_SELNG_CO",
+        "FML_SELNG_CO",
+        "AGRDE_10_SELNG_CO",
+        "AGRDE_20_SELNG_CO",
+        "AGRDE_30_SELNG_CO",
+        "AGRDE_40_SELNG_CO",
+        "AGRDE_50_SELNG_CO",
+        "AGRDE_60_ABOVE_SELNG_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "THSMON_SELNG_AMT": [
+          "integer token"
+        ],
+        "THSMON_SELNG_CO": [
+          "integer token"
+        ],
+        "MDWK_SELNG_AMT": [
+          "integer token"
+        ],
+        "WKEND_SELNG_AMT": [
+          "integer token"
+        ],
+        "MON_SELNG_AMT": [
+          "integer token"
+        ],
+        "TUES_SELNG_AMT": [
+          "integer token"
+        ],
+        "WED_SELNG_AMT": [
+          "integer token"
+        ],
+        "THUR_SELNG_AMT": [
+          "integer token"
+        ],
+        "FRI_SELNG_AMT": [
+          "integer token"
+        ],
+        "SAT_SELNG_AMT": [
+          "integer token"
+        ],
+        "SUN_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_AMT": [
+          "integer token"
+        ],
+        "ML_SELNG_AMT": [
+          "integer token"
+        ],
+        "FML_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_AMT": [
+          "integer token"
+        ],
+        "MDWK_SELNG_CO": [
+          "integer token"
+        ],
+        "WKEND_SELNG_CO": [
+          "integer token"
+        ],
+        "MON_SELNG_CO": [
+          "integer token"
+        ],
+        "TUES_SELNG_CO": [
+          "integer token"
+        ],
+        "WED_SELNG_CO": [
+          "integer token"
+        ],
+        "THUR_SELNG_CO": [
+          "integer token"
+        ],
+        "FRI_SELNG_CO": [
+          "integer token"
+        ],
+        "SAT_SELNG_CO": [
+          "integer token"
+        ],
+        "SUN_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_CO": [
+          "integer token"
+        ],
+        "ML_SELNG_CO": [
+          "integer token"
+        ],
+        "FML_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 1,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 17299,
+      "annual_file_same_period_rows": 17299,
+      "api_to_annual_file_sample_comparison": {
+        "api_sample_rows": 5,
+        "matched_keys": 5,
+        "metric": "sales_krw",
+        "matched_equal_metric_values": 5,
+        "matched_different_metric_values": 0
+      }
+    },
+    "data/raw/task-002-r1/seoul-c-sales-dong-20234.xml": {
+      "source_id": "C-SALES-DONG",
+      "requested_quarter": "20234",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20234"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "ADSTRD_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "THSMON_SELNG_AMT",
+        "THSMON_SELNG_CO",
+        "MDWK_SELNG_AMT",
+        "WKEND_SELNG_AMT",
+        "MON_SELNG_AMT",
+        "TUES_SELNG_AMT",
+        "WED_SELNG_AMT",
+        "THUR_SELNG_AMT",
+        "FRI_SELNG_AMT",
+        "SAT_SELNG_AMT",
+        "SUN_SELNG_AMT",
+        "TMZON_00_06_SELNG_AMT",
+        "TMZON_06_11_SELNG_AMT",
+        "TMZON_11_14_SELNG_AMT",
+        "TMZON_14_17_SELNG_AMT",
+        "TMZON_17_21_SELNG_AMT",
+        "TMZON_21_24_SELNG_AMT",
+        "ML_SELNG_AMT",
+        "FML_SELNG_AMT",
+        "AGRDE_10_SELNG_AMT",
+        "AGRDE_20_SELNG_AMT",
+        "AGRDE_30_SELNG_AMT",
+        "AGRDE_40_SELNG_AMT",
+        "AGRDE_50_SELNG_AMT",
+        "AGRDE_60_ABOVE_SELNG_AMT",
+        "MDWK_SELNG_CO",
+        "WKEND_SELNG_CO",
+        "MON_SELNG_CO",
+        "TUES_SELNG_CO",
+        "WED_SELNG_CO",
+        "THUR_SELNG_CO",
+        "FRI_SELNG_CO",
+        "SAT_SELNG_CO",
+        "SUN_SELNG_CO",
+        "TMZON_00_06_SELNG_CO",
+        "TMZON_06_11_SELNG_CO",
+        "TMZON_11_14_SELNG_CO",
+        "TMZON_14_17_SELNG_CO",
+        "TMZON_17_21_SELNG_CO",
+        "TMZON_21_24_SELNG_CO",
+        "ML_SELNG_CO",
+        "FML_SELNG_CO",
+        "AGRDE_10_SELNG_CO",
+        "AGRDE_20_SELNG_CO",
+        "AGRDE_30_SELNG_CO",
+        "AGRDE_40_SELNG_CO",
+        "AGRDE_50_SELNG_CO",
+        "AGRDE_60_ABOVE_SELNG_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "THSMON_SELNG_AMT": [
+          "integer token"
+        ],
+        "THSMON_SELNG_CO": [
+          "integer token"
+        ],
+        "MDWK_SELNG_AMT": [
+          "integer token"
+        ],
+        "WKEND_SELNG_AMT": [
+          "integer token"
+        ],
+        "MON_SELNG_AMT": [
+          "integer token"
+        ],
+        "TUES_SELNG_AMT": [
+          "integer token"
+        ],
+        "WED_SELNG_AMT": [
+          "integer token"
+        ],
+        "THUR_SELNG_AMT": [
+          "integer token"
+        ],
+        "FRI_SELNG_AMT": [
+          "integer token"
+        ],
+        "SAT_SELNG_AMT": [
+          "integer token"
+        ],
+        "SUN_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_AMT": [
+          "integer token"
+        ],
+        "ML_SELNG_AMT": [
+          "integer token"
+        ],
+        "FML_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_AMT": [
+          "integer token"
+        ],
+        "MDWK_SELNG_CO": [
+          "integer token"
+        ],
+        "WKEND_SELNG_CO": [
+          "integer token"
+        ],
+        "MON_SELNG_CO": [
+          "integer token"
+        ],
+        "TUES_SELNG_CO": [
+          "integer token"
+        ],
+        "WED_SELNG_CO": [
+          "integer token"
+        ],
+        "THUR_SELNG_CO": [
+          "integer token"
+        ],
+        "FRI_SELNG_CO": [
+          "integer token"
+        ],
+        "SAT_SELNG_CO": [
+          "integer token"
+        ],
+        "SUN_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_CO": [
+          "integer token"
+        ],
+        "ML_SELNG_CO": [
+          "integer token"
+        ],
+        "FML_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 1,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 17122,
+      "annual_file_same_period_rows": 17122,
+      "api_to_annual_file_sample_comparison": {
+        "api_sample_rows": 5,
+        "matched_keys": 5,
+        "metric": "sales_krw",
+        "matched_equal_metric_values": 5,
+        "matched_different_metric_values": 0
+      }
+    },
+    "data/raw/task-002-r1/seoul-c-sales-dong-20261.xml": {
+      "source_id": "C-SALES-DONG",
+      "requested_quarter": "20261",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20261"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "ADSTRD_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "THSMON_SELNG_AMT",
+        "THSMON_SELNG_CO",
+        "MDWK_SELNG_AMT",
+        "WKEND_SELNG_AMT",
+        "MON_SELNG_AMT",
+        "TUES_SELNG_AMT",
+        "WED_SELNG_AMT",
+        "THUR_SELNG_AMT",
+        "FRI_SELNG_AMT",
+        "SAT_SELNG_AMT",
+        "SUN_SELNG_AMT",
+        "TMZON_00_06_SELNG_AMT",
+        "TMZON_06_11_SELNG_AMT",
+        "TMZON_11_14_SELNG_AMT",
+        "TMZON_14_17_SELNG_AMT",
+        "TMZON_17_21_SELNG_AMT",
+        "TMZON_21_24_SELNG_AMT",
+        "ML_SELNG_AMT",
+        "FML_SELNG_AMT",
+        "AGRDE_10_SELNG_AMT",
+        "AGRDE_20_SELNG_AMT",
+        "AGRDE_30_SELNG_AMT",
+        "AGRDE_40_SELNG_AMT",
+        "AGRDE_50_SELNG_AMT",
+        "AGRDE_60_ABOVE_SELNG_AMT",
+        "MDWK_SELNG_CO",
+        "WKEND_SELNG_CO",
+        "MON_SELNG_CO",
+        "TUES_SELNG_CO",
+        "WED_SELNG_CO",
+        "THUR_SELNG_CO",
+        "FRI_SELNG_CO",
+        "SAT_SELNG_CO",
+        "SUN_SELNG_CO",
+        "TMZON_00_06_SELNG_CO",
+        "TMZON_06_11_SELNG_CO",
+        "TMZON_11_14_SELNG_CO",
+        "TMZON_14_17_SELNG_CO",
+        "TMZON_17_21_SELNG_CO",
+        "TMZON_21_24_SELNG_CO",
+        "ML_SELNG_CO",
+        "FML_SELNG_CO",
+        "AGRDE_10_SELNG_CO",
+        "AGRDE_20_SELNG_CO",
+        "AGRDE_30_SELNG_CO",
+        "AGRDE_40_SELNG_CO",
+        "AGRDE_50_SELNG_CO",
+        "AGRDE_60_ABOVE_SELNG_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "THSMON_SELNG_AMT": [
+          "integer token"
+        ],
+        "THSMON_SELNG_CO": [
+          "integer token"
+        ],
+        "MDWK_SELNG_AMT": [
+          "integer token"
+        ],
+        "WKEND_SELNG_AMT": [
+          "integer token"
+        ],
+        "MON_SELNG_AMT": [
+          "integer token"
+        ],
+        "TUES_SELNG_AMT": [
+          "integer token"
+        ],
+        "WED_SELNG_AMT": [
+          "integer token"
+        ],
+        "THUR_SELNG_AMT": [
+          "integer token"
+        ],
+        "FRI_SELNG_AMT": [
+          "integer token"
+        ],
+        "SAT_SELNG_AMT": [
+          "integer token"
+        ],
+        "SUN_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_AMT": [
+          "integer token"
+        ],
+        "ML_SELNG_AMT": [
+          "integer token"
+        ],
+        "FML_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_AMT": [
+          "integer token"
+        ],
+        "MDWK_SELNG_CO": [
+          "integer token"
+        ],
+        "WKEND_SELNG_CO": [
+          "integer token"
+        ],
+        "MON_SELNG_CO": [
+          "integer token"
+        ],
+        "TUES_SELNG_CO": [
+          "integer token"
+        ],
+        "WED_SELNG_CO": [
+          "integer token"
+        ],
+        "THUR_SELNG_CO": [
+          "integer token"
+        ],
+        "FRI_SELNG_CO": [
+          "integer token"
+        ],
+        "SAT_SELNG_CO": [
+          "integer token"
+        ],
+        "SUN_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_CO": [
+          "integer token"
+        ],
+        "ML_SELNG_CO": [
+          "integer token"
+        ],
+        "FML_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 1,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 16659,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-sales-dong-20263.xml": {
+      "source_id": "C-SALES-DONG",
+      "requested_quarter": "20263",
+      "filtered_area": null,
+      "observed_quarters": [],
+      "result_code": "INFO-200",
+      "rows": 0,
+      "columns": [],
+      "observed_tokens": {},
+      "candidate_key": [],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 0,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": null,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-stores-dong-20224.xml": {
+      "source_id": "C-STORES-DONG",
+      "requested_quarter": "20224",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20224"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "ADSTRD_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "SIMILR_INDUTY_STOR_CO",
+        "STOR_CO",
+        "FRC_STOR_CO",
+        "OPBIZ_RT",
+        "OPBIZ_STOR_CO",
+        "CLSBIZ_RT",
+        "CLSBIZ_STOR_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "SIMILR_INDUTY_STOR_CO": [
+          "integer token"
+        ],
+        "STOR_CO": [
+          "integer token"
+        ],
+        "FRC_STOR_CO": [
+          "integer token"
+        ],
+        "OPBIZ_RT": [
+          "integer token"
+        ],
+        "OPBIZ_STOR_CO": [
+          "integer token"
+        ],
+        "CLSBIZ_RT": [
+          "integer token"
+        ],
+        "CLSBIZ_STOR_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 4,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 35208,
+      "annual_file_same_period_rows": 35208,
+      "api_to_annual_file_sample_comparison": {
+        "api_sample_rows": 5,
+        "matched_keys": 5,
+        "metric": "all_stores",
+        "matched_equal_metric_values": 5,
+        "matched_different_metric_values": 0
+      }
+    },
+    "data/raw/task-002-r1/seoul-c-stores-dong-20234.xml": {
+      "source_id": "C-STORES-DONG",
+      "requested_quarter": "20234",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20234"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "ADSTRD_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "SIMILR_INDUTY_STOR_CO",
+        "STOR_CO",
+        "FRC_STOR_CO",
+        "OPBIZ_RT",
+        "OPBIZ_STOR_CO",
+        "CLSBIZ_RT",
+        "CLSBIZ_STOR_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "SIMILR_INDUTY_STOR_CO": [
+          "integer token"
+        ],
+        "STOR_CO": [
+          "integer token"
+        ],
+        "FRC_STOR_CO": [
+          "integer token"
+        ],
+        "OPBIZ_RT": [
+          "integer token"
+        ],
+        "OPBIZ_STOR_CO": [
+          "integer token"
+        ],
+        "CLSBIZ_RT": [
+          "integer token"
+        ],
+        "CLSBIZ_STOR_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 4,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 35361,
+      "annual_file_same_period_rows": 35361,
+      "api_to_annual_file_sample_comparison": {
+        "api_sample_rows": 5,
+        "matched_keys": 5,
+        "metric": "all_stores",
+        "matched_equal_metric_values": 5,
+        "matched_different_metric_values": 0
+      }
+    },
+    "data/raw/task-002-r1/seoul-c-stores-dong-20261.xml": {
+      "source_id": "C-STORES-DONG",
+      "requested_quarter": "20261",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20261"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "ADSTRD_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "SIMILR_INDUTY_STOR_CO",
+        "STOR_CO",
+        "FRC_STOR_CO",
+        "OPBIZ_RT",
+        "OPBIZ_STOR_CO",
+        "CLSBIZ_RT",
+        "CLSBIZ_STOR_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD": [
+          "integer token"
+        ],
+        "ADSTRD_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "SIMILR_INDUTY_STOR_CO": [
+          "integer token"
+        ],
+        "STOR_CO": [
+          "integer token"
+        ],
+        "FRC_STOR_CO": [
+          "integer token"
+        ],
+        "OPBIZ_RT": [
+          "integer token"
+        ],
+        "OPBIZ_STOR_CO": [
+          "integer token"
+        ],
+        "CLSBIZ_RT": [
+          "integer token"
+        ],
+        "CLSBIZ_STOR_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 35313,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-stores-dong-20263.xml": {
+      "source_id": "C-STORES-DONG",
+      "requested_quarter": "20263",
+      "filtered_area": null,
+      "observed_quarters": [],
+      "result_code": "INFO-200",
+      "rows": 0,
+      "columns": [],
+      "observed_tokens": {},
+      "candidate_key": [],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 0,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": null,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-sales-area-20224.xml": {
+      "source_id": "C-SALES-AREA",
+      "requested_quarter": "20224",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20224"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "THSMON_SELNG_AMT",
+        "THSMON_SELNG_CO",
+        "MDWK_SELNG_AMT",
+        "WKEND_SELNG_AMT",
+        "MON_SELNG_AMT",
+        "TUES_SELNG_AMT",
+        "WED_SELNG_AMT",
+        "THUR_SELNG_AMT",
+        "FRI_SELNG_AMT",
+        "SAT_SELNG_AMT",
+        "SUN_SELNG_AMT",
+        "TMZON_00_06_SELNG_AMT",
+        "TMZON_06_11_SELNG_AMT",
+        "TMZON_11_14_SELNG_AMT",
+        "TMZON_14_17_SELNG_AMT",
+        "TMZON_17_21_SELNG_AMT",
+        "TMZON_21_24_SELNG_AMT",
+        "ML_SELNG_AMT",
+        "FML_SELNG_AMT",
+        "AGRDE_10_SELNG_AMT",
+        "AGRDE_20_SELNG_AMT",
+        "AGRDE_30_SELNG_AMT",
+        "AGRDE_40_SELNG_AMT",
+        "AGRDE_50_SELNG_AMT",
+        "AGRDE_60_ABOVE_SELNG_AMT",
+        "MDWK_SELNG_CO",
+        "WKEND_SELNG_CO",
+        "MON_SELNG_CO",
+        "TUES_SELNG_CO",
+        "WED_SELNG_CO",
+        "THUR_SELNG_CO",
+        "FRI_SELNG_CO",
+        "SAT_SELNG_CO",
+        "SUN_SELNG_CO",
+        "TMZON_00_06_SELNG_CO",
+        "TMZON_06_11_SELNG_CO",
+        "TMZON_11_14_SELNG_CO",
+        "TMZON_14_17_SELNG_CO",
+        "TMZON_17_21_SELNG_CO",
+        "TMZON_21_24_SELNG_CO",
+        "ML_SELNG_CO",
+        "FML_SELNG_CO",
+        "AGRDE_10_SELNG_CO",
+        "AGRDE_20_SELNG_CO",
+        "AGRDE_30_SELNG_CO",
+        "AGRDE_40_SELNG_CO",
+        "AGRDE_50_SELNG_CO",
+        "AGRDE_60_ABOVE_SELNG_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "THSMON_SELNG_AMT": [
+          "integer token"
+        ],
+        "THSMON_SELNG_CO": [
+          "integer token"
+        ],
+        "MDWK_SELNG_AMT": [
+          "integer token"
+        ],
+        "WKEND_SELNG_AMT": [
+          "integer token"
+        ],
+        "MON_SELNG_AMT": [
+          "integer token"
+        ],
+        "TUES_SELNG_AMT": [
+          "integer token"
+        ],
+        "WED_SELNG_AMT": [
+          "integer token"
+        ],
+        "THUR_SELNG_AMT": [
+          "integer token"
+        ],
+        "FRI_SELNG_AMT": [
+          "integer token"
+        ],
+        "SAT_SELNG_AMT": [
+          "integer token"
+        ],
+        "SUN_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_AMT": [
+          "integer token"
+        ],
+        "ML_SELNG_AMT": [
+          "integer token"
+        ],
+        "FML_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_AMT": [
+          "integer token"
+        ],
+        "MDWK_SELNG_CO": [
+          "integer token"
+        ],
+        "WKEND_SELNG_CO": [
+          "integer token"
+        ],
+        "MON_SELNG_CO": [
+          "integer token"
+        ],
+        "TUES_SELNG_CO": [
+          "integer token"
+        ],
+        "WED_SELNG_CO": [
+          "integer token"
+        ],
+        "THUR_SELNG_CO": [
+          "integer token"
+        ],
+        "FRI_SELNG_CO": [
+          "integer token"
+        ],
+        "SAT_SELNG_CO": [
+          "integer token"
+        ],
+        "SUN_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_CO": [
+          "integer token"
+        ],
+        "ML_SELNG_CO": [
+          "integer token"
+        ],
+        "FML_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 22216,
+      "annual_file_same_period_rows": 22216,
+      "api_to_annual_file_sample_comparison": {
+        "api_sample_rows": 5,
+        "matched_keys": 5,
+        "metric": "sales_krw",
+        "matched_equal_metric_values": 5,
+        "matched_different_metric_values": 0
+      }
+    },
+    "data/raw/task-002-r1/seoul-c-sales-area-20234.xml": {
+      "source_id": "C-SALES-AREA",
+      "requested_quarter": "20234",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20234"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "THSMON_SELNG_AMT",
+        "THSMON_SELNG_CO",
+        "MDWK_SELNG_AMT",
+        "WKEND_SELNG_AMT",
+        "MON_SELNG_AMT",
+        "TUES_SELNG_AMT",
+        "WED_SELNG_AMT",
+        "THUR_SELNG_AMT",
+        "FRI_SELNG_AMT",
+        "SAT_SELNG_AMT",
+        "SUN_SELNG_AMT",
+        "TMZON_00_06_SELNG_AMT",
+        "TMZON_06_11_SELNG_AMT",
+        "TMZON_11_14_SELNG_AMT",
+        "TMZON_14_17_SELNG_AMT",
+        "TMZON_17_21_SELNG_AMT",
+        "TMZON_21_24_SELNG_AMT",
+        "ML_SELNG_AMT",
+        "FML_SELNG_AMT",
+        "AGRDE_10_SELNG_AMT",
+        "AGRDE_20_SELNG_AMT",
+        "AGRDE_30_SELNG_AMT",
+        "AGRDE_40_SELNG_AMT",
+        "AGRDE_50_SELNG_AMT",
+        "AGRDE_60_ABOVE_SELNG_AMT",
+        "MDWK_SELNG_CO",
+        "WKEND_SELNG_CO",
+        "MON_SELNG_CO",
+        "TUES_SELNG_CO",
+        "WED_SELNG_CO",
+        "THUR_SELNG_CO",
+        "FRI_SELNG_CO",
+        "SAT_SELNG_CO",
+        "SUN_SELNG_CO",
+        "TMZON_00_06_SELNG_CO",
+        "TMZON_06_11_SELNG_CO",
+        "TMZON_11_14_SELNG_CO",
+        "TMZON_14_17_SELNG_CO",
+        "TMZON_17_21_SELNG_CO",
+        "TMZON_21_24_SELNG_CO",
+        "ML_SELNG_CO",
+        "FML_SELNG_CO",
+        "AGRDE_10_SELNG_CO",
+        "AGRDE_20_SELNG_CO",
+        "AGRDE_30_SELNG_CO",
+        "AGRDE_40_SELNG_CO",
+        "AGRDE_50_SELNG_CO",
+        "AGRDE_60_ABOVE_SELNG_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "THSMON_SELNG_AMT": [
+          "integer token"
+        ],
+        "THSMON_SELNG_CO": [
+          "integer token"
+        ],
+        "MDWK_SELNG_AMT": [
+          "integer token"
+        ],
+        "WKEND_SELNG_AMT": [
+          "integer token"
+        ],
+        "MON_SELNG_AMT": [
+          "integer token"
+        ],
+        "TUES_SELNG_AMT": [
+          "integer token"
+        ],
+        "WED_SELNG_AMT": [
+          "integer token"
+        ],
+        "THUR_SELNG_AMT": [
+          "integer token"
+        ],
+        "FRI_SELNG_AMT": [
+          "integer token"
+        ],
+        "SAT_SELNG_AMT": [
+          "integer token"
+        ],
+        "SUN_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_AMT": [
+          "integer token"
+        ],
+        "ML_SELNG_AMT": [
+          "integer token"
+        ],
+        "FML_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_AMT": [
+          "integer token"
+        ],
+        "MDWK_SELNG_CO": [
+          "integer token"
+        ],
+        "WKEND_SELNG_CO": [
+          "integer token"
+        ],
+        "MON_SELNG_CO": [
+          "integer token"
+        ],
+        "TUES_SELNG_CO": [
+          "integer token"
+        ],
+        "WED_SELNG_CO": [
+          "integer token"
+        ],
+        "THUR_SELNG_CO": [
+          "integer token"
+        ],
+        "FRI_SELNG_CO": [
+          "integer token"
+        ],
+        "SAT_SELNG_CO": [
+          "integer token"
+        ],
+        "SUN_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_CO": [
+          "integer token"
+        ],
+        "ML_SELNG_CO": [
+          "integer token"
+        ],
+        "FML_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": 1,
+      "provider_reported_total_count": 22040,
+      "annual_file_same_period_rows": 22040,
+      "api_to_annual_file_sample_comparison": {
+        "api_sample_rows": 5,
+        "matched_keys": 5,
+        "metric": "sales_krw",
+        "matched_equal_metric_values": 5,
+        "matched_different_metric_values": 0
+      }
+    },
+    "data/raw/task-002-r1/seoul-c-sales-area-20261.xml": {
+      "source_id": "C-SALES-AREA",
+      "requested_quarter": "20261",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20261"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "THSMON_SELNG_AMT",
+        "THSMON_SELNG_CO",
+        "MDWK_SELNG_AMT",
+        "WKEND_SELNG_AMT",
+        "MON_SELNG_AMT",
+        "TUES_SELNG_AMT",
+        "WED_SELNG_AMT",
+        "THUR_SELNG_AMT",
+        "FRI_SELNG_AMT",
+        "SAT_SELNG_AMT",
+        "SUN_SELNG_AMT",
+        "TMZON_00_06_SELNG_AMT",
+        "TMZON_06_11_SELNG_AMT",
+        "TMZON_11_14_SELNG_AMT",
+        "TMZON_14_17_SELNG_AMT",
+        "TMZON_17_21_SELNG_AMT",
+        "TMZON_21_24_SELNG_AMT",
+        "ML_SELNG_AMT",
+        "FML_SELNG_AMT",
+        "AGRDE_10_SELNG_AMT",
+        "AGRDE_20_SELNG_AMT",
+        "AGRDE_30_SELNG_AMT",
+        "AGRDE_40_SELNG_AMT",
+        "AGRDE_50_SELNG_AMT",
+        "AGRDE_60_ABOVE_SELNG_AMT",
+        "MDWK_SELNG_CO",
+        "WKEND_SELNG_CO",
+        "MON_SELNG_CO",
+        "TUES_SELNG_CO",
+        "WED_SELNG_CO",
+        "THUR_SELNG_CO",
+        "FRI_SELNG_CO",
+        "SAT_SELNG_CO",
+        "SUN_SELNG_CO",
+        "TMZON_00_06_SELNG_CO",
+        "TMZON_06_11_SELNG_CO",
+        "TMZON_11_14_SELNG_CO",
+        "TMZON_14_17_SELNG_CO",
+        "TMZON_17_21_SELNG_CO",
+        "TMZON_21_24_SELNG_CO",
+        "ML_SELNG_CO",
+        "FML_SELNG_CO",
+        "AGRDE_10_SELNG_CO",
+        "AGRDE_20_SELNG_CO",
+        "AGRDE_30_SELNG_CO",
+        "AGRDE_40_SELNG_CO",
+        "AGRDE_50_SELNG_CO",
+        "AGRDE_60_ABOVE_SELNG_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "THSMON_SELNG_AMT": [
+          "integer token"
+        ],
+        "THSMON_SELNG_CO": [
+          "integer token"
+        ],
+        "MDWK_SELNG_AMT": [
+          "integer token"
+        ],
+        "WKEND_SELNG_AMT": [
+          "integer token"
+        ],
+        "MON_SELNG_AMT": [
+          "integer token"
+        ],
+        "TUES_SELNG_AMT": [
+          "integer token"
+        ],
+        "WED_SELNG_AMT": [
+          "integer token"
+        ],
+        "THUR_SELNG_AMT": [
+          "integer token"
+        ],
+        "FRI_SELNG_AMT": [
+          "integer token"
+        ],
+        "SAT_SELNG_AMT": [
+          "integer token"
+        ],
+        "SUN_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_AMT": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_AMT": [
+          "integer token"
+        ],
+        "ML_SELNG_AMT": [
+          "integer token"
+        ],
+        "FML_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_AMT": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_AMT": [
+          "integer token"
+        ],
+        "MDWK_SELNG_CO": [
+          "integer token"
+        ],
+        "WKEND_SELNG_CO": [
+          "integer token"
+        ],
+        "MON_SELNG_CO": [
+          "integer token"
+        ],
+        "TUES_SELNG_CO": [
+          "integer token"
+        ],
+        "WED_SELNG_CO": [
+          "integer token"
+        ],
+        "THUR_SELNG_CO": [
+          "integer token"
+        ],
+        "FRI_SELNG_CO": [
+          "integer token"
+        ],
+        "SAT_SELNG_CO": [
+          "integer token"
+        ],
+        "SUN_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_00_06_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_06_11_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_11_14_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_14_17_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_17_21_SELNG_CO": [
+          "integer token"
+        ],
+        "TMZON_21_24_SELNG_CO": [
+          "integer token"
+        ],
+        "ML_SELNG_CO": [
+          "integer token"
+        ],
+        "FML_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_10_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_20_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_30_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_40_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_50_SELNG_CO": [
+          "integer token"
+        ],
+        "AGRDE_60_ABOVE_SELNG_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 21188,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-sales-area-20263.xml": {
+      "source_id": "C-SALES-AREA",
+      "requested_quarter": "20263",
+      "filtered_area": null,
+      "observed_quarters": [],
+      "result_code": "INFO-200",
+      "rows": 0,
+      "columns": [],
+      "observed_tokens": {},
+      "candidate_key": [],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 0,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": null,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-stores-area-20224.xml": {
+      "source_id": "C-STORES-AREA",
+      "requested_quarter": "20224",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20224"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "SIMILR_INDUTY_STOR_CO",
+        "STOR_CO",
+        "FRC_STOR_CO",
+        "OPBIZ_RT",
+        "OPBIZ_STOR_CO",
+        "CLSBIZ_RT",
+        "CLSBIZ_STOR_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "SIMILR_INDUTY_STOR_CO": [
+          "integer token"
+        ],
+        "STOR_CO": [
+          "integer token"
+        ],
+        "FRC_STOR_CO": [
+          "integer token"
+        ],
+        "OPBIZ_RT": [
+          "integer token"
+        ],
+        "OPBIZ_STOR_CO": [
+          "integer token"
+        ],
+        "CLSBIZ_RT": [
+          "integer token"
+        ],
+        "CLSBIZ_STOR_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 1,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 76599,
+      "annual_file_same_period_rows": 76599,
+      "api_to_annual_file_sample_comparison": {
+        "api_sample_rows": 5,
+        "matched_keys": 5,
+        "metric": "all_stores",
+        "matched_equal_metric_values": 5,
+        "matched_different_metric_values": 0
+      }
+    },
+    "data/raw/task-002-r1/seoul-c-stores-area-20234.xml": {
+      "source_id": "C-STORES-AREA",
+      "requested_quarter": "20234",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20234"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "SIMILR_INDUTY_STOR_CO",
+        "STOR_CO",
+        "FRC_STOR_CO",
+        "OPBIZ_RT",
+        "OPBIZ_STOR_CO",
+        "CLSBIZ_RT",
+        "CLSBIZ_STOR_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "SIMILR_INDUTY_STOR_CO": [
+          "integer token"
+        ],
+        "STOR_CO": [
+          "integer token"
+        ],
+        "FRC_STOR_CO": [
+          "integer token"
+        ],
+        "OPBIZ_RT": [
+          "integer token"
+        ],
+        "OPBIZ_STOR_CO": [
+          "integer token"
+        ],
+        "CLSBIZ_RT": [
+          "integer token"
+        ],
+        "CLSBIZ_STOR_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 1,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 77056,
+      "annual_file_same_period_rows": 77056,
+      "api_to_annual_file_sample_comparison": {
+        "api_sample_rows": 5,
+        "matched_keys": 5,
+        "metric": "all_stores",
+        "matched_equal_metric_values": 5,
+        "matched_different_metric_values": 0
+      }
+    },
+    "data/raw/task-002-r1/seoul-c-stores-area-20261.xml": {
+      "source_id": "C-STORES-AREA",
+      "requested_quarter": "20261",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20261"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "SVC_INDUTY_CD",
+        "SVC_INDUTY_CD_NM",
+        "SIMILR_INDUTY_STOR_CO",
+        "STOR_CO",
+        "FRC_STOR_CO",
+        "OPBIZ_RT",
+        "OPBIZ_STOR_CO",
+        "CLSBIZ_RT",
+        "CLSBIZ_STOR_CO"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "SVC_INDUTY_CD": [
+          "text"
+        ],
+        "SVC_INDUTY_CD_NM": [
+          "text"
+        ],
+        "SIMILR_INDUTY_STOR_CO": [
+          "integer token"
+        ],
+        "STOR_CO": [
+          "integer token"
+        ],
+        "FRC_STOR_CO": [
+          "integer token"
+        ],
+        "OPBIZ_RT": [
+          "integer token"
+        ],
+        "OPBIZ_STOR_CO": [
+          "integer token"
+        ],
+        "CLSBIZ_RT": [
+          "integer token"
+        ],
+        "CLSBIZ_STOR_CO": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD",
+        "SVC_INDUTY_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 1,
+      "industry_codes_in_sample": 5,
+      "provider_reported_total_count": 75972,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-stores-area-20263.xml": {
+      "source_id": "C-STORES-AREA",
+      "requested_quarter": "20263",
+      "filtered_area": null,
+      "observed_quarters": [],
+      "result_code": "INFO-200",
+      "rows": 0,
+      "columns": [],
+      "observed_tokens": {},
+      "candidate_key": [],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 0,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": null,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20212.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20212",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20212"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20213.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20213",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20213"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20214.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20214",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20214"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20221.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20221",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20221"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20222.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20222",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20222"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20223.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20223",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20223"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20224.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20224",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20224"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20231.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20231",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20231"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20232.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20232",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20232"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20233.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20233",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20233"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20234.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20234",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20234"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20242.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20242",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20242"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20243.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20243",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20243"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20244.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20244",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20244"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20251.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20251",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20251"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20252.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20252",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20252"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20253.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20253",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20253"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20261.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20261",
+      "filtered_area": null,
+      "observed_quarters": [
+        "20261"
+      ],
+      "result_code": "INFO-000",
+      "rows": 5,
+      "columns": [
+        "STDR_YYQU_CD",
+        "TRDAR_SE_CD",
+        "TRDAR_SE_CD_NM",
+        "TRDAR_CD",
+        "TRDAR_CD_NM",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "OPR_SALE_MT_AVRG",
+        "CLS_SALE_MT_AVRG",
+        "SU_OPR_SALE_MT_AVRG",
+        "SU_CLS_SALE_MT_AVRG"
+      ],
+      "observed_tokens": {
+        "STDR_YYQU_CD": [
+          "integer token"
+        ],
+        "TRDAR_SE_CD": [
+          "text"
+        ],
+        "TRDAR_SE_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CD": [
+          "integer token"
+        ],
+        "TRDAR_CD_NM": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX": [
+          "text"
+        ],
+        "TRDAR_CHNGE_IX_NM": [
+          "text"
+        ],
+        "OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "CLS_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_OPR_SALE_MT_AVRG": [
+          "integer token"
+        ],
+        "SU_CLS_SALE_MT_AVRG": [
+          "integer token"
+        ]
+      },
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "TRDAR_CD"
+      ],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 5,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": 1650,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    },
+    "data/raw/task-002-r1/seoul-c-change-area-20263.xml": {
+      "source_id": "C-CHANGE-AREA",
+      "requested_quarter": "20263",
+      "filtered_area": null,
+      "observed_quarters": [],
+      "result_code": "INFO-200",
+      "rows": 0,
+      "columns": [],
+      "observed_tokens": {},
+      "candidate_key": [],
+      "duplicate_key_excess_rows": 0,
+      "region_codes_in_sample": 0,
+      "industry_codes_in_sample": null,
+      "provider_reported_total_count": null,
+      "annual_file_same_period_rows": null,
+      "api_to_annual_file_sample_comparison": null
+    }
+  },
+  "public_sheet_samples": {
+    "data/raw/task-002-r1/commercial-change-dong-sheet-first-page.txt": {
+      "source_id": "C-CHANGE-DONG",
+      "metadata": {
+        "pageNo": 1,
+        "pageCount": 94,
+        "totalCount": 9350,
+        "listCount": 9350
+      },
+      "rows": 1000,
+      "columns": [
+        "SU_CLS_SALE_MT_AVRG",
+        "RONUM",
+        "CLS_SALE_MT_AVRG",
+        "TRDAR_CHNGE_IX",
+        "TRDAR_CHNGE_IX_NM",
+        "SU_OPR_SALE_MT_AVRG",
+        "OPR_SALE_MT_AVRG",
+        "ADSTRD_CD",
+        "ADSTRD_CD_NM",
+        "STDR_YYQU_CD"
+      ],
+      "candidate_key": [
+        "STDR_YYQU_CD",
+        "ADSTRD_CD"
+      ],
+      "industry_field_present": false,
+      "periods": {
+        "20254": {
+          "rows": 150,
+          "region_codes": 150,
+          "key_duplicate_rows": 0
+        },
+        "20261": {
+          "rows": 425,
+          "region_codes": 425,
+          "key_duplicate_rows": 0
+        },
+        "20262": {
+          "rows": 425,
+          "region_codes": 425,
+          "key_duplicate_rows": 0
+        }
+      }
+    }
+  },
+  "yearly_joins_with_quarter_breakdown": {
+    "DONG-2021": {
+      "20211": {
+        "right_only": 17569,
+        "both": 17536,
+        "left_only": 0
+      },
+      "20212": {
+        "right_only": 17547,
+        "both": 17541,
+        "left_only": 0
+      },
+      "20213": {
+        "right_only": 17567,
+        "both": 17514,
+        "left_only": 0
+      },
+      "20214": {
+        "right_only": 17641,
+        "both": 17480,
+        "left_only": 0
+      }
+    },
+    "DONG-2022": {
+      "20221": {
+        "right_only": 17730,
+        "both": 17394,
+        "left_only": 0
+      },
+      "20222": {
+        "right_only": 17728,
+        "both": 17401,
+        "left_only": 0
+      },
+      "20223": {
+        "right_only": 17814,
+        "both": 17346,
+        "left_only": 0
+      },
+      "20224": {
+        "right_only": 17909,
+        "both": 17299,
+        "left_only": 0
+      }
+    },
+    "DONG-2023": {
+      "20231": {
+        "right_only": 18073,
+        "both": 17188,
+        "left_only": 0
+      },
+      "20232": {
+        "right_only": 18086,
+        "both": 17196,
+        "left_only": 0
+      },
+      "20233": {
+        "right_only": 18194,
+        "both": 17137,
+        "left_only": 0
+      },
+      "20234": {
+        "right_only": 18239,
+        "both": 17122,
+        "left_only": 0
+      }
+    },
+    "DONG-2024": {
+      "20241": {
+        "right_only": 18286,
+        "both": 17044,
+        "left_only": 0
+      },
+      "20242": {
+        "right_only": 18219,
+        "both": 17048,
+        "left_only": 0
+      },
+      "20243": {
+        "right_only": 18270,
+        "both": 16937,
+        "left_only": 0
+      },
+      "20244": {
+        "right_only": 18326,
+        "both": 16871,
+        "left_only": 0
+      }
+    },
+    "DONG-2025": {
+      "20251": {
+        "right_only": 18511,
+        "both": 16770,
+        "left_only": 0
+      },
+      "20252": {
+        "right_only": 18500,
+        "both": 16794,
+        "left_only": 0
+      },
+      "20253": {
+        "right_only": 18495,
+        "both": 16831,
+        "left_only": 0
+      },
+      "20254": {
+        "right_only": 18599,
+        "both": 16718,
+        "left_only": 0
+      }
+    },
+    "AREA-2021": {
+      "20211": {
+        "right_only": 53652,
+        "both": 22239,
+        "left_only": 0
+      },
+      "20212": {
+        "right_only": 53571,
+        "both": 22325,
+        "left_only": 0
+      },
+      "20213": {
+        "right_only": 53685,
+        "both": 22232,
+        "left_only": 0
+      },
+      "20214": {
+        "right_only": 53822,
+        "both": 22354,
+        "left_only": 0
+      }
+    },
+    "AREA-2022": {
+      "20221": {
+        "right_only": 53957,
+        "both": 22255,
+        "left_only": 0
+      },
+      "20222": {
+        "right_only": 54033,
+        "both": 22250,
+        "left_only": 0
+      },
+      "20223": {
+        "right_only": 54380,
+        "both": 22113,
+        "left_only": 0
+      },
+      "20224": {
+        "right_only": 54383,
+        "both": 22216,
+        "left_only": 0
+      }
+    },
+    "AREA-2023": {
+      "20231": {
+        "right_only": 54720,
+        "both": 22106,
+        "left_only": 0
+      },
+      "20232": {
+        "right_only": 54788,
+        "both": 22083,
+        "left_only": 0
+      },
+      "20233": {
+        "right_only": 54971,
+        "both": 22017,
+        "left_only": 0
+      },
+      "20234": {
+        "right_only": 55016,
+        "both": 22040,
+        "left_only": 0
+      }
+    },
+    "AREA-2024": {
+      "20241": {
+        "right_only": 55115,
+        "both": 21910,
+        "left_only": 0
+      },
+      "20242": {
+        "right_only": 54937,
+        "both": 21887,
+        "left_only": 0
+      },
+      "20243": {
+        "right_only": 54877,
+        "both": 21718,
+        "left_only": 0
+      },
+      "20244": {
+        "right_only": 54781,
+        "both": 21664,
+        "left_only": 0
+      }
+    },
+    "AREA-2025": {
+      "20251": {
+        "right_only": 54956,
+        "both": 21427,
+        "left_only": 0
+      },
+      "20252": {
+        "right_only": 54786,
+        "both": 21452,
+        "left_only": 0
+      },
+      "20253": {
+        "right_only": 54649,
+        "both": 21520,
+        "left_only": 0
+      },
+      "20254": {
+        "right_only": 54652,
+        "both": 21333,
+        "left_only": 0
+      }
+    }
+  },
+  "api_requested_recent_quarters": [
+    "20261",
+    "20262",
+    "20263"
+  ]
+}

@@ -1,0 +1,11 @@
+scope,industry,regions_with_joint_observation,longest_joint_run,regions_at_least_4_quarters,regions_at_least_8_quarters,regions_at_least_12_quarters
+dong,CS100001,424,20,424,423,422
+dong,CS100008,418,20,417,414,412
+dong,CS100010,421,20,420,420,420
+dong,CS200028,421,20,421,420,420
+dong,CS300001,425,20,425,421,418
+area,CS100001,1466,20,1451,1423,1395
+area,CS100008,950,20,889,822,761
+area,CS100010,1185,20,1158,1101,1037
+area,CS200028,1172,20,1151,1122,1092
+area,CS300001,1049,20,986,906,838

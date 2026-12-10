@@ -1,0 +1,1381 @@
+{
+  "toolchain": {
+    "shapely": "2.1.2",
+    "geos": "3.13.1",
+    "pyshp": "2.3.1",
+    "pyproj": "3.7.2",
+    "proj": "9.5.1"
+  },
+  "positive_area_epsilon_m2": 1e-06,
+  "native_geometry_edited": false,
+  "overlays_use_valid_nonempty_source_features_only": true,
+  "layers": {
+    "S-SEOUL": {
+      "path": "data/raw/task-002/commercial-seoul-boundary.zip",
+      "sha256": "bd600d9f21d73755c0e03a0698c1bd9ca0d73a5618cf11bb170d85e44b2a2622",
+      "epsg": 5181,
+      "crs_name": "Korea_2000_Korea_Central_Belt",
+      "native_bbox_xy_metres": [
+        179189.7616,
+        436547.4067,
+        216242.2725,
+        466863.5417
+      ],
+      "attribute_encoding": "UTF-8",
+      "code_field": "MEGA_CD",
+      "features": 1,
+      "empty_geometries": 0,
+      "missing_codes": 0,
+      "duplicate_codes": {},
+      "normalized_wkb_duplicate_excess": 0,
+      "geometry_types": {
+        "Polygon": 1
+      },
+      "invalid_geometries": {},
+      "eligible_for_overlay": 1,
+      "reprojection": {
+        "epsg": 4326,
+        "axis_order": "longitude, latitude",
+        "bbox_lonlat": [
+          126.764483959,
+          37.428297478,
+          127.183794926,
+          37.701455274
+        ],
+        "vertex_count": 12647,
+        "relative_roundtrip_max_error_metres": 2.626610621197264e-09,
+        "invalid_after_transform": 0
+      },
+      "within_layer": {
+        "evaluated_distinct_intersecting_pairs": 0,
+        "equal_geometry_pairs": [],
+        "positive_area_pairs_above_epsilon": 0,
+        "positive_area_pairs_at_least_1_m2": 0,
+        "positive_area_pairs_at_least_100_m2": 0,
+        "features_in_positive_area_pairs": 0,
+        "pairwise_overlap_area_m2": 0.0,
+        "largest_overlap_pairs": []
+      },
+      "feature_area_sum_m2": 605754669.361202,
+      "union_area_m2": 605754669.361202
+    },
+    "S-GU": {
+      "path": "data/raw/task-002/commercial-gu-boundary.zip",
+      "sha256": "abd34d82897f0c2191fe4095df55a4aacfe8fce815fa4dacf730cc34c6dd962c",
+      "epsg": 5181,
+      "crs_name": "Korea_2000_Korea_Central_Belt",
+      "native_bbox_xy_metres": [
+        179189.7616,
+        436547.4067,
+        216242.2725,
+        466863.5417
+      ],
+      "attribute_encoding": "UTF-8",
+      "code_field": "SIGNGU_CD",
+      "features": 25,
+      "empty_geometries": 0,
+      "missing_codes": 0,
+      "duplicate_codes": {},
+      "normalized_wkb_duplicate_excess": 0,
+      "geometry_types": {
+        "Polygon": 25
+      },
+      "invalid_geometries": {},
+      "eligible_for_overlay": 25,
+      "reprojection": {
+        "epsg": 4326,
+        "axis_order": "longitude, latitude",
+        "bbox_lonlat": [
+          126.764483959,
+          37.428297478,
+          127.183794926,
+          37.701455274
+        ],
+        "vertex_count": 51924,
+        "relative_roundtrip_max_error_metres": 3.148060590724917e-09,
+        "invalid_after_transform": 0
+      },
+      "within_layer": {
+        "evaluated_distinct_intersecting_pairs": 54,
+        "equal_geometry_pairs": [],
+        "positive_area_pairs_above_epsilon": 1,
+        "positive_area_pairs_at_least_1_m2": 0,
+        "positive_area_pairs_at_least_100_m2": 0,
+        "features_in_positive_area_pairs": 2,
+        "pairwise_overlap_area_m2": 0.002087,
+        "largest_overlap_pairs": [
+          {
+            "left_code": "11380",
+            "right_code": "11410",
+            "intersection_m2": 0.002087
+          }
+        ]
+      },
+      "feature_area_sum_m2": 605754669.359516,
+      "union_area_m2": 605754669.35743
+    },
+    "S-DONG": {
+      "path": "data/raw/task-002/commercial-admin-dong-boundary.zip",
+      "sha256": "969f7033bd3609a5fd586790f5b2cfedc638d7647ef45c78f9c75e1dabf79f68",
+      "epsg": 5181,
+      "crs_name": "Korea_2000_Korea_Central_Belt",
+      "native_bbox_xy_metres": [
+        179189.7616,
+        436547.4067,
+        216242.2725,
+        466863.5417
+      ],
+      "attribute_encoding": "UTF-8",
+      "code_field": "ADSTRD_CD",
+      "features": 425,
+      "empty_geometries": 0,
+      "missing_codes": 0,
+      "duplicate_codes": {},
+      "normalized_wkb_duplicate_excess": 0,
+      "geometry_types": {
+        "Polygon": 425
+      },
+      "invalid_geometries": {},
+      "eligible_for_overlay": 425,
+      "reprojection": {
+        "epsg": 4326,
+        "axis_order": "longitude, latitude",
+        "bbox_lonlat": [
+          126.764483959,
+          37.428297478,
+          127.183794926,
+          37.701455274
+        ],
+        "vertex_count": 205626,
+        "relative_roundtrip_max_error_metres": 3.148060590724917e-09,
+        "invalid_after_transform": 0
+      },
+      "within_layer": {
+        "evaluated_distinct_intersecting_pairs": 1219,
+        "equal_geometry_pairs": [],
+        "positive_area_pairs_above_epsilon": 13,
+        "positive_area_pairs_at_least_1_m2": 0,
+        "positive_area_pairs_at_least_100_m2": 0,
+        "features_in_positive_area_pairs": 23,
+        "pairwise_overlap_area_m2": 0.058687,
+        "largest_overlap_pairs": [
+          {
+            "left_code": "11560680",
+            "right_code": "11560690",
+            "intersection_m2": 0.024527
+          },
+          {
+            "left_code": "11710532",
+            "right_code": "11710540",
+            "intersection_m2": 0.018257
+          },
+          {
+            "left_code": "11380510",
+            "right_code": "11380580",
+            "intersection_m2": 0.004392
+          },
+          {
+            "left_code": "11380580",
+            "right_code": "11410685",
+            "intersection_m2": 0.002087
+          },
+          {
+            "left_code": "11650510",
+            "right_code": "11650530",
+            "intersection_m2": 0.001907
+          }
+        ]
+      },
+      "feature_area_sum_m2": 605754669.305675,
+      "union_area_m2": 605754669.246987
+    },
+    "S-AREA": {
+      "path": "data/raw/task-002/commercial-area-boundary.zip",
+      "sha256": "38bb8fab4e45a1171af4989cd7fa1275f68e5d644aa770f5431ce7ccc38384dd",
+      "epsg": 5181,
+      "crs_name": "Korea_2000_Korea_Central_Belt",
+      "native_bbox_xy_metres": [
+        182079.0203,
+        437149.6674,
+        215472.7203,
+        466040.155
+      ],
+      "attribute_encoding": "UTF-8",
+      "code_field": "TRDAR_CD",
+      "features": 1650,
+      "empty_geometries": 0,
+      "missing_codes": 0,
+      "duplicate_codes": {},
+      "normalized_wkb_duplicate_excess": 0,
+      "geometry_types": {
+        "MultiPolygon": 89,
+        "Polygon": 1561
+      },
+      "invalid_geometries": {
+        "3110137": "Ring Self-intersection[205520.8139 449403.567399999]",
+        "3110270": "Ring Self-intersection[208557.9972 454737.521500001]",
+        "3110234": "Ring Self-intersection[206619.9998 454998.6647]",
+        "3110407": "Ring Self-intersection[203568.7644 464305.1741]",
+        "3110515": "Ring Self-intersection[194089.5152 454792.161599999]",
+        "3110542": "Ring Self-intersection[191209.785 451263.9614]"
+      },
+      "eligible_for_overlay": 1644,
+      "reprojection": {
+        "epsg": 4326,
+        "axis_order": "longitude, latitude",
+        "bbox_lonlat": [
+          126.797143589,
+          37.433698453,
+          127.175131801,
+          37.694031175
+        ],
+        "vertex_count": 221824,
+        "relative_roundtrip_max_error_metres": 3.2394276012180804e-09,
+        "invalid_after_transform": 6
+      },
+      "within_layer": {
+        "evaluated_distinct_intersecting_pairs": 2544,
+        "equal_geometry_pairs": [],
+        "positive_area_pairs_above_epsilon": 53,
+        "positive_area_pairs_at_least_1_m2": 50,
+        "positive_area_pairs_at_least_100_m2": 50,
+        "features_in_positive_area_pairs": 62,
+        "pairwise_overlap_area_m2": 3060306.723024,
+        "largest_overlap_pairs": [
+          {
+            "left_code": "3001495",
+            "right_code": "3120227",
+            "intersection_m2": 270943.590514
+          },
+          {
+            "left_code": "3001492",
+            "right_code": "3120028",
+            "intersection_m2": 221514.924508
+          },
+          {
+            "left_code": "3001491",
+            "right_code": "3120046",
+            "intersection_m2": 220604.070245
+          },
+          {
+            "left_code": "3001492",
+            "right_code": "3120026",
+            "intersection_m2": 200306.075367
+          },
+          {
+            "left_code": "3001493",
+            "right_code": "3120037",
+            "intersection_m2": 197028.909219
+          }
+        ]
+      },
+      "feature_area_sum_m2": 163813145.618471,
+      "union_area_m2": 160752838.895447
+    }
+  },
+  "coverage": {
+    "gu_vs_seoul": {
+      "child_union_minus_parent_m2": 0.0,
+      "parent_minus_child_union_m2": 0.003773,
+      "intersection_m2": 605754669.357427
+    },
+    "dong_vs_seoul": {
+      "child_union_minus_parent_m2": 0.0,
+      "parent_minus_child_union_m2": 0.114215,
+      "intersection_m2": 605754669.246987
+    },
+    "dong_vs_gu": {
+      "child_union_minus_parent_m2": 0.0,
+      "parent_minus_child_union_m2": 0.110442,
+      "intersection_m2": 605754669.246987
+    },
+    "area_vs_seoul": {
+      "child_union_minus_parent_m2": 0.0,
+      "parent_minus_child_union_m2": 445001830.465755,
+      "intersection_m2": 160752838.895448
+    }
+  },
+  "codes": {
+    "official_history": {
+      "20210701": {
+        "11230536": {
+          "admin_code_10": "1123053600",
+          "name": "용신동",
+          "created": "20090504",
+          "legal_codes_10": [
+            "1123010100",
+            "1123010200"
+          ]
+        },
+        "11680740": {
+          "admin_code_10": "1168074000",
+          "name": "일원2동",
+          "created": "19921001",
+          "legal_codes_10": [
+            "1168010300",
+            "1168010600",
+            "1168011400"
+          ]
+        },
+        "11740525": {
+          "admin_code_10": "1174052500",
+          "name": "상일제1동",
+          "created": "20210701",
+          "legal_codes_10": [
+            "1174010300"
+          ]
+        },
+        "11740526": {
+          "admin_code_10": "1174052600",
+          "name": "상일제2동",
+          "created": "20210701",
+          "legal_codes_10": [
+            "1174010300"
+          ]
+        }
+      },
+      "20221223": {
+        "11230536": {
+          "admin_code_10": "1123053600",
+          "name": "용신동",
+          "created": "20090504",
+          "legal_codes_10": [
+            "1123010100",
+            "1123010200"
+          ]
+        },
+        "11680675": {
+          "admin_code_10": "1168067500",
+          "name": "개포3동",
+          "created": "20221223",
+          "legal_codes_10": [
+            "1168010300",
+            "1168010600",
+            "1168011400"
+          ]
+        },
+        "11740525": {
+          "admin_code_10": "1174052500",
+          "name": "상일제1동",
+          "created": "20210701",
+          "legal_codes_10": [
+            "1174010300"
+          ]
+        },
+        "11740526": {
+          "admin_code_10": "1174052600",
+          "name": "상일제2동",
+          "created": "20210701",
+          "legal_codes_10": [
+            "1174010300"
+          ]
+        }
+      },
+      "20240801": {
+        "11230536": {
+          "admin_code_10": "1123053600",
+          "name": "용신동",
+          "created": "20090504",
+          "legal_codes_10": [
+            "1123010100",
+            "1123010200"
+          ]
+        },
+        "11680675": {
+          "admin_code_10": "1168067500",
+          "name": "개포3동",
+          "created": "20221223",
+          "legal_codes_10": [
+            "1168010300",
+            "1168010600",
+            "1168011400"
+          ]
+        },
+        "11740525": {
+          "admin_code_10": "1174052500",
+          "name": "상일제1동",
+          "created": "20210701",
+          "legal_codes_10": [
+            "1174010300"
+          ]
+        },
+        "11740526": {
+          "admin_code_10": "1174052600",
+          "name": "상일제2동",
+          "created": "20210701",
+          "legal_codes_10": [
+            "1174010300"
+          ]
+        }
+      },
+      "20250131": {
+        "11230536": {
+          "admin_code_10": "1123053600",
+          "name": "용신동",
+          "created": "20090504",
+          "legal_codes_10": [
+            "1123010100",
+            "1123010200"
+          ]
+        },
+        "11680675": {
+          "admin_code_10": "1168067500",
+          "name": "개포3동",
+          "created": "20221223",
+          "legal_codes_10": [
+            "1168010300",
+            "1168010600",
+            "1168011400"
+          ]
+        },
+        "11740525": {
+          "admin_code_10": "1174052500",
+          "name": "상일제1동",
+          "created": "20210701",
+          "legal_codes_10": [
+            "1174010300"
+          ]
+        },
+        "11740526": {
+          "admin_code_10": "1174052600",
+          "name": "상일제2동",
+          "created": "20210701",
+          "legal_codes_10": [
+            "1174010300"
+          ]
+        }
+      },
+      "20250701": {
+        "11230515": {
+          "admin_code_10": "1123051500",
+          "name": "신설동",
+          "created": "20250701",
+          "legal_codes_10": [
+            "1123010100",
+            "1123010200"
+          ]
+        },
+        "11230533": {
+          "admin_code_10": "1123053300",
+          "name": "용두동",
+          "created": "20250701",
+          "legal_codes_10": [
+            "1123010200"
+          ]
+        },
+        "11680675": {
+          "admin_code_10": "1168067500",
+          "name": "개포3동",
+          "created": "20221223",
+          "legal_codes_10": [
+            "1168010300",
+            "1168010600",
+            "1168011400"
+          ]
+        },
+        "11740525": {
+          "admin_code_10": "1174052500",
+          "name": "상일제1동",
+          "created": "20210701",
+          "legal_codes_10": [
+            "1174010300"
+          ]
+        },
+        "11740526": {
+          "admin_code_10": "1174052600",
+          "name": "상일제2동",
+          "created": "20210701",
+          "legal_codes_10": [
+            "1174010300"
+          ]
+        }
+      },
+      "20261111": {
+        "11230515": {
+          "admin_code_10": "1123051500",
+          "name": "신설동",
+          "created": "20250701",
+          "legal_codes_10": [
+            "1123010100",
+            "1123010200"
+          ]
+        },
+        "11230533": {
+          "admin_code_10": "1123053300",
+          "name": "용두동",
+          "created": "20250701",
+          "legal_codes_10": [
+            "1123010200"
+          ]
+        },
+        "11680675": {
+          "admin_code_10": "1168067500",
+          "name": "개포3동",
+          "created": "20221223",
+          "legal_codes_10": [
+            "1168010300",
+            "1168010600",
+            "1168011400"
+          ]
+        },
+        "11740525": {
+          "admin_code_10": "1174052500",
+          "name": "상일제1동",
+          "created": "20210701",
+          "legal_codes_10": [
+            "1174010300"
+          ]
+        },
+        "11740526": {
+          "admin_code_10": "1174052600",
+          "name": "상일제2동",
+          "created": "20210701",
+          "legal_codes_10": [
+            "1174010300"
+          ]
+        }
+      }
+    },
+    "official_retired_history": {
+      "raw": "data/raw/task-002-r1/jscode-20210701-retired.zip",
+      "sha256": "f7fdf3469a3a1d4cdf6f320c64778e084a90d42dc70539b8d4f9843d10e6d647",
+      "codes": {
+        "1123051000": {
+          "name": "신설동",
+          "created": "19880423",
+          "retired": "20090504",
+          "jurisdictions": [
+            {
+              "legal_code_10": "1123010100",
+              "created": "19880423",
+              "retired": "20090504"
+            },
+            {
+              "legal_code_10": "1123010200",
+              "created": "19880423",
+              "retired": "20090504"
+            }
+          ]
+        },
+        "1123053500": {
+          "name": "용두동",
+          "created": "19880423",
+          "retired": "20090504",
+          "jurisdictions": [
+            {
+              "legal_code_10": "1123010200",
+              "created": "19880423",
+              "retired": "20090504"
+            }
+          ]
+        },
+        "1174052000": {
+          "name": "상일동",
+          "created": "19880423",
+          "retired": "20210701",
+          "jurisdictions": [
+            {
+              "legal_code_10": "1174010300",
+              "created": "19880423",
+              "retired": "20210701"
+            }
+          ]
+        }
+      }
+    },
+    "official_master_to_legacy_polygon": {
+      "20210701": {
+        "keys": [
+          "join_code"
+        ],
+        "left_rows": 426,
+        "right_rows": 425,
+        "left_matched": 424,
+        "left_unmatched": 2,
+        "right_only_rows": 1,
+        "matched_percent": 99.5305,
+        "left_rows_with_multiple_matches": 0,
+        "left_join_rows": 426,
+        "inner_join_rows": 424,
+        "right_duplicate_key_rows": 0,
+        "expected_cardinality": "1:1",
+        "excluded_code_format": 0,
+        "left_only": [
+          {
+            "join_code": "11740525",
+            "읍면동명": "상일제1동"
+          },
+          {
+            "join_code": "11740526",
+            "읍면동명": "상일제2동"
+          }
+        ],
+        "right_only": [
+          {
+            "join_code": "11740520",
+            "geometry_name": "상일동"
+          }
+        ]
+      },
+      "20221223": {
+        "keys": [
+          "join_code"
+        ],
+        "left_rows": 426,
+        "right_rows": 425,
+        "left_matched": 423,
+        "left_unmatched": 3,
+        "right_only_rows": 2,
+        "matched_percent": 99.2958,
+        "left_rows_with_multiple_matches": 0,
+        "left_join_rows": 426,
+        "inner_join_rows": 423,
+        "right_duplicate_key_rows": 0,
+        "expected_cardinality": "1:1",
+        "excluded_code_format": 0,
+        "left_only": [
+          {
+            "join_code": "11680675",
+            "읍면동명": "개포3동"
+          },
+          {
+            "join_code": "11740525",
+            "읍면동명": "상일제1동"
+          },
+          {
+            "join_code": "11740526",
+            "읍면동명": "상일제2동"
+          }
+        ],
+        "right_only": [
+          {
+            "join_code": "11680740",
+            "geometry_name": "일원2동"
+          },
+          {
+            "join_code": "11740520",
+            "geometry_name": "상일동"
+          }
+        ]
+      },
+      "20240801": {
+        "keys": [
+          "join_code"
+        ],
+        "left_rows": 426,
+        "right_rows": 425,
+        "left_matched": 423,
+        "left_unmatched": 3,
+        "right_only_rows": 2,
+        "matched_percent": 99.2958,
+        "left_rows_with_multiple_matches": 0,
+        "left_join_rows": 426,
+        "inner_join_rows": 423,
+        "right_duplicate_key_rows": 0,
+        "expected_cardinality": "1:1",
+        "excluded_code_format": 0,
+        "left_only": [
+          {
+            "join_code": "11680675",
+            "읍면동명": "개포3동"
+          },
+          {
+            "join_code": "11740525",
+            "읍면동명": "상일제1동"
+          },
+          {
+            "join_code": "11740526",
+            "읍면동명": "상일제2동"
+          }
+        ],
+        "right_only": [
+          {
+            "join_code": "11680740",
+            "geometry_name": "일원2동"
+          },
+          {
+            "join_code": "11740520",
+            "geometry_name": "상일동"
+          }
+        ]
+      },
+      "20250131": {
+        "keys": [
+          "join_code"
+        ],
+        "left_rows": 426,
+        "right_rows": 425,
+        "left_matched": 423,
+        "left_unmatched": 3,
+        "right_only_rows": 2,
+        "matched_percent": 99.2958,
+        "left_rows_with_multiple_matches": 0,
+        "left_join_rows": 426,
+        "inner_join_rows": 423,
+        "right_duplicate_key_rows": 0,
+        "expected_cardinality": "1:1",
+        "excluded_code_format": 0,
+        "left_only": [
+          {
+            "join_code": "11680675",
+            "읍면동명": "개포3동"
+          },
+          {
+            "join_code": "11740525",
+            "읍면동명": "상일제1동"
+          },
+          {
+            "join_code": "11740526",
+            "읍면동명": "상일제2동"
+          }
+        ],
+        "right_only": [
+          {
+            "join_code": "11680740",
+            "geometry_name": "일원2동"
+          },
+          {
+            "join_code": "11740520",
+            "geometry_name": "상일동"
+          }
+        ]
+      },
+      "20250701": {
+        "keys": [
+          "join_code"
+        ],
+        "left_rows": 427,
+        "right_rows": 425,
+        "left_matched": 422,
+        "left_unmatched": 5,
+        "right_only_rows": 3,
+        "matched_percent": 98.829,
+        "left_rows_with_multiple_matches": 0,
+        "left_join_rows": 427,
+        "inner_join_rows": 422,
+        "right_duplicate_key_rows": 0,
+        "expected_cardinality": "1:1",
+        "excluded_code_format": 0,
+        "left_only": [
+          {
+            "join_code": "11230515",
+            "읍면동명": "신설동"
+          },
+          {
+            "join_code": "11230533",
+            "읍면동명": "용두동"
+          },
+          {
+            "join_code": "11680675",
+            "읍면동명": "개포3동"
+          },
+          {
+            "join_code": "11740525",
+            "읍면동명": "상일제1동"
+          },
+          {
+            "join_code": "11740526",
+            "읍면동명": "상일제2동"
+          }
+        ],
+        "right_only": [
+          {
+            "join_code": "11230536",
+            "geometry_name": "용신동"
+          },
+          {
+            "join_code": "11680740",
+            "geometry_name": "일원2동"
+          },
+          {
+            "join_code": "11740520",
+            "geometry_name": "상일동"
+          }
+        ]
+      },
+      "20261111": {
+        "keys": [
+          "join_code"
+        ],
+        "left_rows": 427,
+        "right_rows": 425,
+        "left_matched": 422,
+        "left_unmatched": 5,
+        "right_only_rows": 3,
+        "matched_percent": 98.829,
+        "left_rows_with_multiple_matches": 0,
+        "left_join_rows": 427,
+        "inner_join_rows": 422,
+        "right_duplicate_key_rows": 0,
+        "expected_cardinality": "1:1",
+        "excluded_code_format": 0,
+        "left_only": [
+          {
+            "join_code": "11230515",
+            "읍면동명": "신설동"
+          },
+          {
+            "join_code": "11230533",
+            "읍면동명": "용두동"
+          },
+          {
+            "join_code": "11680675",
+            "읍면동명": "개포3동"
+          },
+          {
+            "join_code": "11740525",
+            "읍면동명": "상일제1동"
+          },
+          {
+            "join_code": "11740526",
+            "읍면동명": "상일제2동"
+          }
+        ],
+        "right_only": [
+          {
+            "join_code": "11230536",
+            "geometry_name": "용신동"
+          },
+          {
+            "join_code": "11680740",
+            "geometry_name": "일원2동"
+          },
+          {
+            "join_code": "11740520",
+            "geometry_name": "상일동"
+          }
+        ]
+      }
+    },
+    "commercial_stat_to_legacy_polygon": {
+      "J08_sales_2021": {
+        "key": [
+          "area"
+        ],
+        "left_rows": 89150,
+        "right_rows": 1650,
+        "left_null_key_rows_quarantined": 0,
+        "right_null_key_rows_quarantined": 0,
+        "left_duplicate_key_rows": 89145,
+        "right_duplicate_key_rows": 0,
+        "left_matched": 89150,
+        "right_matched": 1580,
+        "left_missed": 0,
+        "right_missed": 70,
+        "left_match_pct": 100.0,
+        "right_match_pct": 95.757576,
+        "inner_rows": 89150,
+        "outer_rows": 89220,
+        "left_only_rows": 0,
+        "right_only_rows": 70,
+        "left_fan_out_extra_rows": 0,
+        "right_fan_out_extra_rows": 87570,
+        "sales_pre_join_sum": 83280711154161,
+        "sales_post_outer_join_sum": 83280711154161,
+        "sales_inner_sum": 83280711154161
+      },
+      "J08_stores_2021": {
+        "key": [
+          "area"
+        ],
+        "left_rows": 303880,
+        "right_rows": 1650,
+        "left_null_key_rows_quarantined": 0,
+        "right_null_key_rows_quarantined": 0,
+        "left_duplicate_key_rows": 303880,
+        "right_duplicate_key_rows": 0,
+        "left_matched": 303880,
+        "right_matched": 1650,
+        "left_missed": 0,
+        "right_missed": 0,
+        "left_match_pct": 100.0,
+        "right_match_pct": 100.0,
+        "inner_rows": 303880,
+        "outer_rows": 303880,
+        "left_only_rows": 0,
+        "right_only_rows": 0,
+        "left_fan_out_extra_rows": 0,
+        "right_fan_out_extra_rows": 302230,
+        "all_stores_pre_join_sum": 2050460,
+        "all_stores_post_outer_join_sum": 2050460,
+        "all_stores_inner_sum": 2050460
+      },
+      "J08_sales_2024": {
+        "key": [
+          "area"
+        ],
+        "left_rows": 87179,
+        "right_rows": 1650,
+        "left_null_key_rows_quarantined": 0,
+        "right_null_key_rows_quarantined": 0,
+        "left_duplicate_key_rows": 87174,
+        "right_duplicate_key_rows": 0,
+        "left_matched": 87179,
+        "right_matched": 1581,
+        "left_missed": 0,
+        "right_missed": 69,
+        "left_match_pct": 100.0,
+        "right_match_pct": 95.818182,
+        "inner_rows": 87179,
+        "outer_rows": 87248,
+        "left_only_rows": 0,
+        "right_only_rows": 69,
+        "left_fan_out_extra_rows": 0,
+        "right_fan_out_extra_rows": 85598,
+        "sales_pre_join_sum": 92844114432449,
+        "sales_post_outer_join_sum": 92844114432449,
+        "sales_inner_sum": 92844114432449
+      },
+      "J08_stores_2024": {
+        "key": [
+          "area"
+        ],
+        "left_rows": 306889,
+        "right_rows": 1650,
+        "left_null_key_rows_quarantined": 0,
+        "right_null_key_rows_quarantined": 0,
+        "left_duplicate_key_rows": 306889,
+        "right_duplicate_key_rows": 0,
+        "left_matched": 306889,
+        "right_matched": 1650,
+        "left_missed": 0,
+        "right_missed": 0,
+        "left_match_pct": 100.0,
+        "right_match_pct": 100.0,
+        "inner_rows": 306889,
+        "outer_rows": 306889,
+        "left_only_rows": 0,
+        "right_only_rows": 0,
+        "left_fan_out_extra_rows": 0,
+        "right_fan_out_extra_rows": 305239,
+        "all_stores_pre_join_sum": 2127632,
+        "all_stores_post_outer_join_sum": 2127632,
+        "all_stores_inner_sum": 2127632
+      },
+      "J08_sales_2025": {
+        "key": [
+          "area"
+        ],
+        "left_rows": 85732,
+        "right_rows": 1650,
+        "left_null_key_rows_quarantined": 0,
+        "right_null_key_rows_quarantined": 0,
+        "left_duplicate_key_rows": 85729,
+        "right_duplicate_key_rows": 0,
+        "left_matched": 85732,
+        "right_matched": 1577,
+        "left_missed": 0,
+        "right_missed": 73,
+        "left_match_pct": 100.0,
+        "right_match_pct": 95.575758,
+        "inner_rows": 85732,
+        "outer_rows": 85805,
+        "left_only_rows": 0,
+        "right_only_rows": 73,
+        "left_fan_out_extra_rows": 0,
+        "right_fan_out_extra_rows": 84155,
+        "sales_pre_join_sum": 92658231006581,
+        "sales_post_outer_join_sum": 92658231006581,
+        "sales_inner_sum": 92658231006581
+      },
+      "J08_stores_2025": {
+        "key": [
+          "area"
+        ],
+        "left_rows": 304775,
+        "right_rows": 1650,
+        "left_null_key_rows_quarantined": 0,
+        "right_null_key_rows_quarantined": 0,
+        "left_duplicate_key_rows": 304775,
+        "right_duplicate_key_rows": 0,
+        "left_matched": 304775,
+        "right_matched": 1650,
+        "left_missed": 0,
+        "right_missed": 0,
+        "left_match_pct": 100.0,
+        "right_match_pct": 100.0,
+        "inner_rows": 304775,
+        "outer_rows": 304775,
+        "left_only_rows": 0,
+        "right_only_rows": 0,
+        "left_fan_out_extra_rows": 0,
+        "right_fan_out_extra_rows": 303125,
+        "all_stores_pre_join_sum": 2069516,
+        "all_stores_post_outer_join_sum": 2069516,
+        "all_stores_inner_sum": 2069516
+      },
+      "J08_sales_20262_sample": {
+        "key": [
+          "area"
+        ],
+        "left_rows": 5,
+        "right_rows": 1650,
+        "left_null_key_rows_quarantined": 0,
+        "right_null_key_rows_quarantined": 0,
+        "left_duplicate_key_rows": 0,
+        "right_duplicate_key_rows": 0,
+        "left_matched": 5,
+        "right_matched": 5,
+        "left_missed": 0,
+        "right_missed": 1645,
+        "left_match_pct": 100.0,
+        "right_match_pct": 0.30303,
+        "inner_rows": 5,
+        "outer_rows": 1650,
+        "left_only_rows": 0,
+        "right_only_rows": 1645,
+        "left_fan_out_extra_rows": 0,
+        "right_fan_out_extra_rows": 0,
+        "sales_pre_join_sum": 969356949,
+        "sales_post_outer_join_sum": 969356949,
+        "sales_inner_sum": 969356949
+      },
+      "J08_stores_20262_sample": {
+        "key": [
+          "area"
+        ],
+        "left_rows": 5,
+        "right_rows": 1650,
+        "left_null_key_rows_quarantined": 0,
+        "right_null_key_rows_quarantined": 0,
+        "left_duplicate_key_rows": 5,
+        "right_duplicate_key_rows": 0,
+        "left_matched": 5,
+        "right_matched": 1,
+        "left_missed": 0,
+        "right_missed": 1649,
+        "left_match_pct": 100.0,
+        "right_match_pct": 0.060606,
+        "inner_rows": 5,
+        "outer_rows": 1654,
+        "left_only_rows": 0,
+        "right_only_rows": 1649,
+        "left_fan_out_extra_rows": 0,
+        "right_fan_out_extra_rows": 4,
+        "all_stores_pre_join_sum": 438,
+        "all_stores_post_outer_join_sum": 438,
+        "all_stores_inner_sum": 438
+      },
+      "J07_commercial_sales_2025": {
+        "key": [
+          "dong"
+        ],
+        "left_rows": 425,
+        "right_rows": 425,
+        "left_null_key_rows_quarantined": 0,
+        "right_null_key_rows_quarantined": 0,
+        "left_duplicate_key_rows": 0,
+        "right_duplicate_key_rows": 0,
+        "left_matched": 425,
+        "right_matched": 425,
+        "left_missed": 0,
+        "right_missed": 0,
+        "left_match_pct": 100.0,
+        "right_match_pct": 100.0,
+        "inner_rows": 425,
+        "outer_rows": 425,
+        "left_only_rows": 0,
+        "right_only_rows": 0,
+        "left_fan_out_extra_rows": 0,
+        "right_fan_out_extra_rows": 0
+      },
+      "J07_commercial_stores_2025": {
+        "key": [
+          "dong"
+        ],
+        "left_rows": 425,
+        "right_rows": 425,
+        "left_null_key_rows_quarantined": 0,
+        "right_null_key_rows_quarantined": 0,
+        "left_duplicate_key_rows": 0,
+        "right_duplicate_key_rows": 0,
+        "left_matched": 425,
+        "right_matched": 425,
+        "left_missed": 0,
+        "right_missed": 0,
+        "left_match_pct": 100.0,
+        "right_match_pct": 100.0,
+        "inner_rows": 425,
+        "outer_rows": 425,
+        "left_only_rows": 0,
+        "right_only_rows": 0,
+        "left_fan_out_extra_rows": 0,
+        "right_fan_out_extra_rows": 0
+      }
+    },
+    "commercial_dong_vintage": {
+      "estimated-sales": {
+        "estimated-sales-seoul-admin-dong-2021.zip": {
+          "11230515": [],
+          "11230533": [],
+          "11230536": [
+            "20211",
+            "20212",
+            "20213",
+            "20214"
+          ],
+          "11680675": [],
+          "11680740": [
+            "20211",
+            "20212",
+            "20213",
+            "20214"
+          ],
+          "11740520": [
+            "20211",
+            "20212",
+            "20213",
+            "20214"
+          ],
+          "11740525": [],
+          "11740526": []
+        },
+        "estimated-sales-seoul-admin-dong-2022.zip": {
+          "11230515": [],
+          "11230533": [],
+          "11230536": [
+            "20221",
+            "20222",
+            "20223",
+            "20224"
+          ],
+          "11680675": [],
+          "11680740": [
+            "20221",
+            "20222",
+            "20223",
+            "20224"
+          ],
+          "11740520": [
+            "20221",
+            "20222",
+            "20223",
+            "20224"
+          ],
+          "11740525": [],
+          "11740526": []
+        },
+        "estimated-sales-seoul-admin-dong-2023.zip": {
+          "11230515": [],
+          "11230533": [],
+          "11230536": [
+            "20231",
+            "20232",
+            "20233",
+            "20234"
+          ],
+          "11680675": [],
+          "11680740": [
+            "20231",
+            "20232",
+            "20233",
+            "20234"
+          ],
+          "11740520": [
+            "20231",
+            "20232",
+            "20233",
+            "20234"
+          ],
+          "11740525": [],
+          "11740526": []
+        },
+        "estimated-sales-seoul-admin-dong-2024.zip": {
+          "11230515": [],
+          "11230533": [],
+          "11230536": [
+            "20241",
+            "20242",
+            "20243",
+            "20244"
+          ],
+          "11680675": [],
+          "11680740": [
+            "20241",
+            "20242",
+            "20243",
+            "20244"
+          ],
+          "11740520": [
+            "20241",
+            "20242",
+            "20243",
+            "20244"
+          ],
+          "11740525": [],
+          "11740526": []
+        },
+        "estimated-sales-seoul-admin-dong-2025.zip": {
+          "11230515": [],
+          "11230533": [],
+          "11230536": [
+            "20251",
+            "20252",
+            "20253",
+            "20254"
+          ],
+          "11680675": [],
+          "11680740": [
+            "20251",
+            "20252",
+            "20253",
+            "20254"
+          ],
+          "11740520": [
+            "20251",
+            "20252",
+            "20253",
+            "20254"
+          ],
+          "11740525": [],
+          "11740526": []
+        },
+        "estimated-sales-seoul-admin-dong-2026q2.xml": {
+          "row_count": 5,
+          "observed_codes": [
+            "11110515"
+          ],
+          "evidence_scope": "bounded API sample"
+        }
+      },
+      "stores": {
+        "stores-seoul-admin-dong-2021.zip": {
+          "11230515": [],
+          "11230533": [],
+          "11230536": [
+            "20211",
+            "20212",
+            "20213",
+            "20214"
+          ],
+          "11680675": [],
+          "11680740": [
+            "20211",
+            "20212",
+            "20213",
+            "20214"
+          ],
+          "11740520": [
+            "20211",
+            "20212",
+            "20213",
+            "20214"
+          ],
+          "11740525": [],
+          "11740526": []
+        },
+        "stores-seoul-admin-dong-2022.zip": {
+          "11230515": [],
+          "11230533": [],
+          "11230536": [
+            "20221",
+            "20222",
+            "20223",
+            "20224"
+          ],
+          "11680675": [],
+          "11680740": [
+            "20221",
+            "20222",
+            "20223",
+            "20224"
+          ],
+          "11740520": [
+            "20221",
+            "20222",
+            "20223",
+            "20224"
+          ],
+          "11740525": [],
+          "11740526": []
+        },
+        "stores-seoul-admin-dong-2023.zip": {
+          "11230515": [],
+          "11230533": [],
+          "11230536": [
+            "20231",
+            "20232",
+            "20233",
+            "20234"
+          ],
+          "11680675": [],
+          "11680740": [
+            "20231",
+            "20232",
+            "20233",
+            "20234"
+          ],
+          "11740520": [
+            "20231",
+            "20232",
+            "20233",
+            "20234"
+          ],
+          "11740525": [],
+          "11740526": []
+        },
+        "stores-seoul-admin-dong-2024.zip": {
+          "11230515": [],
+          "11230533": [],
+          "11230536": [
+            "20241",
+            "20242",
+            "20243",
+            "20244"
+          ],
+          "11680675": [],
+          "11680740": [
+            "20241",
+            "20242",
+            "20243",
+            "20244"
+          ],
+          "11740520": [
+            "20241",
+            "20242",
+            "20243",
+            "20244"
+          ],
+          "11740525": [],
+          "11740526": []
+        },
+        "stores-seoul-admin-dong-2025.zip": {
+          "11230515": [],
+          "11230533": [],
+          "11230536": [
+            "20251",
+            "20252",
+            "20253",
+            "20254"
+          ],
+          "11680675": [],
+          "11680740": [
+            "20251",
+            "20252",
+            "20253",
+            "20254"
+          ],
+          "11740520": [
+            "20251",
+            "20252",
+            "20253",
+            "20254"
+          ],
+          "11740525": [],
+          "11740526": []
+        },
+        "stores-seoul-admin-dong-2026q2.xml": {
+          "row_count": 5,
+          "observed_codes": [
+            "11140645",
+            "11215780",
+            "11350670",
+            "11470590",
+            "11620695"
+          ],
+          "evidence_scope": "bounded API sample"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1084 @@
+{
+  "checked_on": "2026-12-10",
+  "timezone": "Asia/Seoul",
+  "authentication": {
+    "environment_variable": "SEOUL_OPEN_DATA_KEY",
+    "key_present": true,
+    "credential_sent": false,
+    "result": "BLOCKED_HTTPS_TRANSPORT",
+    "official_api_origin": "http://openapi.seoul.go.kr:8088",
+    "https_keyless_checks": [
+      {
+        "port": 443,
+        "result": "timeout"
+      },
+      {
+        "port": 8088,
+        "result": "TLS handshake failed (SEC_E_INVALID_TOKEN)"
+      },
+      {
+        "port": 8443,
+        "result": "timeout"
+      }
+    ]
+  },
+  "files": [
+    {
+      "source_id": "C-SALES-AREA",
+      "dataset_id": "OA-15572",
+      "path": "data/raw/task-002-r1/estimated-sales-seoul-commercial-area-2022.zip",
+      "official_url": "https://data.seoul.go.kr/dataList/OA-15572/S/1/datasetView.do?tab=A",
+      "provider_display_filename": "서울시_상권분석서비스(추정매출-상권)_2022년.zip",
+      "provider_display_size_mb": 12.96,
+      "provider_display_modified_at": "2023-10-30",
+      "request": {
+        "method": "POST",
+        "url": "https://datafile.seoul.go.kr/bigfile/iot/inf/nio_download.do?&useCache=false",
+        "form": {
+          "infId": "OA-15572",
+          "seqNo": "",
+          "seq": "48",
+          "infSeq": "3"
+        }
+      },
+      "collected_at": "2026-12-10T12:54:54.5387601+09:00",
+      "bytes": 14550635,
+      "sha256": "748bf317428f5085ba64aeee9aed6c52b465b304d28c941d527e816d1909abe6",
+      "observed_year": "2022",
+      "published_at": null,
+      "license": "이용허락범위 제한 없음"
+    },
+    {
+      "source_id": "C-SALES-AREA",
+      "dataset_id": "OA-15572",
+      "path": "data/raw/task-002-r1/estimated-sales-seoul-commercial-area-2023.zip",
+      "official_url": "https://data.seoul.go.kr/dataList/OA-15572/S/1/datasetView.do?tab=A",
+      "provider_display_filename": "서울시_상권분석서비스(추정매출-상권)_2023년.zip",
+      "provider_display_size_mb": 13.54,
+      "provider_display_modified_at": "2025-01-13",
+      "request": {
+        "method": "POST",
+        "url": "https://datafile.seoul.go.kr/bigfile/iot/inf/nio_download.do?&useCache=false",
+        "form": {
+          "infId": "OA-15572",
+          "seqNo": "",
+          "seq": "49",
+          "infSeq": "3"
+        }
+      },
+      "collected_at": "2026-12-10T12:54:55.4196995+09:00",
+      "bytes": 14481934,
+      "sha256": "34de330d0858a6af30014109f4f714762255daebafcb4d0e0f45c6223e0670fb",
+      "observed_year": "2023",
+      "published_at": null,
+      "license": "이용허락범위 제한 없음"
+    },
+    {
+      "source_id": "C-STORES-AREA",
+      "dataset_id": "OA-15577",
+      "path": "data/raw/task-002-r1/stores-seoul-commercial-area-2022.zip",
+      "official_url": "https://data.seoul.go.kr/dataList/OA-15577/S/1/datasetView.do?tab=A",
+      "provider_display_filename": "서울시_상권분석서비스(점포-상권)_2022년.zip",
+      "provider_display_size_mb": 3.9,
+      "provider_display_modified_at": "2023-10-30",
+      "request": {
+        "method": "POST",
+        "url": "https://datafile.seoul.go.kr/bigfile/iot/inf/nio_download.do?&useCache=false",
+        "form": {
+          "infId": "OA-15577",
+          "seqNo": "",
+          "seq": "17",
+          "infSeq": "3"
+        }
+      },
+      "collected_at": "2026-12-10T12:54:55.8407990+09:00",
+      "bytes": 2140484,
+      "sha256": "03ffa708ed864d12b56e8c608eb9d83e5337ff3ed3bd28826db9593fab678930",
+      "observed_year": "2022",
+      "published_at": null,
+      "license": "이용허락범위 제한 없음"
+    },
+    {
+      "source_id": "C-STORES-AREA",
+      "dataset_id": "OA-15577",
+      "path": "data/raw/task-002-r1/stores-seoul-commercial-area-2023.zip",
+      "official_url": "https://data.seoul.go.kr/dataList/OA-15577/S/1/datasetView.do?tab=A",
+      "provider_display_filename": "서울시_상권분석서비스(점포-상권)_2023년.zip",
+      "provider_display_size_mb": 1.94,
+      "provider_display_modified_at": "2025-01-13",
+      "request": {
+        "method": "POST",
+        "url": "https://datafile.seoul.go.kr/bigfile/iot/inf/nio_download.do?&useCache=false",
+        "form": {
+          "infId": "OA-15577",
+          "seqNo": "",
+          "seq": "18",
+          "infSeq": "3"
+        }
+      },
+      "collected_at": "2026-12-10T12:54:56.3165370+09:00",
+      "bytes": 2175485,
+      "sha256": "b95b113233b1b4dddabaedcf85e12213dff966de40e924e7a97a93fb9bbe662e",
+      "observed_year": "2023",
+      "published_at": null,
+      "license": "이용허락범위 제한 없음"
+    },
+    {
+      "source_id": "C-SALES-DONG",
+      "dataset_id": "OA-22175",
+      "path": "data/raw/task-002-r1/seoul-c-sales-dong-20224.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-22175&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmAdstrdSelngW/1/5/20224",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmAdstrdSelngW",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20224"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:17+09:00",
+      "bytes": 12046,
+      "sha256": "baf3ad2f99d20533d89d11cd9c239efe2d107afaa565eaee204ce3784b19c5ca",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 17299,
+      "observed_quarters": [
+        "20224"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-SALES-DONG",
+      "dataset_id": "OA-22175",
+      "path": "data/raw/task-002-r1/seoul-c-sales-dong-20234.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-22175&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmAdstrdSelngW/1/5/20234",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmAdstrdSelngW",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20234"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:17+09:00",
+      "bytes": 11961,
+      "sha256": "006c4e8cfbf6090f2cb02e4f8094f33895bbc105013f0b065596a3d0d3e11b94",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 17122,
+      "observed_quarters": [
+        "20234"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-SALES-DONG",
+      "dataset_id": "OA-22175",
+      "path": "data/raw/task-002-r1/seoul-c-sales-dong-20261.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-22175&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmAdstrdSelngW/1/5/20261",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmAdstrdSelngW",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20261"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:17+09:00",
+      "bytes": 12033,
+      "sha256": "16785535e69314098d811e2a7846082e46273ce834720faed493a71c69c1865f",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 16659,
+      "observed_quarters": [
+        "20261"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-SALES-DONG",
+      "dataset_id": "OA-22175",
+      "path": "data/raw/task-002-r1/seoul-c-sales-dong-20263.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-22175&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmAdstrdSelngW/1/5/20263",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmAdstrdSelngW",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20263"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:17+09:00",
+      "bytes": 139,
+      "sha256": "0d536d0c94be67bd9f8835b32b6e909b3419aa275717442042aba1f40b5ed1dd",
+      "result_code": "INFO-200",
+      "returned_rows": 0,
+      "provider_reported_total_count": null,
+      "observed_quarters": [],
+      "published_at": null
+    },
+    {
+      "source_id": "C-STORES-DONG",
+      "dataset_id": "OA-22172",
+      "path": "data/raw/task-002-r1/seoul-c-stores-dong-20224.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-22172&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmAdstrdStorW/1/5/20224",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmAdstrdStorW",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20224"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:18+09:00",
+      "bytes": 2347,
+      "sha256": "22aa6343fba8190d68682900a9e84f3d3023c3bb828211fa213db72cb30952d6",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 35208,
+      "observed_quarters": [
+        "20224"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-STORES-DONG",
+      "dataset_id": "OA-22172",
+      "path": "data/raw/task-002-r1/seoul-c-stores-dong-20234.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-22172&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmAdstrdStorW/1/5/20234",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmAdstrdStorW",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20234"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:18+09:00",
+      "bytes": 2331,
+      "sha256": "9ac826e932ee2c55461687fd6839f259fc7670f0e8a771a4bd84eb3586d5664d",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 35361,
+      "observed_quarters": [
+        "20234"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-STORES-DONG",
+      "dataset_id": "OA-22172",
+      "path": "data/raw/task-002-r1/seoul-c-stores-dong-20261.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-22172&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmAdstrdStorW/1/5/20261",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmAdstrdStorW",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20261"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:18+09:00",
+      "bytes": 2308,
+      "sha256": "247d8e2ecdf50c338566cf6464a98ec3086ff051743674c451f10997e43bc6e0",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 35313,
+      "observed_quarters": [
+        "20261"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-STORES-DONG",
+      "dataset_id": "OA-22172",
+      "path": "data/raw/task-002-r1/seoul-c-stores-dong-20263.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-22172&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmAdstrdStorW/1/5/20263",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmAdstrdStorW",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20263"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:18+09:00",
+      "bytes": 139,
+      "sha256": "0d536d0c94be67bd9f8835b32b6e909b3419aa275717442042aba1f40b5ed1dd",
+      "result_code": "INFO-200",
+      "returned_rows": 0,
+      "provider_reported_total_count": null,
+      "observed_quarters": [],
+      "published_at": null
+    },
+    {
+      "source_id": "C-SALES-AREA",
+      "dataset_id": "OA-15572",
+      "path": "data/raw/task-002-r1/seoul-c-sales-area-20224.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15572&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarSelngQq/1/5/20224",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarSelngQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20224"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:19+09:00",
+      "bytes": 11616,
+      "sha256": "894b899f736973ef06d035833d298fae1fca14e955fb1bb7e9b3163fb0bec56e",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 22216,
+      "observed_quarters": [
+        "20224"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-SALES-AREA",
+      "dataset_id": "OA-15572",
+      "path": "data/raw/task-002-r1/seoul-c-sales-area-20234.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15572&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarSelngQq/1/5/20234",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarSelngQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20234"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:19+09:00",
+      "bytes": 12462,
+      "sha256": "d9eb3b09a318fbf5fc4a4480e503f48f17617052dae053f22b9e6ee0b7756d4c",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 22040,
+      "observed_quarters": [
+        "20234"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-SALES-AREA",
+      "dataset_id": "OA-15572",
+      "path": "data/raw/task-002-r1/seoul-c-sales-area-20261.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15572&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarSelngQq/1/5/20261",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarSelngQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20261"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:19+09:00",
+      "bytes": 11815,
+      "sha256": "fb045b269ebd608edbd00994a0fe21bc5fa68463b90b7d726fdf17946ea23c12",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 21188,
+      "observed_quarters": [
+        "20261"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-SALES-AREA",
+      "dataset_id": "OA-15572",
+      "path": "data/raw/task-002-r1/seoul-c-sales-area-20263.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15572&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarSelngQq/1/5/20263",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarSelngQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20263"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:19+09:00",
+      "bytes": 139,
+      "sha256": "0d536d0c94be67bd9f8835b32b6e909b3419aa275717442042aba1f40b5ed1dd",
+      "result_code": "INFO-200",
+      "returned_rows": 0,
+      "provider_reported_total_count": null,
+      "observed_quarters": [],
+      "published_at": null
+    },
+    {
+      "source_id": "C-STORES-AREA",
+      "dataset_id": "OA-15577",
+      "path": "data/raw/task-002-r1/seoul-c-stores-area-20224.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15577&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarStorQq/1/5/20224",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarStorQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20224"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:20+09:00",
+      "bytes": 2767,
+      "sha256": "b20517707f7d0619d285b4fe3bea0b95955dcea96ddd4630fc5851020b7b0222",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 76599,
+      "observed_quarters": [
+        "20224"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-STORES-AREA",
+      "dataset_id": "OA-15577",
+      "path": "data/raw/task-002-r1/seoul-c-stores-area-20234.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15577&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarStorQq/1/5/20234",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarStorQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20234"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:20+09:00",
+      "bytes": 2769,
+      "sha256": "414378d90b56288701d369473387bd16f2dda4f38524eb733d40e48931023102",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 77056,
+      "observed_quarters": [
+        "20234"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-STORES-AREA",
+      "dataset_id": "OA-15577",
+      "path": "data/raw/task-002-r1/seoul-c-stores-area-20261.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15577&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarStorQq/1/5/20261",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarStorQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20261"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:20+09:00",
+      "bytes": 2769,
+      "sha256": "13814f8981052cce8de384f198a63d295c869a1323f17bee80ea215d558c1623",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 75972,
+      "observed_quarters": [
+        "20261"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-STORES-AREA",
+      "dataset_id": "OA-15577",
+      "path": "data/raw/task-002-r1/seoul-c-stores-area-20263.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15577&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarStorQq/1/5/20263",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarStorQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20263"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:21+09:00",
+      "bytes": 139,
+      "sha256": "0d536d0c94be67bd9f8835b32b6e909b3419aa275717442042aba1f40b5ed1dd",
+      "result_code": "INFO-200",
+      "returned_rows": 0,
+      "provider_reported_total_count": null,
+      "observed_quarters": [],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20212.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20212",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20212"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:21+09:00",
+      "bytes": 2503,
+      "sha256": "4aa84b3a484e2959a62cc361311856e715cff09bd8210fc3793bc7fe21247fd6",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20212"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20213.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20213",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20213"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:21+09:00",
+      "bytes": 2497,
+      "sha256": "9c18a9c337359400103ced78100d5fb55c3e3ea0197893601f31d8018e7605fc",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20213"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20214.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20214",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20214"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:21+09:00",
+      "bytes": 2497,
+      "sha256": "7bde71c8b36187d207c8b3fe6423ac5005a60207e14b589de2340546ac0a3ea7",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20214"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20221.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20221",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20221"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:22+09:00",
+      "bytes": 2497,
+      "sha256": "234919a15b40acfb9434db3c871845636e1126fb313e3816c7ebb4e3f387f2b0",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20221"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20222.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20222",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20222"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:22+09:00",
+      "bytes": 2466,
+      "sha256": "d3d8f7b7c955e15de5aa969cc30782d7289f3267bb9a55b9fe71acd956e3c4f8",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20222"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20223.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20223",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20223"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:22+09:00",
+      "bytes": 2460,
+      "sha256": "727401e946b22672fc67d3e6dae473ebd010b74d433f2d5d6393a41c235e0031",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20223"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20224.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20224",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20224"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:22+09:00",
+      "bytes": 2497,
+      "sha256": "ae1ce01ed166f20fb623ee33594ff50ec6fd08a6c5692768129ee78e0dacf9e1",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20224"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20231.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20231",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20231"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:23+09:00",
+      "bytes": 2468,
+      "sha256": "204db440da42ea462f23e0b5d30a83efde34a924f685709add18888030650797",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20231"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20232.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20232",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20232"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:23+09:00",
+      "bytes": 2478,
+      "sha256": "48c27898bd0305f5ab367cac4bb42fab408ed1f0b9d95db90236722bba9752ab",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20232"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20233.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20233",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20233"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:23+09:00",
+      "bytes": 2499,
+      "sha256": "d7f839897e8ca3d8382d7ac4a4fef3c3fc5c44ff45725577c50e29385802d966",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20233"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20234.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20234",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20234"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:23+09:00",
+      "bytes": 2505,
+      "sha256": "3ea8c4e099c2fcbe8a719486cb4109f6d6a1030610f5547e733f0dbadb2963de",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20234"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20242.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20242",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20242"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:23+09:00",
+      "bytes": 2469,
+      "sha256": "4adae495639006de21e0498e536fc34fde99b696f9a8bf694e5a010458f9bd17",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20242"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20243.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20243",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20243"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:24+09:00",
+      "bytes": 2476,
+      "sha256": "80d3f7dfb006ba1b56a5de12b2219ec8e3438a086d1eeb18335870b39a58eb9c",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20243"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20244.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20244",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20244"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:24+09:00",
+      "bytes": 2502,
+      "sha256": "b4d6b457791226996259fd95eed740f4e66084f44c0fb1071e474bc425953099",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20244"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20251.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20251",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20251"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:24+09:00",
+      "bytes": 2478,
+      "sha256": "e287aa13044d64018d300c4f0305bb8d63631febace7d4197cb9575a436c1cae",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20251"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20252.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20252",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20252"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:24+09:00",
+      "bytes": 2487,
+      "sha256": "411374e46d8f31c7762eeeff0e2e9e5aa32f9698cd9af4254c5e80520cf50ef9",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20252"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20253.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20253",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20253"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:25+09:00",
+      "bytes": 2478,
+      "sha256": "19cb5dd826f366e3dcfb9f883a9405ecca3530d9a006ee06898576ad5626b729",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20253"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20261.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20261",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20261"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:25+09:00",
+      "bytes": 2503,
+      "sha256": "277ec0690bbfe5f43c32ff53f780b950f8aa84a404782f5f421217c4ea294152",
+      "result_code": "INFO-000",
+      "returned_rows": 5,
+      "provider_reported_total_count": 1650,
+      "observed_quarters": [
+        "20261"
+      ],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-AREA",
+      "dataset_id": "OA-15576",
+      "path": "data/raw/task-002-r1/seoul-c-change-area-20263.xml",
+      "official_url": "https://data.seoul.go.kr/dataList/openApiView.do?infId=OA-15576&srvType=A",
+      "request": {
+        "method": "GET",
+        "url": "http://openapi.seoul.go.kr:8088/sample/xml/VwsmTrdarIxQq/1/5/20263",
+        "parameters": {
+          "type": "xml",
+          "service": "VwsmTrdarIxQq",
+          "start_index": 1,
+          "end_index": 5,
+          "quarter": "20263"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:25+09:00",
+      "bytes": 139,
+      "sha256": "0d536d0c94be67bd9f8835b32b6e909b3419aa275717442042aba1f40b5ed1dd",
+      "result_code": "INFO-200",
+      "returned_rows": 0,
+      "provider_reported_total_count": null,
+      "observed_quarters": [],
+      "published_at": null
+    },
+    {
+      "source_id": "C-CHANGE-DONG",
+      "dataset_id": "OA-15575",
+      "path": "data/raw/task-002-r1/commercial-change-dong-sheet-first-page.txt",
+      "official_url": "https://data.seoul.go.kr/dataList/OA-15575/S/1/datasetView.do",
+      "request": {
+        "method": "GET",
+        "url": "https://data.seoul.go.kr/dataList/dataView.do?onepagerow=1000&srvType=S&infId=OA-15575&serviceKind=0&pageNo=1&gridTotalCnt=&ssUserId=SAMPLE_VIEW&strWhere=&strOrderby=STDR_YYQU_CD%20DESC&filterCol=&txtFilter=",
+        "parameters": {
+          "published_ui_default": true,
+          "onepagerow": 1000,
+          "pageNo": 1,
+          "order": "STDR_YYQU_CD DESC",
+          "public_sheet_identifier": "SAMPLE_VIEW"
+        }
+      },
+      "collected_at": "2026-12-10T12:57:32.5001954+09:00",
+      "bytes": 228956,
+      "sha256": "b5ce49aee376a847f60f63fef4bf8836597078540ae2583b28079948bf62bc0f",
+      "observed_format": "JavaScript object literal text",
+      "published_at": null
+    }
+  ]
+}

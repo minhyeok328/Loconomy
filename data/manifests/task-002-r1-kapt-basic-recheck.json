@@ -1,0 +1,27 @@
+{
+  "source_id": "S-COMPLEX",
+  "dataset_id": "15058453",
+  "sample_id": "S2",
+  "official_detail": "https://www.data.go.kr/data/15058453/openapi.do",
+  "endpoint": "https://apis.data.go.kr/1613000/AptBasisInfoServiceV5/getAphusBassInfoV5",
+  "method": "GET",
+  "parameters": {
+    "kaptCode": "A10027289"
+  },
+  "credential_environment_variable": "MOLIT_SERVICE_KEY",
+  "credential_present": true,
+  "previous_request_id": "kapt-basic-S2",
+  "previous_manifest": "data/manifests/task-002-r1-building.json",
+  "previous_http_status": 403,
+  "requested_at": "2026-12-10T15:36:16.394+09:00",
+  "published_at": null,
+  "http_status": 200,
+  "content_type": "application/json",
+  "api_result_code": "00",
+  "rows": 1,
+  "requested_code_matches": true,
+  "path": "data/raw/task-002-r1/molit/kapt-basic-S2-recheck.json",
+  "bytes": 895,
+  "sha256": "03053f40fb6d1e3dd7669394eeb418bf697a83d79585beb6efe9af9f01f42ff8",
+  "collected_at": "2026-12-10T15:36:16.538+09:00"
+}

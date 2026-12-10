@@ -1,0 +1,20 @@
+[
+  {
+    "source_id": "S-ADMIN-HIST",
+    "local_path": "data/raw/task-002-r1/jscode-20210701-retired.zip",
+    "original_form": "zip",
+    "reference_period": "2021-07-01",
+    "collected_at": "2026-12-10T13:01:26.3494990+09:00",
+    "official_url": "https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000052&nttId=85214",
+    "request_url": "https://www.mois.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_00101832QpMAyTf&fileSn=1",
+    "method": "GET",
+    "request_parameters": {
+      "atchFileId": "FILE_00101832QpMAyTf",
+      "fileSn": "1"
+    },
+    "bytes": 4903845,
+    "sha256": "f7fdf3469a3a1d4cdf6f320c64778e084a90d42dc70539b8d4f9843d10e6d647",
+    "original_unmodified": true,
+    "notes": "2021-07-01 유형의 말소코드 포함 스냅샷. 2009년 통합 전 신설동·용두동과 2021년 분동 전 상일동의 공식 코드를 확인하는 대표 파일."
+  }
+]
