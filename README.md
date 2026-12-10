@@ -34,6 +34,7 @@ Loconomy는 서울의 주거 시장과 상업 시장 데이터를 연결해 지�
 | [완료 및 검수 기준](docs/planning/acceptance-criteria.md) | [기술 스택과 로컬 개발 전략](docs/design/tech-stack.md) · [데이터 출처와 공개 시점](docs/DATA_SOURCES.md) |
 
 - 아키텍처 초안 — [시스템 아키텍처](docs/architecture/system-architecture.md) · [데이터 흐름](docs/architecture/data-flow.md) · [모듈 경계](docs/architecture/module-boundaries.md) · [의사결정 기록](docs/architecture/decision-log.md)
+- TASK-002 · Phase 04-00 Data Discovery — [출처 카탈로그](docs/data/source-catalog.md) · [원천 스키마](docs/data/source-schema.md) · [데이터 사전](docs/data/data-dictionary.md) · [매핑 초안](docs/data/source-to-target-mapping.md) · [타당성 보고서](docs/data/data-feasibility-report.md) · [프로파일링 Notebook](notebooks/02_source_profiling.ipynb)
 
 ```mermaid
 flowchart TD
