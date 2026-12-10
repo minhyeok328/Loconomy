@@ -1,20 +1,78 @@
-# Downloaded source data
+# Local data outputs. Keep manifests and shareable profiling results in Git.
 /data/raw/
+/data/processed/
+/data/features/
+/data/predictions/
+/data/backups/
 
-# Python environments and bytecode
+# Model binaries and MLflow run data
+mlruns/
+mlartifacts/
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+*.pt
+*.safetensors
+
+# Python environments and tool caches
 .venv/
+venv/
 __pycache__/
 *.py[cod]
+.pytest_cache/
+.ruff_cache/
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
 
-# Local environment variables
+# Dependencies and build outputs
+node_modules/
+.pnpm-store/
+.next/
+/apps/frontend/out/
+dist/
+build/
+*.tsbuildinfo
+
+# Test outputs
+coverage/
+.coverage
+.coverage.*
+htmlcov/
+playwright-report/
+test-results/
+
+# Local environment variables and credentials
 .env
 .env.*
 !.env.example
 !.env.*.example
+*.key
+*.pem
+*.crt
+*.cer
+*.p12
+*.pfx
+/secrets/
 
-# Windows metadata
+# Local databases, dumps, and logs
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.sqlite*-journal
+*.sqlite*-shm
+*.sqlite*-wal
+*.dump
+*.backup
+*.sql.gz
+*.log
+
+# Editor and OS metadata
+.idea/
+.DS_Store
 Thumbs.db
 Desktop.ini
