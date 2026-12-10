@@ -1,5 +1,16 @@
 # TASK-002 원천 데이터 카탈로그
 
+## TASK-002-R1 확보 범위
+
+| 자료 | 실제 추가 검증 |
+| --- | --- |
+| 건축HUB S-BUILDING, K-apt S-COMPLEX | 공식 HTTPS로 승인된 일부 조회의 응답 확보. 서비스별 호출 결과와 레코드 단위는 [건축물 검증](residential-facilities-macro-evidence.md) 참조 |
+| 개별 상권 매출·점포 및 두 변화지표 | 2022·2023년 매출·점포 ZIP 추가로 2021~2025년 연간 원천 확보. 2026Q2까지 공개 경로에서 관측. 서울 개인 키 인증은 공식 TLS 경로 미확인으로 보류. [상업 검증](commercial-evidence.md) |
+| ECOS E-BASE/E-MORT/E-CPI/E-CCSI | 인증 HTTPS에서 전국 월간 JSON 4개 확보. 2021-01~2026-11, 주택담보는 2026-10까지. [ECOS 검증](residential-facilities-macro-evidence.md#task-002-r1-ecos-월별-계열) |
+| 서울시 경계와 행정 코드 | 원천은 기존 SHP·관할 코드 재사용. 실제 Geometry 유효성과 변환·겹침·행정 이력을 검증. [공간 검증](spatial-population-evidence.md) |
+
+아래는 TASK-002 당시 확인 범위입니다. 추가 취득·검증과 이용 조건은 [R1 Gate](data-feasibility-report.md#task-002-r1-core-data-feasibility)에서 대조합니다.
+
 조사 기준일은 2026-12-09(KST)입니다. 다운로드·프로파일링의 상세 시각과 바이트 버전은 [수집 Manifest](../../data/manifests)에 기록합니다. 대상은 서울 전체, 2021~2025년과 2026년 최신 가용 데이터입니다. 표의 관측 기간은 확보한 범위입니다. [프로파일링 결과](source-schema.md) · [타당성·공개 시점](data-feasibility-report.md)
 
 ## 공통 접근 조건

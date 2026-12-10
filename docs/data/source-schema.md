@@ -1,5 +1,24 @@
 # TASK-002 원천 스키마와 데이터 품질
 
+## K-apt 15058453 기본정보 재검증
+
+2026-12-10 KST 센트라스(`A10027289`) 1회 조회에서 HTTP 200과 내부 코드 `00`을 확인했습니다. JSON의 `response.header`는 결과 상태이며 `response.body.item`은 **단지 1개를 나타내는 객체**입니다. 이번 응답에는 배열·페이지 건수 필드가 없었습니다. 실제 객체는 31필드이고 null 또는 빈 문자열은 0개입니다. [수집 Manifest](../../data/manifests/task-002-r1-kapt-basic-recheck.json) · [공식 기본정보 상세](https://www.data.go.kr/data/15058453/openapi.do)
+
+| 관측 JSON 타입 | 실제 필드 |
+| --- | --- |
+| 문자열 19개 | `kaptCode`, `kaptName`, `kaptAddr`, `codeSaleNm`, `codeHeatNm`, `kaptDongCnt`, `kaptBcompany`, `kaptAcompany`, `kaptTel`, `kaptUrl`, `codeAptNm`, `doroJuso`, `codeMgrNm`, `codeHallNm`, `kaptUsedate`, `kaptFax`, `privArea`, `bjdCode`, `zipcode` |
+| JSON 정수 5개 | `hoCnt`, `kaptTopFloor`, `ktownFlrNo`, `kaptBaseFloor`, `kaptdEcntp` |
+| JSON 소수 7개 | `kaptTarea`, `kaptdaCnt`, `kaptMarea`, `kaptMparea60`, `kaptMparea85`, `kaptMparea135`, `kaptMparea136` |
+
+`kaptCode`는 목록→기본정보의 동일 단지 식별자로 검증했습니다. 좌표·Geometry·건축HUB 관리 ID·건물 동별 식별 필드는 표본에 없습니다. 전국 유일성, 다른 단지의 타입·결측 여부, 이력 안정성은 단건 시험 범위 밖입니다. [현행 결합 실측](residential-facilities-macro-evidence.md#k-apt-15058453-기본정보-재검증)
+
+## TASK-002-R1 스키마 보완
+
+- 개별 상권의 2022·2023년 매출·점포 ZIP을 추가 확보해 2021~2025년 20분기를 검증했습니다. 2022년 매출/점포 88,834/305,587행, 2023년 88,246/307,741행입니다. 범위 내 파일에서 매출·점포 후보 키는 모두 유일했으며 매출 원천 값의 Null·0은 0행이었습니다. [R1 상업 프로파일](../../data/profiling/task-002-r1-seoul.json)
+- ECOS 네 계열에서 동일한 월 Grain과 표·항목 차원, 단위·원천 값 필드를 확인했습니다. 2021-01부터 2026-10 또는 11까지 총 283행이며 날짜·값 파싱과 후보 중복을 검사했습니다. [R1 ECOS 관측 타입](../../data/profiling/task-002-r1-analysis.json)
+- 건축HUB와 K-apt는 공식 승인 범위 내에서 실제 응답을 읽었습니다. 요청별 컬럼·데이터 타입, 후보키·복수 건물 카디널리티를 기록했습니다. [R1 건축물 프로파일](../../data/profiling/task-002-r1-building.json)
+- SHP 네 레이어에서 원천 CRS와 Polygon·MultiPolygon 유형을 검사했습니다. 개별 상권은 1,650개 중 6개가 무효이며 EPSG:4326 변환 후에도 오류를 확인했습니다. [R1 공간 프로파일](../../data/profiling/task-002-r1-spatial.json)
+
 [실행 Notebook](../../notebooks/02_source_profiling.ipynb) · [기존 파일 Manifest](../../data/manifests/task-002-existing.json) · [열별 프로파일](../../data/profiling/column-profile.csv) · [키·커버리지·스키마 차이 JSON](../../data/profiling/source-profile.json) · [신규 컬럼 JSON](../../data/profiling/additional-sample-columns.json)
 
 ## 기존 확보 자료

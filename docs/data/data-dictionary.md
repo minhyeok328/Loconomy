@@ -1,5 +1,28 @@
 # TASK-002 원천 데이터 사전
 
+## K-apt 15058453 기본정보 관측 필드
+
+| 필드 | 관측 표현 | 의미와 계약 검토 시 고려 사항 |
+| --- | --- | --- |
+| `kaptCode` · `kaptName` | 문자열 | K-apt 단지 코드·명칭. 응답 코드가 요청 및 기존 목록과 일치. 명칭은 보조 근거 |
+| `bjdCode` · `kaptAddr` · `doroJuso` · `zipcode` | 문자열 | 법정동 코드, 단지 지번 주소, 도로명주소, 우편번호. 법정동과 행정동을 구분. 지번 주소에 단지명이 붙는 표현과 건축HUB의 `번지` 접미어를 원문 보존 |
+| `kaptDongCnt` · `hoCnt` · `kaptdaCnt` | 문자열 `"30"` · 정수 `2529` · 소수 `0.0` | 단지 동수 및 호수·세대 관련 원천 필드. 수치 변환 시 원천 타입과 값 보존. `hoCnt`와 `kaptdaCnt`를 같은 값으로 치환하지 않으며 0의 의미와 집계 범위 확인 필요 |
+| `kaptTarea` · `kaptMarea` · `privArea` | 소수 · 소수 · 문자열 | 단지 연면적, 관리비 부과 면적, 전용면적 합 계열. 단지 수준에서 의미·단위와 집계 범위를 확인한 뒤 수치 표준화 |
+| `kaptUsedate` | 8자리 문자열 `20161129` | 단지 사용승인일 후보. YYYYMMDD로 파싱. 공개일·수집일과 별도 |
+| `kaptTopFloor` · `ktownFlrNo` · `kaptBaseFloor` · `kaptdEcntp` | 정수 | 응답의 층·승강기 관련 속성. 단지 수준의 응답이며 동별/세대별 속성은 확인되지 않음 |
+
+31필드의 순서·관측 타입은 [원천 스키마](source-schema.md#k-apt-15058453-기본정보-재검증)를 참조합니다. 공식 문서는 단지 기본정보 제공 항목을 설명하며, 단건 관측으로 집계 기준까지 확정하지 않습니다. [공식 기본정보 상세](https://www.data.go.kr/data/15058453/openapi.do)
+
+## TASK-002-R1 관측 및 제안 필드
+
+| 범위 | 필드 | 관측 및 역할 | 품질·사용 제한 |
+| --- | --- | --- | --- |
+| 건축HUB | `mgmBldrgstPk` 등 대장 원천 관리 ID | 관리 레코드의 식별자 후보. 원문 문자열 보존 | 표제부와 총괄표제부의 Grain을 구분. K-apt 단지 코드와 직접 연결할 근거 미확인. [프로파일](../../data/profiling/task-002-r1-building.json) |
+| K-apt | `kaptCode` | 가입 단지 식별자 후보. 도로명주소와 명칭 등의 입력이 가능한 목록 서비스 | 동일 명칭 후보와 주소의 일치는 검증 범위별로 기록. 건축물·세대·거래 ID 아님. [프로파일](../../data/profiling/task-002-r1-building.json) |
+| ECOS | `STAT_CODE`, `ITEM_CODE1~4`, `TIME`, `DATA_VALUE`, `UNIT_NAME` | 표·항목·월·수치·원천 단위. 월은 YYYYMM, 수치는 Decimal 해석 가능 | 한국은행의 월별 전국 계열. CCSI 단위 필드 null은 원천 보존. [프로파일](../../data/profiling/task-002-r1-analysis.json) |
+| 상권 파생 | `sales_key_present`, `sales_observed`, `sales_zero`, `sales_source_null` | 각각 원천 키, 원천 수치, 원천값 0, 원천 행의 값 결측 여부. Notebook 내부 실측 boolean | 키 미관측의 원인은 `UNKNOWN`. 변환 오류는 별도 검사 상태. [매핑 제안](source-to-target-mapping.md#task-002-r1-보완) |
+| 상권 라벨 실험 | `all_stores`, `open_rate`, `close_rate`, `rule_2of3`, `rule_3of3` | 공급자의 전체 점포 수·율과 탐색용 쇠퇴 후보 | 전체 점포 수에는 당기 폐업이 포함될 수 있어 영업점 수 대용. 원천 미관측 시 후보 값 미생성. [라벨 집계](../../data/profiling/task-002-r1-label-candidates.csv) |
+
 [전체 컬럼 프로파일 CSV](../../data/profiling/column-profile.csv)는 기존 파일 18개의 모든 컬럼을 원래 순서대로 기록합니다. [신규 샘플 컬럼 JSON](../../data/profiling/additional-sample-columns.json)은 ZIP, 제한 API 응답과 인구 CSV의 실제 필드명 및 누락·유일값 수를 기록합니다. SHP 속성명과 고정폭 코드 레이아웃 및 ECOS 공식 항목은 [상업](commercial-evidence.md), [공간·인구](spatial-population-evidence.md), [주거·시설·거시](residential-facilities-macro-evidence.md)에서 확인할 수 있습니다.
 
 CSV와 TXT의 물리 필드는 문자 토큰입니다. Notebook의 `string`은 최초 로딩 타입입니다. `integer-token`, `decimal-token`, `text-or-mixed-token`, `empty`는 로컬 스냅샷에서 추론한 타입입니다. 공식 명세에 타입·단위가 공개되지 않은 경우에는 미확인으로 기록합니다. `null_count`는 공백·빈 값·단독 하이픈을 세고, 원천의 Null 허용 규약은 별도 확인합니다. SQL 타입 후보는 [매핑 초안](source-to-target-mapping.md)에 있습니다.

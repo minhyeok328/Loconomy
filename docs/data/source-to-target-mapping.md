@@ -1,5 +1,18 @@
 # TASK-002 Source-to-Target Mapping 초안
 
+## TASK-002-R1 보완
+
+다음 후보는 기존 DEC-11·13·14에 따라 검토합니다. 외부 서비스 코드·관측 시점·스냅샷 버전을 함께 보존합니다. [R1 타당성 검증](data-feasibility-report.md#task-002-r1-core-data-feasibility)
+
+| 입력 | Proposed 계약 보완 | 실측 근거와 제한 |
+| --- | --- | --- |
+| C-STORES-DONG/AREA와 C-SALES-DONG/AREA | 두 Fact는 각자 원천 키로 보존. 분석 결과에 `sales_observation_state`를 두고 `OBSERVED_VALUE`, `OBSERVED_ZERO`, `SOURCE_NULL`, `SOURCE_KEY_ABSENT`, `TRANSFORM_ERROR`를 구분. 공급자가 행을 제공하지 않은 이유에는 `UNKNOWN` 사용 | 연간 파일의 순방향 키 유일성을 확인. 점포 기준 LEFT JOIN은 모집단·결측 진단용 후보. 소비자 표시에서 수치 0과 미제공을 별도 처리 |
+| C-CHANGE-DONG/AREA | `source_space_kind + source_region_code + reference_quarter + snapshot_id` 후보. 코드·영업기간·공식 용어 보존 | 업종 차원 없음. 서비스의 공식 변화지표를 여러 업종에 붙일 때 반복·합산을 통제 |
+| 건축HUB 및 K-apt | 필지 후보 키, 공급자의 대장 식별자, K-apt 단지 코드, 실거래 행 식별자를 각각 보존. `match_status`, `candidate_count`, `evidence_source`, `as_of` 연결 후보 | 필지 대장 조인에서 실제 Fan-out 발생. 단지·건축물·세대·거래는 별도 Entity로 유지. 동 미기재 또는 다중 후보 행을 한 건물에 귀속하지 않음 |
+| 경계·지역 코드 | `source_boundary_version`, 원천 CRS, 기하 유효성 상태, 변환 검사 결과 저장 후보. 용도별 경계와 변경 관계·유효 시작일 보존 | EPSG:5181 → 4326 변환은 탐색 검증. 무효 상권과 공식 코드 불일치는 배포·공간 집계에서 격리 후보. 재집계는 시점별 원천과 경계 근거 필요 |
+| ECOS | 통계표·전체 항목 코드·월·버전 키 후보, 원천 단위와 Decimal 값 보존. 완결 분기 집계와 부분 분기에 서로 다른 상태 부여 | 전국 월 단위. 날짜 파싱과 달력 분기 연결 검증. 분기 집계 방법은 지표와 활용 목적별로 검토 |
+| 쇠퇴 후보 | 기준분기·향후 1~4분기·전년 동분기·룰 버전에 관측 상태 연결. 하나라도 필요한 근거가 없으면 `UNKNOWN` | CPI와 전체 점포 대용변수를 사용한 탐색 결과. 최종 대상·임계값과 실제 영업 점포의 원천 정의는 승인 대기 |
+
 상태는 **Proposed**입니다. 분기·코드·금액 이름은 이후 계약 검토에서 사용할 논리 후보입니다. DEC-14의 원천 Grain과 목적별 Mart 구분을 적용합니다. 내부 도메인 ID는 BIGINT, 독립 실행 ID는 UUID, 원천 식별자는 문자열, API 식별자도 문자열로 전달하는 기존 결정을 따릅니다. [데이터 설계](../design/data-design.md#grain-contract와-목적별-mart) · [결정 기록](../architecture/decision-log.md)
 
 | Source ID | 원천 컬럼 | 내부 컬럼 후보·타입 | 변환·단위 | 결합·검증 상태 |
