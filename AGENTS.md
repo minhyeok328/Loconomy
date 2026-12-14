@@ -1,6 +1,6 @@
 # Loconomy 작업 지침
 
-Loconomy는 서울의 주거·상업 시장을 공간·시간으로 연결해 지도에서 분석하고, 교차 시장 데이터의 예측 기여도를 검증하는 서비스입니다. MVP는 33개 기능이며 현재는 **Project Phase 03 — 시스템 아키텍처 설계**입니다. 실제 구현·배포 여부는 작업별 요청과 저장소 상태를 확인합니다.
+Loconomy는 서울의 주거·상업 시장을 공간·시간으로 연결해 지도에서 분석하고, 교차 시장 데이터의 예측 기여도를 검증하는 서비스입니다. MVP는 33개 기능이며 현재는 **Project Phase 04 — 상세 데이터 계약 설계**입니다. 실제 구현·배포 여부는 작업별 요청과 저장소 상태를 확인합니다.
 
 ## 에이전트 실행
 
@@ -12,6 +12,7 @@ Loconomy는 서울의 주거·상업 시장을 공간·시간으로 연결해 �
 - AGENTS.md와 현재 TASK에 직접 관련된 파일·문서를 먼저 확인합니다. 필요한 정보가 부족할 때만 탐색 범위를 단계적으로 넓히며, 매 TASK마다 저장소 전체를 탐색하거나 변경 없는 파일·명령 결과를 반복 조회하지 않습니다.
 - 대용량 CSV, JSON, 로그, Notebook의 전체 내용을 컨텍스트에 로드하지 않습니다. 데이터 분석은 필요한 컬럼, 샘플, 집계 및 프로파일링 결과를 중심으로 수행합니다.
 - 현재 TASK에 적용되는 서비스 범위와 기준은 [MVP 범위](docs/planning/mvp-scope.md), [기능 요구사항](docs/planning/functional-requirements.md), [검수 기준](docs/planning/acceptance-criteria.md)을 확인합니다. 나머지 기획·설계 문서는 [README](README.md#개발-전-문서)에서 찾습니다.
+- Data Contract 작업은 [TASK-003 계약 인덱스](docs/data/contracts/README.md)에서 승인 상태·Milestone별 CORE/EXTENSION·미결 근거를 확인합니다. 01~06은 승인된 논리 계약, 07은 보완안 승인 전, 08~12는 미착수입니다. 물리 ERD·API는 계약과 구분합니다.
 - 기존 결정은 [의사결정 기록](docs/architecture/decision-log.md)과 관련 설계 문서에서 확인합니다. TASK에 해당하는 [시스템 아키텍처](docs/architecture/system-architecture.md), [데이터 흐름](docs/architecture/data-flow.md), [모듈 경계](docs/architecture/module-boundaries.md)를 검토합니다.
 
 ## 작업 범위와 자원 사용

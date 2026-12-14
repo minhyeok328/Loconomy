@@ -5,7 +5,7 @@
   <p>주거·상업 시장 연계 데이터 분석 및 AI 예측 플랫폼</p>
 </div>
 
-> **MVP 기획 정의 완료 · 데이터 타당성 검증 진행 중.** 서울 전체의 아파트 매매·커피/음료 업종 자료로 일부 결합 가능성을 검증했습니다. 그래프의 모델 성능은 가상 예시입니다.
+> **Project Phase 04 — Data Contract 설계 중 · TASK-002 Data Discovery 부분 검증 완료.** 서울 전체의 아파트 매매·커피/음료 업종 자료로 일부 결합 가능성을 검증했습니다. 그래프의 모델 성능은 가상 예시입니다.
 
 ## 1. 프로젝트 개요
 
@@ -34,6 +34,7 @@ Loconomy는 서울의 주거 시장과 상업 시장 데이터를 연결해 지�
 | [완료 및 검수 기준](docs/planning/acceptance-criteria.md) | [기술 스택과 로컬 개발 전략](docs/design/tech-stack.md) · [데이터 출처와 공개 시점](docs/DATA_SOURCES.md) |
 
 - 아키텍처 초안 — [시스템 아키텍처](docs/architecture/system-architecture.md) · [데이터 흐름](docs/architecture/data-flow.md) · [모듈 경계](docs/architecture/module-boundaries.md) · [의사결정 기록](docs/architecture/decision-log.md)
+- TASK-003 · Phase 04 Data Contract — [계약 인덱스](docs/data/contracts/README.md) · [확정 계약 01~06](docs/data/contracts/contracts-01-06.md) · [집계 계약 07 보완안](docs/data/contracts/aggregation.md) · [미결정 등록부](docs/data/contracts/decision-register.md)
 - TASK-002 · Phase 04-00 Data Discovery — [출처 카탈로그](docs/data/source-catalog.md) · [원천 스키마](docs/data/source-schema.md) · [데이터 사전](docs/data/data-dictionary.md) · [매핑 초안](docs/data/source-to-target-mapping.md) · [타당성 보고서](docs/data/data-feasibility-report.md) · [프로파일링 Notebook](notebooks/02_source_profiling.ipynb)
 
 ```mermaid
@@ -150,7 +151,7 @@ flowchart TD
 | 구분     | Feature                 |
 | ------ | ----------------------- |
 | 상권 특성  | 매출, 점포 수, 개업률, 폐업률      |
-| 경쟁 특성  | 동종 업종 밀집도, 점포당 매출       |
+| 경쟁 특성  | 동종 업종 밀집도, 업종별 점포 수 및 변화       |
 | 부동산 특성 | 매매 거래량, 가격 변동률, 전월세 거래량 |
 | 인구 특성  | 인구 증가율, 전입인구, 연령대       |
 | 시계열 특성 | 최근 4분기 변화율, 이동평균        |
@@ -198,7 +199,7 @@ flowchart TD
 | 거래 신고 지연 및 취소     | 데이터 재수집 및 정합성 검증       |
 | 미래 데이터 누수         | 실제 공개일 기준 Feature 생성   |
 | 지역별 가격 편차         | 공간적 교차검증               |
-| 물가 상승에 따른 매출 증가   | 실질 매출로 보정              |
+| 물가 상승에 따른 매출 증가   | M01은 명목 매출 기준, CPI 보정은 후속 검증              |
 | 모델 예측 불확실성        | 예측 구간 및 신뢰도 제공         |
 
 ## 7. 기술 스택 및 운영 구조
@@ -274,4 +275,4 @@ loconomy/
 
 ## 10. 차별화 목표 및 현재 상태
 
-현재 **Project Phase 03 — 시스템 아키텍처 설계**입니다. 오너가 승인한 TASK-001-R1 정책을 문서에 반영했으며 단계 종료는 오너 검토 후 확정합니다. 서울 아파트 매매와 커피·음료 업종의 과거 데이터 결합은 일부 검증했습니다. 전체 데이터 확보 범위, 시점 검증 및 모델 성능은 후속 검증 대상입니다. v1.0은 로컬에서 판정하고 배포 환경은 전체 서비스 완성과 실측 이후 선정합니다. [의사결정 기록](docs/architecture/decision-log.md)
+현재 **Project Phase 04 — 상세 데이터 계약 설계**입니다. Project Phase 03 아키텍처 결정과 TASK-002 Data Discovery를 바탕으로 계약 01~06이 승인되었고 07은 보완 검토 중이며 08~12는 후속 논의 대상입니다. 서울 아파트 매매와 커피·음료 업종의 과거 데이터 결합은 일부 검증했습니다. 전체 데이터 확보 범위, 시점 검증 및 모델 성능은 후속 검증 대상입니다. v1.0은 로컬에서 판정하고 배포 환경은 전체 서비스 완성과 실측 이후 선정합니다. [의사결정 기록](docs/architecture/decision-log.md)
