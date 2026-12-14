@@ -1,4 +1,4 @@
-# 데이터 설계
+# 데이터 설계\n\n## TASK-003 계약 기준과 구현 범위\n\n2026-12-14 기준 [Data Contract 인덱스](../data/contracts/README.md)에서 **01 Entity Identity~06 Join이 승인**, [07 Aggregation](../data/contracts/aggregation.md)은 사용자 보완 사항 반영 후 최종 승인 대기, 08~12는 후속 설계임을 추적합니다. 논리 계약의 모든 Entity·Metadata를 즉시 별도 테이블로 구현하지 않습니다.\n\nMilestone 01은 **서울 아파트 매매와 한식음식점·미용실·커피-음료 3개 업종**으로 제한합니다. 계약 식별/Grain, BIGINT·NUMERIC API 문자열, PIT·시점 매핑, 공식 행정동 원천과 상권 독립 Fact, 팬아웃·분자/분모·Geometry 품질을 CORE로 적용합니다. **복수 업종 통합 매출·점포당 매출은 M01에서 산출하지 않으며**, 미관측 매출은 0으로 치환하지 않습니다. 구체 집계는 [Aggregation 제안](../data/contracts/aggregation.md)과 [미결정 등록부](../data/contracts/decision-register.md)를 참조합니다.\n
 
 ## 수집 범위와 단위
 

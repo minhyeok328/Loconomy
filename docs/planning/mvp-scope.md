@@ -33,11 +33,11 @@
 
 | Milestone | 범위 |
 | --- | --- |
-| 01 · Core Vertical Slice · v0.1 | 서울 전체, 아파트 매매, 핵심 업종 3~5개, 2021~2025년 및 최신 가용 데이터. ML-01 아파트 추정, ML-02 아파트 지역 전망 최소 구현, ML-03 핵심 업종 쇠퇴, 행정동·개별 상권 지도, 지도 탐색·Floating Panel·상세, 기초 상관·Ablation을 연결합니다. 모델에 필요한 최소 인구·거시경제·입지 피처도 확보 대상으로 둡니다. |
+| 01 · Core Vertical Slice · v0.1 | 서울 전체, 아파트 매매, **한식음식점·미용실·커피-음료 3개 핵심 업종**, 2021~2025년 및 최신 가용 데이터. ML-01 아파트 추정, ML-02 아파트 지역 전망 최소 구현, ML-03 핵심 업종 쇠퇴, 행정동·개별 상권 지도, 지도 탐색·Floating Panel·상세, 기초 상관·Ablation을 연결합니다. 모델에 필요한 최소 인구·거시경제·입지 피처도 확보 대상으로 둡니다. |
 | 02 · Domain Expansion · v0.5 | 오피스텔·연립/다세대·전월세, 나머지 MVP 업종, 유동·상주·전입/전출 인구, 교통·교육·의료·편의시설, 금리·물가·소비심리·공급량을 확장합니다. 공식 조사 지역의 임대료·공실률, 유형별·업종별 모델, AN-01과 시차 분석을 포함합니다. |
 | 03 · MVP Completion · v1.0 | 동일 유형 최대 3개 비교 및 목적별 지표 전환. 전체 커버리지와 필수 모델 승인, 통합/E2E, API·지도 성능·안정성, 접근성·반응형, 33개 기능 최종 검수까지 확인합니다. |
 
-Milestone 01에서 공식 데이터 → ETL → PostgreSQL/PostGIS → Feature Engineering → ML → FastAPI → Next.js/MapLibre를 연결합니다. 핵심 업종 목록은 Data Feasibility Gate 이후 확정합니다. 기능별 최초 구현과 범위 완료 목표는 [기능 요구사항](functional-requirements.md)을 따릅니다.
+Milestone 01에서 공식 데이터 → ETL → PostgreSQL/PostGIS → Feature Engineering → ML → FastAPI → Next.js/MapLibre를 연결합니다. M01 초기 핵심 업종은 위 3개로 범위를 제한하며, 확보율과 모델 적격성은 Data Feasibility Gate 및 EDA에서 검증합니다. [Data Contract 진행 현황](../data/contracts/README.md) 및 [Aggregation 경량화](../data/contracts/aggregation.md)를 적용합니다. 기능별 최초 구현과 범위 완료 목표는 [기능 요구사항](functional-requirements.md)을 따릅니다.
 
 ### Preview와 v1.0
 
