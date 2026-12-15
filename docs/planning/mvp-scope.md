@@ -37,7 +37,7 @@
 | 02 · Domain Expansion · v0.5 | 오피스텔·연립/다세대·전월세, 나머지 MVP 업종, 유동·상주·전입/전출 인구, 교통·교육·의료·편의시설, 금리·물가·소비심리·공급량을 확장합니다. 공식 조사 지역의 임대료·공실률, 유형별·업종별 모델, AN-01과 시차 분석을 포함합니다. |
 | 03 · MVP Completion · v1.0 | 동일 유형 최대 3개 비교 및 목적별 지표 전환. 전체 커버리지와 필수 모델 승인, 통합/E2E, API·지도 성능·안정성, 접근성·반응형, 33개 기능 최종 검수까지 확인합니다. |
 
-Milestone 01에서 공식 데이터 → ETL → PostgreSQL/PostGIS → Feature Engineering → ML → FastAPI → Next.js/MapLibre를 연결합니다. M01 초기 핵심 업종은 위 3개로 범위를 제한하며, 확보율과 모델 적격성은 Data Feasibility Gate 및 EDA에서 검증합니다. [Data Contract 진행 현황](../data/contracts/README.md) 및 [Aggregation 경량화](../data/contracts/aggregation.md)를 적용합니다. 기능별 최초 구현과 범위 완료 목표는 [기능 요구사항](functional-requirements.md)을 따릅니다.
+Milestone 01에서 공식 데이터 → ETL → PostgreSQL/PostGIS → Feature Engineering → ML → FastAPI → Next.js/MapLibre를 연결합니다. 첫 Vertical Slice는 ML-01/03을 우선 연결하고 M01 전체에는 ML-02 최소 구현을 포함합니다(R-06 최초 01, 범위 완료 03). M01 초기 핵심 업종은 위 3개로 범위를 제한하며, 확보율과 모델 적격성은 Data Feasibility Gate 및 EDA에서 검증합니다. [확정 Data Contract](../data/contracts/README.md) 및 [Aggregation 경량화](../data/contracts/aggregation.md)를 적용합니다. 기능별 최초 구현과 범위 완료 목표는 [기능 요구사항](functional-requirements.md)을 따릅니다.
 
 ### Preview와 v1.0
 

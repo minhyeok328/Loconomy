@@ -268,14 +268,14 @@ DEC는 이번 작업의 요구사항 식별자입니다. 결정과 그 근거는
 | 항목 | 내용 |
 | --- | --- |
 | Decision ID | ADR-017 |
-| 제목 | TASK-003 Data Contract 01~06 승인과 M01 집계 경량화 제안 |
-| 상태 | **Accepted(계약 01~06)** / **Proposed(계약 07 보완안)** |
+| 제목 | TASK-003 Data Contract 01~12 승인 |
+| 상태 | **Accepted(계약 01~12)** |
 | 맥락 | TASK-002의 단지/건축물 식별 모호성, 18→304 거래 팬아웃, 상권 매출 미관측, 역사적 경계·가용 시점 미확인에 대응하면서 1인 MVP의 물리 과설계를 막아야 합니다. |
-| 결정 | Entity Identity, Grain, Data Type & Unit, Temporal, Spatial, Join의 논리 계약을 승인합니다. M01은 아파트 매매와 한식·미용실·커피-음료 업종 중심 CORE만 구현하는 방식으로 Aggregation 계약을 보완 제안합니다. 기존 33개 기능과 Release Gate는 변경하지 않습니다. |
-| 구분 | 07 Aggregation은 사용자 보완 5건에 대한 설계 제안으로 최종 승인 전입니다. 08~12 계약은 아직 착수하지 않았습니다. 실제 소스의 불완전 검증을 '승인'으로 승격하지 않습니다. |
-| 결과 | BIGINT/NUMERIC JSON 문자열, PIT 트랙 구분, 원천 Fact·단위 분리, Geometry 의존 기능 선택적 제한, 조인 카디널리티·집계 검증이 논리 기준입니다. M01 복수 업종 통합 매출/점포당 매출을 제안 범위에서 제외하고 Label은 명목 매출 후보를 사용합니다. |
+| 결정 | Entity Identity, Grain, Data Type & Unit, Temporal, Spatial, Join의 논리 계약을 승인합니다. M01은 아파트 매매와 한식·미용실·커피-음료 업종 중심 CORE만 구현하는 방식으로 Aggregation 계약을 확정합니다. 08~12 및 DEC-18~20을 승인합니다. 기존 33개 기능과 Release Gate는 변경하지 않습니다. |
+| 구분 | 07은 최종 승인되었으며 08~12도 승인되었습니다. 지표별 선택 제공, 완전 관측 Label 기본 학습, 승인 범위별 부분 공개를 적용합니다. 실제 소스의 불완전 검증을 '승인'으로 승격하지 않습니다. |
+| 결과 | BIGINT/NUMERIC JSON 문자열, PIT 트랙 구분, 원천 Fact·단위 분리, Geometry 의존 기능 선택적 제한, 조인 카디널리티·집계 검증이 논리 기준입니다. M01 복수 업종 통합 매출/점포당 매출을 M01에서 제외하고 Label은 명목 매출 후보를 사용합니다. |
 | 검증 요구사항 | [원천 프로파일](../data/data-dictionary.md)·[상업 근거](../data/commercial-evidence.md)를 근거로 물리 ERD/ETL 전에 개별 소스의 단위·기간·매핑·공개 시점·모집단을 재검증합니다. |
-| 관련 문서 | [계약 인덱스](../data/contracts/README.md) · [01~06](../data/contracts/contracts-01-06.md) · [07 집계 보완안](../data/contracts/aggregation.md) · [미결정](../data/contracts/decision-register.md) |
+| 관련 문서 | [계약 인덱스](../data/contracts/README.md) · [01~06](../data/contracts/contracts-01-06.md) · [07 집계](../data/contracts/aggregation.md) · [08~12](../data/contracts/contracts-08-12.md) · [미결정](../data/contracts/decision-register.md) |
 
 ## 기존 문서 검토 결과
 
@@ -313,4 +313,4 @@ DEC는 이번 작업의 요구사항 식별자입니다. 결정과 그 근거는
 | 상세 REST API/OpenAPI | Deferred | Project Phase 04. 기능별 응답 상태, 호환 비교, 경계·지표·모델 승인 계약 선행 |
 | 최종 디렉터리·패키지 구조 | Deferred | Project Phase 04. 공개 인터페이스와 공통 계약·런타임 의존성 확인 |
 
-Project Phase 04에서 데이터 계약, 물리 ERD, 상세 REST/OpenAPI, 모노레포 디렉터리·패키지, 개발·테스트 규칙을 설계할 수 있습니다. 원천 증거와 모델 결과로 결정할 사항은 상위 정책과 분리해 후속 검증합니다. Project Phase 03 아키텍처 문서 검토 후 TASK-002 Data Discovery를 완료하고, 현재 Project Phase 04 Data Contract를 진행합니다. 01~06 논리 계약과 07 보완 제안의 승인 상태는 ADR-017 및 계약 인덱스를 따릅니다.
+Project Phase 04에서 데이터 계약, 물리 ERD, 상세 REST/OpenAPI, 모노레포 디렉터리·패키지, 개발·테스트 규칙을 설계할 수 있습니다. 원천 증거와 모델 결과로 결정할 사항은 상위 정책과 분리해 후속 검증합니다. Project Phase 03 아키텍처 문서 검토 후 TASK-002 Data Discovery를 완료하고, Project Phase 04 TASK-003 논리 계약을 승인 완료했습니다. 01~12 논리 계약의 승인 상태는 ADR-017 및 계약 인덱스를 따릅니다.

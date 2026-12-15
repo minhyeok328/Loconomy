@@ -1,6 +1,14 @@
 # TASK-003 계약 미결정·근거 등록부
 
-> 2026-12-14 기준. 이 표는 **추적용 논리 등록부**이며 해당 작업이 착수/완료되었다는 의미가 아니다. 기본 상태: ACCEPTED(승인), PROPOSED(검토), TBD(근거 필요), DEFERRED(후속), BLOCKED(외부 의존/제약). 이 문서의 결정 상태와 구현 우선순위(CORE/EXTENSION/RELEASE/DEFERRED)는 별개.
+> 2026-12-15 기준. 이 표는 **추적용 논리 등록부**이며 해당 작업이 착수/완료되었다는 의미가 아니다. 기본 상태: ACCEPTED(승인), PROPOSED(검토), TBD(근거 필요), DEFERRED(후속), BLOCKED(외부 의존/제약). 이 문서의 결정 상태와 구현 우선순위(CORE/EXTENSION/RELEASE/DEFERRED)는 별개.
+
+## 확정 결정
+
+| ID | 결정 | status | decision_due | required_evidence |
+| --- | --- | --- | --- | --- |
+| DEC-18 | 지표별 유효 관측 선택 제공 | ACCEPTED | 2026-12-15 | 오너 승인; Contract 08/12 |
+| DEC-19 | 기본 지도학습 완전 관측 Label, 부분 관측 별도 연구 | ACCEPTED | 2026-12-15 | 오너 승인; Contract 10 |
+| DEC-20 | 승인 범위별 부분 공개, 미승인 API/UI 비노출, v1.0 기준 유지 | ACCEPTED | 2026-12-15 | 오너 승인; Contract 11/12 |
 
 ## 주요 후속 결정
 
@@ -24,17 +32,25 @@
 | JON-TBD-01 | 개별 원천 Join Key와 허용 Match Rate | TBD | TASK-004 / Phase 06 | 원천 유일성, 18→304 팬아웃 사례, 지역별 커버리지 |
 | JON-TBD-02 | 매출 미관측의 공식 제공 규칙 | TBD | Phase 06 | 원천 지표 제공 조건/비공개 정의, 점포↔매출 누락 분포 |
 | JON-TBD-03 | As-of/Bridge 물리 구조 | TBD | TASK-004 | PIT 조회/재처리 패턴, 유효 기간, N:M 의도 |
-| AGG-TBD-01 | 저표본 경고 구간과 예측 적격성 | TBD | Phase 06~07 / Contract 12 | 행정동×분기 표본/지표 안정성, 원천 공개조건 |
+| AGG-TBD-01 | 저표본 경고 구간과 예측 적격성 | TBD | Phase 06~07 / 공개 전 | 행정동×분기 표본/지표 안정성, 원천 공개조건 |
 | AGG-TBD-02 | 개폐업률 원천 반올림/절사 규칙 | TBD | Phase 06 | 제공기관 계산 정밀도·공식 예시 |
 | AGG-TBD-03 | 점포당 매출 분모 모집단 | DEFERRED | M02 전 재검토 | 실제 매출 추정 대상과 점포 수 포함 범위의 동일성 |
 | AGG-TBD-04 | 명목 vs 실질 매출/구성 보정 실험 | DEFERRED | M02 / ML Stage | CPI/업종 정의, 예측 Label 안정성·Baseline 비교 |
 | AGG-TBD-05 | 최소 매출 커버리지, 비교 가능성 | TBD | Phase 06~07 | 업종별 결측/편향 및 통계 영향 |
 | AGG-TBD-06 | Lag/Rolling Window·최소 관측 수 | TBD | Phase 07 / Holdout 전 | 충분한 분기, 누수 점검, 학습 성능 |
-| AGG-TBD-07 | 개폐업률 공식 분모 | PROPOSED 검증근거 존재 | Contract 07 승인 | 공식 분모=전체점포, 공급자 제공률 대조; 반올림 별도 |
-| AGG-TBD-08 | Metric Definition 형식과 물리 구현 | PROPOSED | Contract 07 승인 / TASK-004 | 7개 필드 설정 우선, 실행 사용처 및 버전 추적 확인 |
-| REL-TBD-01 | 서비스 공개·예측별 표본/커버리지 임계값 | TBD | Contract 12 / Release Gate | 데이터 품질·모델 평가·이용 조건 |
-| ML-TBD-01 | ML-03 자체 쇠퇴 라벨의 2/3 조건·임계값 | TBD | Phase 06~07 / Final Holdout 전 | 명목 매출·점포·개폐업 클래스 분포, 공식 지표 비교 |
+| AGG-TBD-07 | 개폐업률 공식 분모 | ACCEPTED | 2026-12-15 | 공식 분모=전체점포, 공급자 제공률 대조; 반올림 별도 |
+| AGG-TBD-08 | Metric Definition 7개 필드 논리 형식 | ACCEPTED | 2026-12-15 | 7개 필드 설정 우선; 물리 구현은 GRN-TBD-01 및 TASK-004 |
+| REL-TBD-01 | 서비스 공개·예측별 표본/커버리지 임계값 | TBD | Phase 06~09 / Release Gate | 데이터 품질·모델 평가·이용 조건 |
+| ML-TBD-01 | ML-03 자체 쇠퇴 라벨의 2/3 조건·임계값 | TBD | Phase 06~07 / Final Holdout 전 | 명목 매출·점포·개폐업 클래스 분포, 공식 지표 비교, 완전/부분 관측 선택 편향 |
 | ML-TBD-02 | 모델별 최종 통과 기준/필수 승인 범위 | TBD | Phase 07 / Final Holdout 전 | Baseline·Track B·수준별 표본 |
+| MD-TBD-01 | 지표별 최소 관측률(매출은 AGG-TBD-05) | TBD | Phase 06 | 지역·업종·분기별 결측 분포 |
+| MD-TBD-02 | Feature별 결측 허용률 및 대체 | TBD | Phase 07 / Holdout 전 | Fold별 표본 감소·대체 성능 |
+| VL-TBD-01 | 원천 보존 기간 | TBD | Phase 05~06 | 이용 조건·규모·재현 요구 |
+| FT-TBD-03 | 최소 학습 표본 수 | TBD | Phase 07 / Holdout 전 | 학습 곡선·지역·업종·Horizon 분포 |
+| PR-TBD-02 | 불확실성·확률 보정 기준 | TBD | Phase 07 / Holdout 전 | 오차 분포·Calibration |
+| PR-TBD-03 | 재평가·철회 임계값 | TBD | Phase 07~08 | 성능 저하·입력 분포 |
+| PB-TBD-03 | 게시 최신성 기준 | TBD | Phase 08~09 | 공개 주기·서비스 요구 |
+| PB-TBD-04 | 위험 등급 구간 | TBD | Phase 07~09 / 공개 전 | 보정 확률·위험 해석·UI 검증 |
 
 ## 실제 확인된 근거와 차단 사항
 
