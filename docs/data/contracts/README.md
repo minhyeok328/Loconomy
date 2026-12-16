@@ -55,4 +55,4 @@ Loconomy는 **서울의 주거·상업 시장을 각 원천 Grain 그대로 보�
 5. [원천 데이터 사전](../data-dictionary.md), [상업 검증 근거](../commercial-evidence.md), [타당성 보고서](../data-feasibility-report.md) — 실측/공식 문서 근거. 이 계약은 원천 스키마 자체를 변경하지 않는다.
 6. [데이터 설계](../../design/data-design.md), [의사결정 기록](../../architecture/decision-log.md), [마일스톤](../../planning/mvp-scope.md) — 기존 상위 결정. 모순이 발견되면 해당 문서와 본 계약을 함께 조정한다.
 
-TASK-002 원천 검증의 Gate는 `PARTIALLY_VERIFIED`이며, 공식 과거 버전, 주소·건축물 정밀 연결, 일부 좌표/경계, 이용 조건 등은 아직 완전 검증되지 않았다. TASK-003 완료 후에만 TASK-004(물리 ERD), TASK-005(API) 등에 구현 결정을 반영한다.
+TASK-002 원천 검증의 Gate는 `PARTIALLY_VERIFIED`이며, 공식 과거 버전, 주소·건축물 정밀 연결, 일부 좌표/경계, 이용 조건 등은 아직 완전 검증되지 않았다. 승인한 논리 계약을 구체화한 [TASK-004 물리 설계](../schema/README.md)와 [실측 미결정 항목](../schema/decision-register.md)을 함께 확인한다.

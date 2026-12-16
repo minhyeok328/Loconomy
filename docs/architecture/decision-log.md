@@ -277,6 +277,20 @@ DEC는 이번 작업의 요구사항 식별자입니다. 결정과 그 근거는
 | 검증 요구사항 | [원천 프로파일](../data/data-dictionary.md)·[상업 근거](../data/commercial-evidence.md)를 근거로 물리 ERD/ETL 전에 개별 소스의 단위·기간·매핑·공개 시점·모집단을 재검증합니다. |
 | 관련 문서 | [계약 인덱스](../data/contracts/README.md) · [01~06](../data/contracts/contracts-01-06.md) · [07 집계](../data/contracts/aggregation.md) · [08~12](../data/contracts/contracts-08-12.md) · [미결정](../data/contracts/decision-register.md) |
 
+## ADR-018
+
+| 항목 | 내용 |
+| --- | --- |
+| Decision ID | ADR-018 |
+| 제목 | TASK-004 물리 ERD 및 PostgreSQL/PostGIS 스키마 |
+| 상태 | **Accepted(설계)** · 2026-12-16 |
+| 맥락 | 원천별 버전과 관측 단위를 잃지 않고, 다중 후보·중복 집계·미래 정보·미승인 예측 노출을 막아야 합니다. |
+| 결정 | [ERD-DEC-01~32](../data/schema/decision-register.md)를 적용합니다. 단일 DB의 5개 스키마를 사용하고 원본 파일·학습 Snapshot·MLflow와 책임을 나눕니다. 같은 수집 범위는 기준 시점별 적격 완전본 하나만 집계합니다. |
+| 불변 조건 | 활성 게시본은 범위당 최대 하나입니다. 모델 버전·적용 범위·Horizon이 실행과 현재 승인에서 일치해야 하며 철회는 캐시에도 즉시 적용합니다. |
+| 영향 | 출처·계보는 첫 적재부터, 모델 승인·게시 통제는 M01 제공 전까지 적용합니다. ADR-006의 구체적 잠금·재시도·보존 방식과 실측 기준은 아직 미정입니다. |
+| 검증 요구사항 | [검수표](../data/schema/validation-strategy.md)의 시점·중복·공간·승인·철회 반례를 구현 단계에 검증합니다. 이 결정은 실제 적재나 모델 승인 기록이 아닙니다. |
+| 관련 문서 | [물리 설계](../data/schema/README.md) · [논리 계약](../data/contracts/README.md) · [데이터 설계](../design/data-design.md) |
+
 ## 기존 문서 검토 결과
 
 | 충돌 또는 기존 증거 | 반영 결과 |
@@ -309,8 +323,8 @@ DEC는 이번 작업의 요구사항 식별자입니다. 결정과 그 근거는
 | 지도 타일·지오코딩 공급자 | Deferred | Project Phase 04·09 검토, 적용 전 결정. 서울 커버리지, 품질·약관·비용·요청 한도 |
 | 브랜드 색상 | Deferred | Project Phase 04 디자인과 09 검증. 접근성·명암·지도 범례 가독성 |
 | 클라우드 배포·Nginx·CDN | Deferred | Project Phase 10, 전체 로컬 완성 후. 메모리·데이터 크기·응답·추론 실측과 비용 |
-| 물리 ERD | Deferred | Project Phase 04. Grain·가용 시점·지역 매핑·버전 게시 계약 선행 |
+| 물리 ERD | Accepted(설계) | [ADR-018](#adr-018). 구현·실측 항목은 [물리 설계 등록부](../data/schema/decision-register.md)에서 추적 |
 | 상세 REST API/OpenAPI | Deferred | Project Phase 04. 기능별 응답 상태, 호환 비교, 경계·지표·모델 승인 계약 선행 |
 | 최종 디렉터리·패키지 구조 | Deferred | Project Phase 04. 공개 인터페이스와 공통 계약·런타임 의존성 확인 |
 
-Project Phase 04에서 데이터 계약, 물리 ERD, 상세 REST/OpenAPI, 모노레포 디렉터리·패키지, 개발·테스트 규칙을 설계할 수 있습니다. 원천 증거와 모델 결과로 결정할 사항은 상위 정책과 분리해 후속 검증합니다. Project Phase 03 아키텍처 문서 검토 후 TASK-002 Data Discovery를 완료하고, Project Phase 04 TASK-003 논리 계약을 승인 완료했습니다. 01~12 논리 계약의 승인 상태는 ADR-017 및 계약 인덱스를 따릅니다.
+Project Phase 04에서 데이터 계약, 물리 ERD, 상세 REST/OpenAPI, 모노레포 디렉터리·패키지, 개발·테스트 규칙을 설계할 수 있습니다. 원천 증거와 모델 결과로 결정할 사항은 상위 정책과 분리해 후속 검증합니다. Project Phase 03 아키텍처 문서 검토 후 TASK-002 Data Discovery를 완료하고, Project Phase 04 TASK-003 논리 계약을 승인 완료했습니다. 01~12 논리 계약은 ADR-017, TASK-004 물리 설계는 ADR-018을 따릅니다.
