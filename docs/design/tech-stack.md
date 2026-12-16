@@ -28,23 +28,7 @@ MapLibre GL JS와 react-map-gl을 사용합니다. **Static Geometry**는 서울
 
 MapLibre는 `promoteId`로 안정적 Feature ID를 사용하고 `setFeatureState`로 동적 값을 적용하는 방향입니다. 필터 변경 시 이전 상태를 지우고 현재 요청의 조건과 경계 버전이 맞는 응답만 반영합니다. 스타일·Source 재로딩 후 현재 필터의 상태를 다시 적용합니다. 상태·레이어 갱신 방식, 단순화 오차의 세부 수치는 프로토타입에서 확인합니다.
 
-아래 값은 구조 설명용 가상 예시입니다. 최종 API 명세는 Project Phase 04에서 정의합니다.
-
-```json
-{
-  "boundary_version": "2025-12",
-  "period": "2025Q4",
-  "metric": "median_sale_price",
-  "unit": "KRW",
-  "values": {
-    "region_a": 1250000000,
-    "region_b": 980000000,
-    "region_c": null
-  }
-}
-```
-
-JSON에 없는 상세 상태 구분 방식은 API 계약에서 정의합니다. MVT는 전송·렌더링 병목 실측 후, CDN은 배포 환경 선정 이후 검토합니다. 지도 타일·지오코딩은 국내 커버리지·이용 조건·출처 표기·한도·비용의 근거를 확보한 뒤 선정합니다.
+동적 응답의 예시와 경계 버전·Feature ID·값의 계약은 [TASK-005 REST 계약](api/README.md#경계게시-버전과-지도에서-상세로)과 [OpenAPI 명세](api/openapi.json)를 따른다. BIGINT와 NUMERIC은 문자열이며 결측 상태와 결측 사유를 값과 구별한다. MVT는 전송·렌더링 병목 실측 후, CDN은 배포 환경 선정 이후 검토합니다. 지도 타일·지오코딩은 국내 커버리지·이용 조건·출처 표기·한도·비용의 근거를 확보한 뒤 선정합니다.
 
 ## 백엔드
 

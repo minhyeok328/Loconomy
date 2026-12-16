@@ -1,0 +1,2299 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Loconomy API",
+    "version": "1.0.0",
+    "description": "TASK-005 REST 계약. 가상 예시는 구현·실측 또는 게시 승인이 아니다. 개발 순서와 범위는 x-milestone 및 README를 따른다."
+  },
+  "servers": [{"url": "/api/v1","description": "웹과 동일 origin에서의 경로 계약. 실제 호스트/배포는 미정."}],
+  "paths": {
+    "/map/boundary-assets": {
+      "get": {
+        "operationId": "listBoundaryAssets",
+        "summary": "행정 경계 에셋 찾기",
+        "description": "워크스페이스에서 일치하는 서울시/자치구/행정동 정적 에셋을 찾아 로드한다. 동적 지표에 맞는 경계가 없으면 혼합하지 않는다.",
+        "x-milestone": "M01",
+        "parameters": [
+          {"$ref": "#/components/parameters/period"},
+          {"$ref": "#/components/parameters/boundary"},
+          {
+            "name": "spatial_basis",
+            "in": "query",
+            "description": "기본 HISTORICAL. 검증된 HARMONIZED 이력만 제공.",
+            "schema": {"type": "string","enum":["HISTORICAL","HARMONIZED"]}
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "성공",
+            "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+            "content": {
+              "application/json": {
+                "schema": {"$ref": "#/components/schemas/BoundaryAssets"},
+                "examples": {
+                  "example": {
+                    "value": {
+                      "items": [{"boundary_version": "boundary-2025q4-v1","spatial_basis": "HISTORICAL","level": "ADMIN_DONG","href": "/boundaries/boundary-2025q4-v1/admin-dong.geojson"}]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {"$ref": "#/components/responses/Http404"},
+          "409": {"$ref": "#/components/responses/Http409"},
+          "422": {"$ref": "#/components/responses/Http422"},
+          "500": {"$ref": "#/components/responses/Http500"},
+          "503": {"$ref": "#/components/responses/Http503"}
+        },
+        "x-request-example": "GET /api/v1/map/boundary-assets?period=2025Q4&boundary_version=boundary-2025q4-v1"
+      }
+    },
+    "/map/metrics": {
+      "get": {
+        "operationId": "getMapMetrics",
+        "summary": "지도 지표와 게시 문맥",
+        "description": "지표는 정적 경계를 다시 싣지 않는다. period는 관측 기간 또는 예측 origin. 관측 지표 코드/공간 Grain, 예측 코드, 필터 조합과 Horizon은 README의 매트릭스를 따른다. 동일 경계 버전과 feature_id만 결합한다.",
+        "x-milestone": "M01",
+        "parameters": [
+          {"$ref": "#/components/parameters/period"},
+          {
+            "name": "level",
+            "in": "query",
+            "description": "지도 지표 공간 범위.",
+            "required": true,
+            "schema": {"type": "string","enum":["DISTRICT","ADMIN_DONG","COMMERCIAL_DISTRICT"]}
+          },
+          {
+            "name": "metric",
+            "in": "query",
+            "description": "단일 지표 코드. 동적 색상 레이어와 단위의 기준.",
+            "required": true,
+            "schema": {"type": "string","pattern": "^[a-z][a-z0-9]*(?:_[a-z0-9]+)*$","maxLength": 96}
+          },
+          {"$ref": "#/components/parameters/boundary"},
+          {"$ref": "#/components/parameters/property"},
+          {"$ref": "#/components/parameters/industry"},
+          {
+            "name": "horizon",
+            "in": "query",
+            "description": "달력상 기준 분기와 목표 분기의 차이 (1~4). 지도 예측 레이어는 필수.",
+            "schema": {"type": "integer","minimum": 1,"maximum": 4}
+          },
+          {
+            "name": "spatial_basis",
+            "in": "query",
+            "schema": {"type": "string","enum":["HISTORICAL","HARMONIZED"]},
+            "description": "생략 시 제공 가능한 HISTORICAL, context가 있으면 그 기준을 따름. HARMONIZED는 검증된 동일 기준만."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "성공",
+            "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+            "content": {
+              "application/json": {
+                "schema": {"$ref": "#/components/schemas/MapMetrics"},
+                "examples": {
+                  "observed": {
+                    "value": {
+                      "period": "2025Q4",
+                      "boundary_version": "boundary-2025q4-v1",
+                      "spatial_basis": "HISTORICAL",
+                      "context": "demo-observation-context",
+                      "entries": [
+                        {
+                          "subject_id": "42",
+                          "feature_id": "dong-42",
+                          "metric": {
+                            "period": "2025Q4",
+                            "metric_code": "median_price_per_sqm_krw",
+                            "unit": "KRW/m2",
+                            "property_type": "APARTMENT",
+                            "value": "12830000.25",
+                            "value_status": "DERIVED",
+                            "missing_reason": null,
+                            "period_status": "COMPLETE",
+                            "quality_flags": [],
+                            "sample_count": "27",
+                            "source_keys": ["APT_SALE"],
+                            "lineage": {
+                              "publication_id": "85",
+                              "dataset_version": "104",
+                              "metric_version": "price-v1",
+                              "boundary_version": "boundary-2025q4-v1",
+                              "spatial_basis": "HISTORICAL",
+                              "as_of_at": "2026-03-15T00:00:00Z",
+                              "published_at": "2026-03-16T00:00:00Z"
+                            }
+                          }
+                        }
+                      ],
+                      "metric_code": "median_price_per_sqm_krw"
+                    }
+                  },
+                  "forecast": {
+                    "value": {
+                      "period": "2025Q4",
+                      "boundary_version": "district-2025q4-v1",
+                      "spatial_basis": "HISTORICAL",
+                      "context": "demo-forecast-context",
+                      "entries": [
+                        {
+                          "subject_id": "61",
+                          "feature_id": "district-61",
+                          "metric": {
+                            "origin_period": "2025Q4",
+                            "target_period": "2026Q2",
+                            "horizon": 2,
+                            "task": "ML-03",
+                            "industry_scope": "KOREAN_FOOD_DEMO",
+                            "unit": "RATIO",
+                            "value": "0.23",
+                            "prediction_id": "52",
+                            "prediction_run_id": "01110cce-515a-40f7-adf6-f5842573facc",
+                            "model_version": "demo-ml03-v1",
+                            "feature_version": "demo-f-v1",
+                            "label_version": "demo-l-v1",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "predicted_at": "2026-03-15T00:00:00Z",
+                            "lineage": {
+                              "publication_id": "88",
+                              "dataset_version": "106",
+                              "metric_version": "decline-v1",
+                              "boundary_version": "district-2025q4-v1",
+                              "spatial_basis": "HISTORICAL",
+                              "as_of_at": "2026-03-15T00:00:00Z",
+                              "published_at": "2026-03-16T00:00:00Z"
+                            },
+                            "publication_status": "PUBLISHED",
+                            "uncertainty": null,
+                            "explanation": []
+                          }
+                        }
+                      ],
+                      "metric_code": "decline_forecast"
+                    }
+                  },
+                  "zeroAndMissing": {
+                    "value": {
+                      "period": "2025Q4",
+                      "boundary_version": "boundary-2025q4-v1",
+                      "spatial_basis": "HISTORICAL",
+                      "context": "demo-observation-context",
+                      "entries": [
+                        {
+                          "subject_id": "42",
+                          "feature_id": "dong-42",
+                          "metric": {
+                            "period": "2025Q4",
+                            "metric_code": "transaction_count",
+                            "unit": "COUNT",
+                            "property_type": "APARTMENT",
+                            "value": "0",
+                            "value_status": "DERIVED",
+                            "missing_reason": null,
+                            "period_status": "COMPLETE",
+                            "quality_flags": [],
+                            "sample_count": "0",
+                            "source_keys": ["APT_SALE"],
+                            "lineage": {
+                              "publication_id": "86",
+                              "dataset_version": "104",
+                              "metric_version": "count-v1",
+                              "boundary_version": "boundary-2025q4-v1",
+                              "spatial_basis": "HISTORICAL",
+                              "as_of_at": "2026-03-15T00:00:00Z",
+                              "published_at": "2026-03-16T00:00:00Z"
+                            }
+                          }
+                        },
+                        {
+                          "subject_id": "43",
+                          "feature_id": "dong-43",
+                          "metric": {
+                            "period": "2025Q4",
+                            "metric_code": "transaction_count",
+                            "unit": "COUNT",
+                            "property_type": "APARTMENT",
+                            "value": null,
+                            "value_status": "MISSING",
+                            "missing_reason": "COLLECTION_FAILED",
+                            "period_status": "COMPLETE",
+                            "quality_flags": [],
+                            "sample_count": null,
+                            "source_keys": [],
+                            "lineage": null
+                          }
+                        }
+                      ],
+                      "metric_code": "transaction_count"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {"$ref": "#/components/responses/Http404"},
+          "409": {"$ref": "#/components/responses/Http409"},
+          "422": {"$ref": "#/components/responses/Http422"},
+          "429": {"$ref": "#/components/responses/Http429"},
+          "500": {"$ref": "#/components/responses/Http500"},
+          "503": {"$ref": "#/components/responses/Http503"}
+        },
+        "x-request-example": "GET /api/v1/map/metrics?period=2025Q4&level=ADMIN_DONG&metric=median_price_per_sqm_krw&property_type=APARTMENT"
+      }
+    },
+    "/map/objects": {
+      "get": {
+        "operationId": "listMapObjects",
+        "summary": "화면에 들어온 개별 객체",
+        "description": "검증된 개별 부동산 좌표 및 개별 상권 마커를 제공한다. 상권 폴리곤은 근거와 측정치 확보 시에만 정적 또는 Viewport 방식 중 적용한다. PROPERTIES/UI 배경 목적의 추정 좌표가 아니라 검증된 대상·위치만 제공.",
+        "x-milestone": "M01_CONDITIONAL",
+        "parameters": [
+          {
+            "name": "bbox",
+            "in": "query",
+            "description": "west,south,east,north (서울, 경도·위도). 길이 4, 유효 범위 및 min < max.",
+            "required": true,
+            "schema": {"type": "array","items":{"type": "number"},"minItems": 4,"maxItems": 4},
+            "style": "form",
+            "explode": false,
+            "example": [126.97,37.48,127.1,37.62]
+          },
+          {"$ref": "#/components/parameters/zoom"},
+          {"$ref": "#/components/parameters/boundaryRequired"},
+          {
+            "name": "layer",
+            "in": "query",
+            "description": "공간 자료 유형.",
+            "required": true,
+            "schema": {"type": "string","enum":["PROPERTY","COMMERCIAL_DISTRICT"]}
+          },
+          {"$ref": "#/components/parameters/property"},
+          {"$ref": "#/components/parameters/industry"},
+          {"$ref": "#/components/parameters/limit"},
+          {"$ref": "#/components/parameters/cursor"}
+        ],
+        "responses": {
+          "200": {
+            "description": "성공",
+            "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+            "content": {
+              "application/geo+json": {
+                "schema": {"$ref": "#/components/schemas/MapObjects"},
+                "examples": {
+                  "example": {
+                    "value": {
+                      "type": "FeatureCollection",
+                      "boundary_version": "district-2025q4-v1",
+                      "spatial_basis": "HISTORICAL",
+                      "features": [
+                        {
+                          "type": "Feature",
+                          "id": "district-61",
+                          "geometry": {"type": "Point","coordinates":[127.036,37.545]},
+                          "properties": {"subject_id": "61","kind": "COMMERCIAL_DISTRICT","name": "예시상권","feature_id": "district-61"}
+                        }
+                      ],
+                      "next_cursor": null
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {"$ref": "#/components/responses/Http404"},
+          "409": {"$ref": "#/components/responses/Http409"},
+          "422": {"$ref": "#/components/responses/Http422"},
+          "500": {"$ref": "#/components/responses/Http500"},
+          "503": {"$ref": "#/components/responses/Http503"}
+        },
+        "x-request-example": "GET /api/v1/map/objects?bbox=126.97,37.48,127.1,37.62&zoom=13&boundary_version=district-2025q4-v1&layer=COMMERCIAL_DISTRICT"
+      }
+    },
+    "/regions/search": {
+      "get": {
+        "operationId": "searchRegions",
+        "summary": "자치구·행정동 이름 검색",
+        "description": "경계 버전의 자치구/행정동 내부 사전에서 검색한다. 좌표 미제공이라도 이름으로 찾을 수 있다.",
+        "x-milestone": "M01",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "description": "공백 정리 후 검색할 지역명.",
+            "required": true,
+            "schema": {"type": "string","minLength": 1,"maxLength": 80}
+          },
+          {"$ref": "#/components/parameters/period"},
+          {"$ref": "#/components/parameters/boundary"},
+          {"$ref": "#/components/parameters/limit"},
+          {"$ref": "#/components/parameters/cursor"}
+        ],
+        "responses": {
+          "200": {
+            "description": "성공",
+            "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+            "content": {
+              "application/json": {
+                "schema": {"$ref": "#/components/schemas/RegionSearch"},
+                "examples": {
+                  "example": {
+                    "value": {
+                      "items": [{"subject_id": "42","kind": "ADMIN_DONG","name": "예시행정동","district_name": "예시자치구","position":[127.036,37.545],"feature_id": "dong-42"}],
+                      "boundary_version": "boundary-2025q4-v1",
+                      "next_cursor": null
+                    }
+                  },
+                  "noMatches": {"value":{"items":[],"boundary_version": "boundary-2025q4-v1","next_cursor": null}}
+                }
+              }
+            }
+          },
+          "404": {"$ref": "#/components/responses/Http404"},
+          "409": {"$ref": "#/components/responses/Http409"},
+          "422": {"$ref": "#/components/responses/Http422"},
+          "500": {"$ref": "#/components/responses/Http500"},
+          "503": {"$ref": "#/components/responses/Http503"}
+        },
+        "x-request-example": "GET /api/v1/regions/search?q=%EC%98%88%EC%8B%9C&period=2025Q4"
+      }
+    },
+    "/subjects/{kind}/{id}": {
+      "get": {
+        "operationId": "getSubjectDetail",
+        "summary": "선택 패널과 상세 분석",
+        "description": "summary는 기간별 핵심 수치, detail은 같은 값에 범위 내 이력 시계열을 추가한다. 예측은 별도 조회한다. Geometry 실패와 정상 지표를 분리한다.",
+        "x-milestone": "M01",
+        "parameters": [
+          {"$ref": "#/components/parameters/kind"},
+          {"$ref": "#/components/parameters/subjectId"},
+          {"$ref": "#/components/parameters/period"},
+          {"$ref": "#/components/parameters/property"},
+          {"$ref": "#/components/parameters/industry"},
+          {"$ref": "#/components/parameters/context"},
+          {
+            "name": "view",
+            "in": "query",
+            "description": "패널 요약 또는 독립 상세.",
+            "schema": {"type": "string","enum":["summary","detail"],"default": "detail"}
+          },
+          {
+            "name": "from_period",
+            "in": "query",
+            "description": "detail 조회의 시작 분기 (기준 분기 포함 최대 24개).",
+            "schema": {"$ref": "#/components/schemas/Quarter"}
+          },
+          {"$ref": "#/components/parameters/boundary"},
+          {
+            "name": "spatial_basis",
+            "in": "query",
+            "schema": {"type": "string","enum":["HISTORICAL","HARMONIZED"]},
+            "description": "생략 시 제공 가능한 HISTORICAL, context가 있으면 그 기준을 따름. HARMONIZED는 검증된 동일 기준만."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "성공",
+            "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+            "content": {
+              "application/json": {
+                "schema": {"$ref": "#/components/schemas/Detail"},
+                "examples": {
+                  "example": {
+                    "value": {
+                      "subject": {"subject_id": "42","kind": "ADMIN_DONG","name": "예시행정동","location":[127.036,37.545],"geometry_status": "VALID"},
+                      "period": "2025Q4",
+                      "view": "detail",
+                      "context": "demo-observation-context",
+                      "metrics": [
+                        {
+                          "period": "2025Q4",
+                          "metric_code": "median_price_per_sqm_krw",
+                          "unit": "KRW/m2",
+                          "property_type": "APARTMENT",
+                          "value": "12830000.25",
+                          "value_status": "DERIVED",
+                          "missing_reason": null,
+                          "period_status": "COMPLETE",
+                          "quality_flags": [],
+                          "sample_count": "27",
+                          "source_keys": ["APT_SALE"],
+                          "lineage": {
+                            "publication_id": "85",
+                            "dataset_version": "104",
+                            "metric_version": "price-v1",
+                            "boundary_version": "boundary-2025q4-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          }
+                        },
+                        {
+                          "period": "2025Q4",
+                          "metric_code": "transaction_count",
+                          "unit": "COUNT",
+                          "property_type": "APARTMENT",
+                          "value": "27",
+                          "value_status": "DERIVED",
+                          "missing_reason": null,
+                          "period_status": "COMPLETE",
+                          "quality_flags": [],
+                          "sample_count": "27",
+                          "source_keys": ["APT_SALE"],
+                          "lineage": {
+                            "publication_id": "86",
+                            "dataset_version": "104",
+                            "metric_version": "count-v1",
+                            "boundary_version": "boundary-2025q4-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          }
+                        },
+                        {
+                          "period": "2025Q4",
+                          "metric_code": "estimated_sales_krw",
+                          "unit": "KRW",
+                          "industry_code": "COFFEE_DEMO",
+                          "value": null,
+                          "value_status": "MISSING",
+                          "missing_reason": "UNKNOWN",
+                          "period_status": "COMPLETE",
+                          "quality_flags": [],
+                          "source_keys": ["DONG_ESTIMATED_SALES"],
+                          "lineage": {
+                            "publication_id": "87",
+                            "dataset_version": "105",
+                            "metric_version": "sales-v1",
+                            "boundary_version": "boundary-2025q4-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          }
+                        }
+                      ],
+                      "series": [
+                        {
+                          "period": "2025Q2",
+                          "metric_code": "median_price_per_sqm_krw",
+                          "unit": "KRW/m2",
+                          "property_type": "APARTMENT",
+                          "value": "12450000.25",
+                          "value_status": "DERIVED",
+                          "missing_reason": null,
+                          "period_status": "COMPLETE",
+                          "quality_flags": [],
+                          "sample_count": "27",
+                          "source_keys": ["APT_SALE"],
+                          "lineage": {
+                            "publication_id": "85",
+                            "dataset_version": "104",
+                            "metric_version": "price-v1",
+                            "boundary_version": "boundary-2025q2-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          }
+                        },
+                        {
+                          "period": "2025Q3",
+                          "metric_code": "median_price_per_sqm_krw",
+                          "unit": "KRW/m2",
+                          "property_type": "APARTMENT",
+                          "value": null,
+                          "value_status": "MISSING",
+                          "missing_reason": "INSUFFICIENT_INPUT",
+                          "period_status": "COMPLETE",
+                          "quality_flags": [],
+                          "sample_count": "0",
+                          "source_keys": ["APT_SALE"],
+                          "lineage": {
+                            "publication_id": "85",
+                            "dataset_version": "104",
+                            "metric_version": "price-v1",
+                            "boundary_version": "boundary-2025q3-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          }
+                        },
+                        {
+                          "period": "2025Q4",
+                          "metric_code": "median_price_per_sqm_krw",
+                          "unit": "KRW/m2",
+                          "property_type": "APARTMENT",
+                          "value": "12830000.25",
+                          "value_status": "DERIVED",
+                          "missing_reason": null,
+                          "period_status": "COMPLETE",
+                          "quality_flags": [],
+                          "sample_count": "27",
+                          "source_keys": ["APT_SALE"],
+                          "lineage": {
+                            "publication_id": "85",
+                            "dataset_version": "104",
+                            "metric_version": "price-v1",
+                            "boundary_version": "boundary-2025q4-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          }
+                        },
+                        {
+                          "period": "2025Q4",
+                          "metric_code": "transaction_count",
+                          "unit": "COUNT",
+                          "property_type": "APARTMENT",
+                          "value": "27",
+                          "value_status": "DERIVED",
+                          "missing_reason": null,
+                          "period_status": "COMPLETE",
+                          "quality_flags": [],
+                          "sample_count": "27",
+                          "source_keys": ["APT_SALE"],
+                          "lineage": {
+                            "publication_id": "86",
+                            "dataset_version": "104",
+                            "metric_version": "count-v1",
+                            "boundary_version": "boundary-2025q4-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          }
+                        },
+                        {
+                          "period": "2025Q4",
+                          "metric_code": "estimated_sales_krw",
+                          "unit": "KRW",
+                          "industry_code": "COFFEE_DEMO",
+                          "value": null,
+                          "value_status": "MISSING",
+                          "missing_reason": "UNKNOWN",
+                          "period_status": "COMPLETE",
+                          "quality_flags": [],
+                          "source_keys": ["DONG_ESTIMATED_SALES"],
+                          "lineage": {
+                            "publication_id": "87",
+                            "dataset_version": "105",
+                            "metric_version": "sales-v1",
+                            "boundary_version": "boundary-2025q4-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          }
+                        }
+                      ],
+                      "cross_market": [
+                        {
+                          "kind": "CORRELATION",
+                          "residential_metric": "median_price_per_sqm_krw",
+                          "commercial_metric": "estimated_sales_krw",
+                          "property_type": "APARTMENT",
+                          "industry_code": "COFFEE_DEMO",
+                          "method": "SPEARMAN",
+                          "window": {"start_period": "2021Q1","end_period": "2025Q3","sample_count": "16"},
+                          "result": {
+                            "period": "2025Q3",
+                            "metric_code": "cross_market_correlation",
+                            "unit": "RATIO",
+                            "value": "0.42",
+                            "value_status": "DERIVED",
+                            "missing_reason": null,
+                            "source_keys": ["APT_SALE","DONG_ESTIMATED_SALES"],
+                            "quality_flags": [],
+                            "period_status": "COMPLETE",
+                            "sample_count": "16",
+                            "lineage": {
+                              "publication_id": "81",
+                              "dataset_version": "97",
+                              "metric_version": "corr-v1",
+                              "boundary_version": "boundary-harmonized-v1",
+                              "spatial_basis": "HARMONIZED",
+                              "as_of_at": "2026-03-15T00:00:00Z",
+                              "published_at": "2026-03-16T00:00:00Z"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  "missingGeometry": {
+                    "value": {
+                      "subject": {"subject_id": "42","kind": "ADMIN_DONG","name": "예시행정동","location": null,"geometry_status": "MISSING"},
+                      "period": "2025Q4",
+                      "view": "summary",
+                      "context": "demo-observation-context",
+                      "metrics": [
+                        {
+                          "period": "2025Q4",
+                          "metric_code": "median_price_per_sqm_krw",
+                          "unit": "KRW/m2",
+                          "property_type": "APARTMENT",
+                          "value": "12830000.25",
+                          "value_status": "DERIVED",
+                          "missing_reason": null,
+                          "period_status": "COMPLETE",
+                          "quality_flags": [],
+                          "sample_count": "27",
+                          "source_keys": ["APT_SALE"],
+                          "lineage": {
+                            "publication_id": "85",
+                            "dataset_version": "104",
+                            "metric_version": "price-v1",
+                            "boundary_version": "boundary-2025q4-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          }
+                        },
+                        {
+                          "period": "2025Q4",
+                          "metric_code": "transaction_count",
+                          "unit": "COUNT",
+                          "property_type": "APARTMENT",
+                          "value": "27",
+                          "value_status": "DERIVED",
+                          "missing_reason": null,
+                          "period_status": "COMPLETE",
+                          "quality_flags": [],
+                          "sample_count": "27",
+                          "source_keys": ["APT_SALE"],
+                          "lineage": {
+                            "publication_id": "86",
+                            "dataset_version": "104",
+                            "metric_version": "count-v1",
+                            "boundary_version": "boundary-2025q4-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          }
+                        },
+                        {
+                          "period": "2025Q4",
+                          "metric_code": "estimated_sales_krw",
+                          "unit": "KRW",
+                          "industry_code": "COFFEE_DEMO",
+                          "value": null,
+                          "value_status": "MISSING",
+                          "missing_reason": "UNKNOWN",
+                          "period_status": "COMPLETE",
+                          "quality_flags": [],
+                          "source_keys": ["DONG_ESTIMATED_SALES"],
+                          "lineage": {
+                            "publication_id": "87",
+                            "dataset_version": "105",
+                            "metric_version": "sales-v1",
+                            "boundary_version": "boundary-2025q4-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          }
+                        }
+                      ],
+                      "series": [],
+                      "cross_market": []
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {"$ref": "#/components/responses/Http404"},
+          "409": {"$ref": "#/components/responses/Http409"},
+          "422": {"$ref": "#/components/responses/Http422"},
+          "500": {"$ref": "#/components/responses/Http500"},
+          "503": {"$ref": "#/components/responses/Http503"}
+        },
+        "x-request-example": "GET /api/v1/subjects/ADMIN_DONG/42?period=2025Q4&property_type=APARTMENT&industry_code=COFFEE_DEMO&context=demo-observation-context&from_period=2025Q2"
+      }
+    },
+    "/subjects/{kind}/{id}/sales": {
+      "get": {
+        "operationId": "listSubjectSales",
+        "summary": "실거래 조회",
+        "description": "행정동 또는 검증된 개별 부동산(조건부)의 유효 거래만 반환한다. 원천 후보나 식별되지 않은 주소·좌표를 반환하지 않는다.",
+        "x-milestone": "M01",
+        "parameters": [
+          {"$ref": "#/components/parameters/kind"},
+          {"$ref": "#/components/parameters/subjectId"},
+          {"$ref": "#/components/parameters/period"},
+          {"$ref": "#/components/parameters/property"},
+          {"$ref": "#/components/parameters/context"},
+          {"$ref": "#/components/parameters/limit"},
+          {"$ref": "#/components/parameters/cursor"}
+        ],
+        "responses": {
+          "200": {
+            "description": "성공",
+            "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+            "content": {
+              "application/json": {
+                "schema": {"$ref": "#/components/schemas/SalePage"},
+                "examples": {
+                  "example": {
+                    "value": {
+                      "context": "demo-observation-context",
+                      "period": "2025Q4",
+                      "items": [
+                        {
+                          "sale_id": "9007199254740993",
+                          "contract_date": "2025-12-15",
+                          "sale_price_krw": "1283000000",
+                          "exclusive_area_m2": "100.00",
+                          "floor": 10,
+                          "lineage": {
+                            "publication_id": "89",
+                            "dataset_version": "104",
+                            "metric_version": "sale-v1",
+                            "boundary_version": "boundary-2025q4-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          }
+                        }
+                      ],
+                      "next_cursor": null,
+                      "availability": "AVAILABLE",
+                      "reason": null
+                    }
+                  },
+                  "withheld": {"value":{"period": "2025Q4","context": "demo-observation-context","items":[],"next_cursor": null,"availability": "WITHHELD","reason": "LICENSE_RESTRICTED"}}
+                }
+              }
+            }
+          },
+          "404": {"$ref": "#/components/responses/Http404"},
+          "409": {"$ref": "#/components/responses/Http409"},
+          "422": {"$ref": "#/components/responses/Http422"},
+          "500": {"$ref": "#/components/responses/Http500"},
+          "503": {"$ref": "#/components/responses/Http503"}
+        },
+        "x-request-example": "GET /api/v1/subjects/ADMIN_DONG/42/sales?period=2025Q4&property_type=APARTMENT&context=demo-observation-context"
+      }
+    },
+    "/regions/{id}/price-forecasts": {
+      "get": {
+        "operationId": "getRegionalForecasts",
+        "summary": "행정동 분기별 가격 전망",
+        "description": "ML-02 분기 배치 조회만 실행한다. 기점 대비 누적 변동률은 기간 간 합산하지 않는다.",
+        "x-milestone": "M01_LATER",
+        "parameters": [
+          {"$ref": "#/components/parameters/subjectId"},
+          {"$ref": "#/components/parameters/period"},
+          {"$ref": "#/components/parameters/property"},
+          {"$ref": "#/components/parameters/context"},
+          {
+            "name": "horizon",
+            "in": "query",
+            "description": "달력상 기준 분기와 목표 분기의 차이 (1~4). 지도 예측 레이어는 필수.",
+            "schema": {"type": "integer","minimum": 1,"maximum": 4}
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "성공",
+            "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+            "content": {
+              "application/json": {
+                "schema": {"$ref": "#/components/schemas/ForecastResponse"},
+                "examples": {
+                  "example": {
+                    "value": {
+                      "subject_id": "42",
+                      "items": [
+                        {
+                          "origin_period": "2025Q4",
+                          "target_period": "2026Q1",
+                          "horizon": 1,
+                          "task": "ML-02",
+                          "property_type": "APARTMENT",
+                          "publication_status": "WITHHELD",
+                          "reason": "MODEL_NOT_APPROVED"
+                        },
+                        {
+                          "origin_period": "2025Q4",
+                          "target_period": "2026Q2",
+                          "horizon": 2,
+                          "task": "ML-02",
+                          "property_type": "APARTMENT",
+                          "publication_status": "WITHHELD",
+                          "reason": "MODEL_NOT_APPROVED"
+                        },
+                        {
+                          "origin_period": "2025Q4",
+                          "target_period": "2026Q3",
+                          "horizon": 3,
+                          "task": "ML-02",
+                          "property_type": "APARTMENT",
+                          "publication_status": "WITHHELD",
+                          "reason": "MODEL_NOT_APPROVED"
+                        },
+                        {
+                          "origin_period": "2025Q4",
+                          "target_period": "2026Q4",
+                          "horizon": 4,
+                          "task": "ML-02",
+                          "property_type": "APARTMENT",
+                          "publication_status": "WITHHELD",
+                          "reason": "MODEL_NOT_APPROVED"
+                        }
+                      ]
+                    }
+                  },
+                  "approved": {
+                    "value": {
+                      "subject_id": "42",
+                      "items": [
+                        {
+                          "origin_period": "2025Q4",
+                          "target_period": "2026Q2",
+                          "horizon": 2,
+                          "task": "ML-02",
+                          "unit": "RATIO",
+                          "value": "-0.05",
+                          "prediction_id": "52",
+                          "prediction_run_id": "01110cce-515a-40f7-adf6-f5842573facc",
+                          "model_version": "demo-ml02-v1",
+                          "feature_version": "demo-f-v1",
+                          "label_version": "demo-l-v1",
+                          "as_of_at": "2026-03-15T00:00:00Z",
+                          "predicted_at": "2026-03-15T00:00:00Z",
+                          "lineage": {
+                            "publication_id": "93",
+                            "dataset_version": "106",
+                            "metric_version": "price-forecast-v1",
+                            "boundary_version": "boundary-2025q4-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          },
+                          "publication_status": "PUBLISHED",
+                          "uncertainty": null,
+                          "explanation": [],
+                          "property_type": "APARTMENT"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {"$ref": "#/components/responses/Http404"},
+          "409": {"$ref": "#/components/responses/Http409"},
+          "422": {"$ref": "#/components/responses/Http422"},
+          "429": {"$ref": "#/components/responses/Http429"},
+          "500": {"$ref": "#/components/responses/Http500"},
+          "503": {"$ref": "#/components/responses/Http503"}
+        },
+        "x-request-example": "GET /api/v1/regions/42/price-forecasts?period=2025Q4&property_type=APARTMENT"
+      }
+    },
+    "/commercial-districts/{id}/decline-forecasts": {
+      "get": {
+        "operationId": "getDistrictForecasts",
+        "summary": "개별 상권·업종별 쇠퇴 위험",
+        "description": "ML-03 승인된 분기 배치를 조회한다. 업종 승인과 ALL은 상호 대체할 수 없다. 특정 목표 분기 쇠퇴 확률이며 폐업 확률이나 누적 위험이 아니다.",
+        "x-milestone": "M01",
+        "parameters": [
+          {"$ref": "#/components/parameters/subjectId"},
+          {"$ref": "#/components/parameters/period"},
+          {
+            "name": "industry_scope",
+            "in": "query",
+            "description": "업종별 승인 코드 또는 독립 승인된 전체 상권 범위.",
+            "required": true,
+            "schema": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"}
+          },
+          {"$ref": "#/components/parameters/context"},
+          {
+            "name": "horizon",
+            "in": "query",
+            "description": "달력상 기준 분기와 목표 분기의 차이 (1~4). 지도 예측 레이어는 필수.",
+            "schema": {"type": "integer","minimum": 1,"maximum": 4}
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "성공",
+            "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+            "content": {
+              "application/json": {
+                "schema": {"$ref": "#/components/schemas/ForecastResponse"},
+                "examples": {
+                  "example": {
+                    "value": {
+                      "subject_id": "61",
+                      "items": [
+                        {
+                          "origin_period": "2025Q4",
+                          "target_period": "2026Q1",
+                          "horizon": 1,
+                          "task": "ML-03",
+                          "industry_scope": "KOREAN_FOOD_DEMO",
+                          "publication_status": "WITHHELD",
+                          "reason": "DATA_UNAVAILABLE"
+                        },
+                        {
+                          "origin_period": "2025Q4",
+                          "target_period": "2026Q2",
+                          "horizon": 2,
+                          "task": "ML-03",
+                          "industry_scope": "KOREAN_FOOD_DEMO",
+                          "unit": "RATIO",
+                          "value": "0.23",
+                          "prediction_id": "52",
+                          "prediction_run_id": "01110cce-515a-40f7-adf6-f5842573facc",
+                          "model_version": "demo-ml03-v1",
+                          "feature_version": "demo-f-v1",
+                          "label_version": "demo-l-v1",
+                          "as_of_at": "2026-03-15T00:00:00Z",
+                          "predicted_at": "2026-03-15T00:00:00Z",
+                          "lineage": {
+                            "publication_id": "88",
+                            "dataset_version": "106",
+                            "metric_version": "decline-v1",
+                            "boundary_version": "district-2025q4-v1",
+                            "spatial_basis": "HISTORICAL",
+                            "as_of_at": "2026-03-15T00:00:00Z",
+                            "published_at": "2026-03-16T00:00:00Z"
+                          },
+                          "publication_status": "PUBLISHED",
+                          "uncertainty": null,
+                          "explanation": []
+                        },
+                        {
+                          "origin_period": "2025Q4",
+                          "target_period": "2026Q3",
+                          "horizon": 3,
+                          "task": "ML-03",
+                          "industry_scope": "KOREAN_FOOD_DEMO",
+                          "publication_status": "WITHHELD",
+                          "reason": "MODEL_NOT_APPROVED"
+                        },
+                        {
+                          "origin_period": "2025Q4",
+                          "target_period": "2026Q4",
+                          "horizon": 4,
+                          "task": "ML-03",
+                          "industry_scope": "KOREAN_FOOD_DEMO",
+                          "publication_status": "WITHHELD",
+                          "reason": "PIT_UNVERIFIED"
+                        }
+                      ]
+                    }
+                  },
+                  "revoked": {
+                    "value": {
+                      "subject_id": "61",
+                      "items": [
+                        {
+                          "origin_period": "2025Q4",
+                          "target_period": "2026Q3",
+                          "horizon": 3,
+                          "task": "ML-03",
+                          "industry_scope": "KOREAN_FOOD_DEMO",
+                          "publication_status": "WITHDRAWN",
+                          "reason": "MODEL_REVOKED"
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {"$ref": "#/components/responses/Http404"},
+          "409": {"$ref": "#/components/responses/Http409"},
+          "422": {"$ref": "#/components/responses/Http422"},
+          "429": {"$ref": "#/components/responses/Http429"},
+          "500": {"$ref": "#/components/responses/Http500"},
+          "503": {"$ref": "#/components/responses/Http503"}
+        },
+        "x-request-example": "GET /api/v1/commercial-districts/61/decline-forecasts?period=2025Q4&industry_scope=KOREAN_FOOD_DEMO"
+      }
+    },
+    "/estimates/sale-price": {
+      "post": {
+        "operationId": "estimateSalePrice",
+        "summary": "개별 아파트 매매가 추정",
+        "description": "사용자가 요청한 경우만 실시간 ML-01을 실행한다. 감정가·실거래 보장 아님. 유형·모델·기준 시점 승인 검증 후 반환한다.",
+        "x-milestone": "M01",
+        "parameters": [],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {"$ref": "#/components/schemas/EstimateRequest"},
+              "example": {"property_type": "APARTMENT","region_id": "42","exclusive_area_m2": "84.95","floor": 12,"construction_year": 2015}
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "성공",
+            "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+            "content": {
+              "application/json": {
+                "schema": {"$ref": "#/components/schemas/EstimateResponse"},
+                "examples": {
+                  "example": {
+                    "value": {
+                      "task": "ML-01",
+                      "publication_status": "PUBLISHED",
+                      "property_type": "APARTMENT",
+                      "unit": "KRW",
+                      "value": "1089000000",
+                      "request_prediction_id": "9405c670-6620-4ee9-8b3d-2eee9ff02128",
+                      "model_version": "demo-ml01-v1",
+                      "feature_version": "demo-f-v1",
+                      "as_of_at": "2026-03-15T00:00:00Z",
+                      "predicted_at": "2026-03-15T00:00:00Z",
+                      "publication_id": "98",
+                      "uncertainty": null,
+                      "explanation": [],
+                      "label_version": "demo-l-v1"
+                    }
+                  },
+                  "withheld": {"value":{"task": "ML-01","publication_status": "WITHHELD","property_type": "APARTMENT","reason": "MODEL_NOT_APPROVED"}}
+                }
+              }
+            }
+          },
+          "404": {"$ref": "#/components/responses/Http404"},
+          "409": {"$ref": "#/components/responses/Http409"},
+          "422": {"$ref": "#/components/responses/Http422"},
+          "429": {"$ref": "#/components/responses/Http429"},
+          "500": {"$ref": "#/components/responses/Http500"},
+          "503": {"$ref": "#/components/responses/Http503"}
+        },
+        "x-request-example": "POST /api/v1/estimates/sale-price"
+      }
+    },
+    "/comparisons": {
+      "get": {
+        "operationId": "compareSubjects",
+        "summary": "동일 유형 대상 비교",
+        "description": "2~3개 대상의 관측 단위, 기간, 동일 지표 내 정의·단위·정합 버전과 유형·업종 범위를 맞춘다. 종속 출처 버전 번호 자체의 일치를 요구하지 않는다. 다른 부동산 유형 또는 업종을 섞지 않는다. API 조회로 비교함을 저장하지 않는다.",
+        "x-milestone": "M03",
+        "parameters": [
+          {
+            "name": "kind",
+            "in": "query",
+            "description": "비교 대상 공통 종류.",
+            "required": true,
+            "schema": {"type": "string","enum":["ADMIN_DONG","COMMERCIAL_DISTRICT","PROPERTY"]}
+          },
+          {
+            "name": "ids",
+            "in": "query",
+            "description": "비교 대상 ID 2~3개, 표시 순서.",
+            "required": true,
+            "schema": {"type": "array","items":{"$ref": "#/components/schemas/BigIntId"},"minItems": 2,"maxItems": 3,"uniqueItems": true},
+            "style": "form",
+            "explode": false
+          },
+          {"$ref": "#/components/parameters/period"},
+          {"$ref": "#/components/parameters/property"},
+          {"$ref": "#/components/parameters/industry"},
+          {"$ref": "#/components/parameters/context"},
+          {
+            "name": "forecast_horizon",
+            "in": "query",
+            "schema": {"type": "integer","minimum": 1,"maximum": 4},
+            "description": "생략 시 forecasts는 빈 배열. 선택 시 비교 가능한 동일 범위의 해당 Horizon만. 부동산 실시간 추정은 비교 호출에서 금지."
+          },
+          {
+            "name": "spatial_basis",
+            "in": "query",
+            "schema": {"type": "string","enum":["HISTORICAL","HARMONIZED"]},
+            "description": "생략 시 제공 가능한 HISTORICAL, context가 있으면 그 기준을 따름. HARMONIZED는 검증된 동일 기준만."
+          },
+          {"$ref": "#/components/parameters/boundary"}
+        ],
+        "responses": {
+          "200": {
+            "description": "성공",
+            "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+            "content": {
+              "application/json": {
+                "schema": {"$ref": "#/components/schemas/Comparison"},
+                "examples": {
+                  "example": {
+                    "value": {
+                      "kind": "ADMIN_DONG",
+                      "period": "2025Q4",
+                      "context": "demo-observation-context",
+                      "items": [
+                        {
+                          "subject_id": "42",
+                          "name": "예시행정동",
+                          "metrics": [
+                            {
+                              "period": "2025Q4",
+                              "metric_code": "median_price_per_sqm_krw",
+                              "unit": "KRW/m2",
+                              "property_type": "APARTMENT",
+                              "value": "12830000.25",
+                              "value_status": "DERIVED",
+                              "missing_reason": null,
+                              "period_status": "COMPLETE",
+                              "quality_flags": [],
+                              "sample_count": "27",
+                              "source_keys": ["APT_SALE"],
+                              "lineage": {
+                                "publication_id": "85",
+                                "dataset_version": "104",
+                                "metric_version": "price-v1",
+                                "boundary_version": "boundary-2025q4-v1",
+                                "spatial_basis": "HISTORICAL",
+                                "as_of_at": "2026-03-15T00:00:00Z",
+                                "published_at": "2026-03-16T00:00:00Z"
+                              }
+                            },
+                            {
+                              "period": "2025Q4",
+                              "metric_code": "transaction_count",
+                              "unit": "COUNT",
+                              "property_type": "APARTMENT",
+                              "value": "27",
+                              "value_status": "DERIVED",
+                              "missing_reason": null,
+                              "period_status": "COMPLETE",
+                              "quality_flags": [],
+                              "sample_count": "27",
+                              "source_keys": ["APT_SALE"],
+                              "lineage": {
+                                "publication_id": "86",
+                                "dataset_version": "104",
+                                "metric_version": "count-v1",
+                                "boundary_version": "boundary-2025q4-v1",
+                                "spatial_basis": "HISTORICAL",
+                                "as_of_at": "2026-03-15T00:00:00Z",
+                                "published_at": "2026-03-16T00:00:00Z"
+                              }
+                            },
+                            {
+                              "period": "2025Q4",
+                              "metric_code": "estimated_sales_krw",
+                              "unit": "KRW",
+                              "industry_code": "COFFEE_DEMO",
+                              "value": null,
+                              "value_status": "MISSING",
+                              "missing_reason": "UNKNOWN",
+                              "period_status": "COMPLETE",
+                              "quality_flags": [],
+                              "source_keys": ["DONG_ESTIMATED_SALES"],
+                              "lineage": {
+                                "publication_id": "87",
+                                "dataset_version": "105",
+                                "metric_version": "sales-v1",
+                                "boundary_version": "boundary-2025q4-v1",
+                                "spatial_basis": "HISTORICAL",
+                                "as_of_at": "2026-03-15T00:00:00Z",
+                                "published_at": "2026-03-16T00:00:00Z"
+                              }
+                            }
+                          ],
+                          "forecasts": [
+                            {
+                              "origin_period": "2025Q4",
+                              "target_period": "2026Q3",
+                              "horizon": 3,
+                              "task": "ML-02",
+                              "property_type": "APARTMENT",
+                              "publication_status": "WITHHELD",
+                              "reason": "MODEL_NOT_APPROVED"
+                            }
+                          ]
+                        },
+                        {
+                          "subject_id": "43",
+                          "name": "다른행정동",
+                          "metrics": [
+                            {
+                              "period": "2025Q4",
+                              "metric_code": "median_price_per_sqm_krw",
+                              "unit": "KRW/m2",
+                              "property_type": "APARTMENT",
+                              "value": null,
+                              "value_status": "MISSING",
+                              "missing_reason": "INSUFFICIENT_INPUT",
+                              "period_status": "COMPLETE",
+                              "quality_flags": [],
+                              "sample_count": "0",
+                              "source_keys": ["APT_SALE"],
+                              "lineage": {
+                                "publication_id": "85",
+                                "dataset_version": "104",
+                                "metric_version": "price-v1",
+                                "boundary_version": "boundary-2025q4-v1",
+                                "spatial_basis": "HISTORICAL",
+                                "as_of_at": "2026-03-15T00:00:00Z",
+                                "published_at": "2026-03-16T00:00:00Z"
+                              }
+                            },
+                            {
+                              "period": "2025Q4",
+                              "metric_code": "transaction_count",
+                              "unit": "COUNT",
+                              "property_type": "APARTMENT",
+                              "value": "0",
+                              "value_status": "DERIVED",
+                              "missing_reason": null,
+                              "period_status": "COMPLETE",
+                              "quality_flags": [],
+                              "sample_count": "0",
+                              "source_keys": ["APT_SALE"],
+                              "lineage": {
+                                "publication_id": "86",
+                                "dataset_version": "104",
+                                "metric_version": "count-v1",
+                                "boundary_version": "boundary-2025q4-v1",
+                                "spatial_basis": "HISTORICAL",
+                                "as_of_at": "2026-03-15T00:00:00Z",
+                                "published_at": "2026-03-16T00:00:00Z"
+                              }
+                            },
+                            {
+                              "period": "2025Q4",
+                              "metric_code": "estimated_sales_krw",
+                              "unit": "KRW",
+                              "industry_code": "COFFEE_DEMO",
+                              "value": null,
+                              "value_status": "MISSING",
+                              "missing_reason": "UNKNOWN",
+                              "period_status": "COMPLETE",
+                              "quality_flags": [],
+                              "source_keys": ["DONG_ESTIMATED_SALES"],
+                              "lineage": {
+                                "publication_id": "87",
+                                "dataset_version": "105",
+                                "metric_version": "sales-v1",
+                                "boundary_version": "boundary-2025q4-v1",
+                                "spatial_basis": "HISTORICAL",
+                                "as_of_at": "2026-03-15T00:00:00Z",
+                                "published_at": "2026-03-16T00:00:00Z"
+                              }
+                            }
+                          ],
+                          "forecasts": [
+                            {
+                              "origin_period": "2025Q4",
+                              "target_period": "2026Q3",
+                              "horizon": 3,
+                              "task": "ML-02",
+                              "property_type": "APARTMENT",
+                              "publication_status": "WITHHELD",
+                              "reason": "MODEL_NOT_APPROVED"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "404": {"$ref": "#/components/responses/Http404"},
+          "409": {"$ref": "#/components/responses/Http409"},
+          "422": {"$ref": "#/components/responses/Http422"},
+          "429": {"$ref": "#/components/responses/Http429"},
+          "500": {"$ref": "#/components/responses/Http500"},
+          "503": {"$ref": "#/components/responses/Http503"}
+        },
+        "x-request-example": "GET /api/v1/comparisons?kind=ADMIN_DONG&ids=42,43&period=2025Q4&property_type=APARTMENT&industry_code=COFFEE_DEMO&forecast_horizon=3"
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "BigIntId": {
+        "type": "string",
+        "pattern": "^[1-9][0-9]{0,18}$",
+        "description": "양의 PostgreSQL BIGINT 문자열 (최대 9223372036854775807). 공개 식별자는 불투명하게 취급한다."
+      },
+      "BigIntText": {
+        "type": "string",
+        "pattern": "^(0|-?[1-9][0-9]{0,18})$",
+        "description": "부호 있는 PostgreSQL BIGINT 십진 문자열. 지수/구분자 및 범위 초과 금지."
+      },
+      "DecimalText": {
+        "type": "string",
+        "pattern": "^-?(0|[1-9][0-9]*)(\\.[0-9]+)?$",
+        "description": "NUMERIC의 정확한 십진 문자열. 지수, 쉼표, NaN, Infinity 없음."
+      },
+      "Quarter": {"type": "string","pattern": "^(?!0000)[0-9]{4}Q[1-4]$","description": "KST 달력 분기 (YYYYQ1 … YYYYQ4)."},
+      "Error": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["code","message","request_id"],
+        "properties": {
+          "code": {
+            "type": "string",
+            "enum": [
+              "INVALID_REQUEST",
+              "CURSOR_SCOPE_MISMATCH",
+              "RESOURCE_NOT_FOUND",
+              "CONTEXT_STALE",
+              "BOUNDARY_VERSION_MISMATCH",
+              "COMPARISON_INCOMPATIBLE",
+              "RATE_LIMITED",
+              "SERVICE_UNAVAILABLE",
+              "INTERNAL_ERROR"
+            ]
+          },
+          "message": {"type": "string","minLength": 1},
+          "request_id": {"type": "string","minLength": 1}
+        }
+      },
+      "Lineage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "publication_id",
+          "dataset_version",
+          "metric_version",
+          "boundary_version",
+          "spatial_basis",
+          "as_of_at",
+          "published_at"
+        ],
+        "properties": {
+          "publication_id": {"$ref": "#/components/schemas/BigIntId"},
+          "dataset_version": {"$ref": "#/components/schemas/BigIntId"},
+          "metric_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+          "boundary_version": {"oneOf":[{"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},{"type": "null"}]},
+          "spatial_basis": {"oneOf":[{"type": "string","enum":["HISTORICAL","HARMONIZED"]},{"type": "null"}]},
+          "as_of_at": {"type": "string","format": "date-time"},
+          "published_at": {"type": "string","format": "date-time"}
+        },
+        "description": "공개 출처 참조. 관측은 게시 결과 Dataset, 배치 예측은 해당 실행의 게시와 입력 Dataset. 서로 다른 지표에는 각자의 refs를 둔다."
+      },
+      "Metric": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "period",
+              "metric_code",
+              "unit",
+              "period_status",
+              "quality_flags",
+              "source_keys",
+              "lineage",
+              "value_status",
+              "value",
+              "missing_reason"
+            ],
+            "properties": {
+              "period": {"$ref": "#/components/schemas/Quarter"},
+              "metric_code": {"type": "string","pattern": "^[a-z][a-z0-9]*(?:_[a-z0-9]+)*$","maxLength": 96},
+              "unit": {"type": "string","enum":["KRW","KRW/m2","KRW/month","COUNT","RATIO","PP","M2","M","SECOND"]},
+              "property_type": {"type": "string","enum":["APARTMENT","OFFICETEL","ROW_MULTIFAMILY"]},
+              "industry_code": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "period_status": {"type": "string","enum":["COMPLETE","PARTIAL","UNKNOWN"]},
+              "quality_flags": {"type": "array","items":{"type": "string","enum":["LOW_SAMPLE","PARTIAL"]},"uniqueItems": true},
+              "sample_count": {"oneOf":[{"type": "string","pattern": "^(0|[1-9][0-9]{0,18})$"},{"type": "null"}]},
+              "source_keys": {"type": "array","items":{"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},"uniqueItems": true},
+              "lineage": {"$ref": "#/components/schemas/Lineage"},
+              "value_status": {"const": "OBSERVED"},
+              "value": {"$ref": "#/components/schemas/DecimalText"},
+              "missing_reason": {"type": "null"},
+              "coverage": {"$ref": "#/components/schemas/Coverage"}
+            },
+            "allOf": [
+              {"if":{"properties":{"period_status":{"const": "PARTIAL"}}},"then":{"required":["coverage"]}},
+              {
+                "if": {"properties":{"unit":{"const": "COUNT"}}},
+                "then": {"properties":{"value":{"type": "string","pattern": "^(0|[1-9][0-9]{0,18})$"}}}
+              }
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "period",
+              "metric_code",
+              "unit",
+              "period_status",
+              "quality_flags",
+              "source_keys",
+              "lineage",
+              "value_status",
+              "value",
+              "missing_reason"
+            ],
+            "properties": {
+              "period": {"$ref": "#/components/schemas/Quarter"},
+              "metric_code": {"type": "string","pattern": "^[a-z][a-z0-9]*(?:_[a-z0-9]+)*$","maxLength": 96},
+              "unit": {"type": "string","enum":["KRW","KRW/m2","KRW/month","COUNT","RATIO","PP","M2","M","SECOND"]},
+              "property_type": {"type": "string","enum":["APARTMENT","OFFICETEL","ROW_MULTIFAMILY"]},
+              "industry_code": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "period_status": {"type": "string","enum":["COMPLETE","PARTIAL","UNKNOWN"]},
+              "quality_flags": {"type": "array","items":{"type": "string","enum":["LOW_SAMPLE","PARTIAL"]},"uniqueItems": true},
+              "sample_count": {"oneOf":[{"type": "string","pattern": "^(0|[1-9][0-9]{0,18})$"},{"type": "null"}]},
+              "source_keys": {"type": "array","items":{"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},"uniqueItems": true},
+              "lineage": {"$ref": "#/components/schemas/Lineage"},
+              "value_status": {"const": "DERIVED"},
+              "value": {"$ref": "#/components/schemas/DecimalText"},
+              "missing_reason": {"type": "null"},
+              "coverage": {"$ref": "#/components/schemas/Coverage"}
+            },
+            "allOf": [
+              {"if":{"properties":{"period_status":{"const": "PARTIAL"}}},"then":{"required":["coverage"]}},
+              {
+                "if": {"properties":{"unit":{"const": "COUNT"}}},
+                "then": {"properties":{"value":{"type": "string","pattern": "^(0|[1-9][0-9]{0,18})$"}}}
+              }
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "period",
+              "metric_code",
+              "unit",
+              "period_status",
+              "quality_flags",
+              "source_keys",
+              "lineage",
+              "value_status",
+              "value",
+              "missing_reason"
+            ],
+            "properties": {
+              "period": {"$ref": "#/components/schemas/Quarter"},
+              "metric_code": {"type": "string","pattern": "^[a-z][a-z0-9]*(?:_[a-z0-9]+)*$","maxLength": 96},
+              "unit": {"type": "string","enum":["KRW","KRW/m2","KRW/month","COUNT","RATIO","PP","M2","M","SECOND"]},
+              "property_type": {"type": "string","enum":["APARTMENT","OFFICETEL","ROW_MULTIFAMILY"]},
+              "industry_code": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "period_status": {"type": "string","enum":["COMPLETE","PARTIAL","UNKNOWN"]},
+              "quality_flags": {"type": "array","items":{"type": "string","enum":["LOW_SAMPLE","PARTIAL"]},"uniqueItems": true},
+              "sample_count": {"oneOf":[{"type": "string","pattern": "^(0|[1-9][0-9]{0,18})$"},{"type": "null"}]},
+              "source_keys": {"type": "array","items":{"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},"uniqueItems": true},
+              "lineage": {
+                "oneOf": [{"$ref": "#/components/schemas/Lineage"},{"type": "null"}],
+                "description": "현재 게시 근거가 있을 때 필수 값. 자료 미확보/공개 불가면 null일 수 있다."
+              },
+              "value_status": {"const": "MISSING"},
+              "value": {"type": "null"},
+              "missing_reason": {
+                "type": "string",
+                "enum": ["UNKNOWN","NOT_PUBLISHED","OUT_OF_COVERAGE","SOURCE_NULL","COLLECTION_FAILED","JOIN_FAILED","INVALID_VALUE","SUPPRESSED","INSUFFICIENT_INPUT"]
+              },
+              "coverage": {"$ref": "#/components/schemas/Coverage"}
+            },
+            "allOf": [{"if":{"properties":{"period_status":{"const": "PARTIAL"}}},"then":{"required":["coverage"]}}]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "period",
+              "metric_code",
+              "unit",
+              "period_status",
+              "quality_flags",
+              "source_keys",
+              "lineage",
+              "value_status",
+              "value",
+              "missing_reason"
+            ],
+            "properties": {
+              "period": {"$ref": "#/components/schemas/Quarter"},
+              "metric_code": {"type": "string","pattern": "^[a-z][a-z0-9]*(?:_[a-z0-9]+)*$","maxLength": 96},
+              "unit": {"type": "string","enum":["KRW","KRW/m2","KRW/month","COUNT","RATIO","PP","M2","M","SECOND"]},
+              "property_type": {"type": "string","enum":["APARTMENT","OFFICETEL","ROW_MULTIFAMILY"]},
+              "industry_code": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "period_status": {"type": "string","enum":["COMPLETE","PARTIAL","UNKNOWN"]},
+              "quality_flags": {"type": "array","items":{"type": "string","enum":["LOW_SAMPLE","PARTIAL"]},"uniqueItems": true},
+              "sample_count": {"oneOf":[{"type": "string","pattern": "^(0|[1-9][0-9]{0,18})$"},{"type": "null"}]},
+              "source_keys": {"type": "array","items":{"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},"uniqueItems": true},
+              "lineage": {
+                "oneOf": [{"$ref": "#/components/schemas/Lineage"},{"type": "null"}],
+                "description": "현재 게시 근거가 있을 때 필수 값. 자료 미확보/공개 불가면 null일 수 있다."
+              },
+              "value_status": {"const": "NOT_APPLICABLE"},
+              "value": {"type": "null"},
+              "missing_reason": {"type": "null"},
+              "coverage": {"$ref": "#/components/schemas/Coverage"}
+            },
+            "allOf": [{"if":{"properties":{"period_status":{"const": "PARTIAL"}}},"then":{"required":["coverage"]}}]
+          }
+        ]
+      },
+      "Explanation": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["feature_code","direction"],
+        "properties": {
+          "feature_code": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+          "direction": {"type": "string","enum":["INCREASE","DECREASE","NEUTRAL"]}
+        }
+      },
+      "Forecast": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "origin_period",
+              "target_period",
+              "horizon",
+              "task",
+              "unit",
+              "value",
+              "prediction_id",
+              "prediction_run_id",
+              "model_version",
+              "feature_version",
+              "label_version",
+              "as_of_at",
+              "predicted_at",
+              "lineage",
+              "property_type",
+              "publication_status",
+              "uncertainty",
+              "explanation"
+            ],
+            "properties": {
+              "origin_period": {"$ref": "#/components/schemas/Quarter"},
+              "target_period": {"$ref": "#/components/schemas/Quarter"},
+              "horizon": {"type": "integer","minimum": 1,"maximum": 4},
+              "task": {"const": "ML-02"},
+              "unit": {"const": "RATIO"},
+              "value": {"$ref": "#/components/schemas/DecimalText"},
+              "prediction_id": {"$ref": "#/components/schemas/BigIntId"},
+              "prediction_run_id": {"type": "string","format": "uuid"},
+              "model_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "feature_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "label_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "as_of_at": {"type": "string","format": "date-time"},
+              "predicted_at": {"type": "string","format": "date-time"},
+              "lineage": {"$ref": "#/components/schemas/Lineage"},
+              "property_type": {"type": "string","enum":["APARTMENT","OFFICETEL","ROW_MULTIFAMILY"]},
+              "publication_status": {"const": "PUBLISHED"},
+              "uncertainty": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["lower","upper","level"],
+                    "properties": {
+                      "lower": {"$ref": "#/components/schemas/DecimalText"},
+                      "upper": {"$ref": "#/components/schemas/DecimalText"},
+                      "level": {"type": "string","pattern": "^(0(\\.[0-9]+)?|1(\\.0+)?)$"}
+                    }
+                  },
+                  {"type": "null"}
+                ]
+              },
+              "explanation": {"type": "array","items":{"$ref": "#/components/schemas/Explanation"}}
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "origin_period",
+              "target_period",
+              "horizon",
+              "task",
+              "unit",
+              "value",
+              "prediction_id",
+              "prediction_run_id",
+              "model_version",
+              "feature_version",
+              "label_version",
+              "as_of_at",
+              "predicted_at",
+              "lineage",
+              "industry_scope",
+              "publication_status",
+              "uncertainty",
+              "explanation"
+            ],
+            "properties": {
+              "origin_period": {"$ref": "#/components/schemas/Quarter"},
+              "target_period": {"$ref": "#/components/schemas/Quarter"},
+              "horizon": {"type": "integer","minimum": 1,"maximum": 4},
+              "task": {"const": "ML-03"},
+              "unit": {"const": "RATIO"},
+              "value": {"type": "string","pattern": "^(0(\\.[0-9]+)?|1(\\.0+)?)$"},
+              "prediction_id": {"$ref": "#/components/schemas/BigIntId"},
+              "prediction_run_id": {"type": "string","format": "uuid"},
+              "model_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "feature_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "label_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "as_of_at": {"type": "string","format": "date-time"},
+              "predicted_at": {"type": "string","format": "date-time"},
+              "lineage": {"$ref": "#/components/schemas/Lineage"},
+              "industry_scope": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "publication_status": {"const": "PUBLISHED"},
+              "uncertainty": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["lower","upper","level"],
+                    "properties": {
+                      "lower": {"type": "string","pattern": "^(0(\\.[0-9]+)?|1(\\.0+)?)$"},
+                      "upper": {"type": "string","pattern": "^(0(\\.[0-9]+)?|1(\\.0+)?)$"},
+                      "level": {"type": "string","pattern": "^(0(\\.[0-9]+)?|1(\\.0+)?)$"}
+                    }
+                  },
+                  {"type": "null"}
+                ]
+              },
+              "explanation": {"type": "array","items":{"$ref": "#/components/schemas/Explanation"}}
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["origin_period","target_period","horizon","task","publication_status","reason"],
+            "properties": {
+              "origin_period": {"$ref": "#/components/schemas/Quarter"},
+              "target_period": {"$ref": "#/components/schemas/Quarter"},
+              "horizon": {"type": "integer","minimum": 1,"maximum": 4},
+              "task": {"type": "string","enum":["ML-02","ML-03"]},
+              "property_type": {"type": "string","enum":["APARTMENT","OFFICETEL","ROW_MULTIFAMILY"]},
+              "industry_scope": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "publication_status": {"const": "WITHHELD"},
+              "reason": {
+                "type": "string",
+                "enum": ["DATA_UNAVAILABLE","INSUFFICIENT_SAMPLE","QUALITY_FAILED","MODEL_NOT_APPROVED","PIT_UNVERIFIED","OUT_OF_SCOPE","LICENSE_RESTRICTED","VERSION_INCOMPATIBLE"]
+              }
+            },
+            "oneOf": [
+              {"properties":{"task":{"const": "ML-02"}},"required":["property_type"],"not":{"required":["industry_scope"]}},
+              {"properties":{"task":{"const": "ML-03"}},"required":["industry_scope"],"not":{"required":["property_type"]}}
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["origin_period","target_period","horizon","task","publication_status","reason"],
+            "properties": {
+              "origin_period": {"$ref": "#/components/schemas/Quarter"},
+              "target_period": {"$ref": "#/components/schemas/Quarter"},
+              "horizon": {"type": "integer","minimum": 1,"maximum": 4},
+              "task": {"type": "string","enum":["ML-02","ML-03"]},
+              "property_type": {"type": "string","enum":["APARTMENT","OFFICETEL","ROW_MULTIFAMILY"]},
+              "industry_scope": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "publication_status": {"const": "WITHDRAWN"},
+              "reason": {"const": "MODEL_REVOKED"}
+            },
+            "oneOf": [
+              {"properties":{"task":{"const": "ML-02"}},"required":["property_type"],"not":{"required":["industry_scope"]}},
+              {"properties":{"task":{"const": "ML-03"}},"required":["industry_scope"],"not":{"required":["property_type"]}}
+            ]
+          }
+        ],
+        "description": "Value/interval/explanation fields only exist on PUBLISHED. For WITHHELD and WITHDRAWN both numeric and derived payload fields are structurally forbidden."
+      },
+      "Position": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "prefixItems": [{"type": "number","minimum": -180,"maximum": 180},{"type": "number","minimum": -90,"maximum": 90}],
+        "items": false
+      },
+      "Point": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type","coordinates"],
+        "properties": {"type":{"const": "Point"},"coordinates":{"$ref": "#/components/schemas/Position"}}
+      },
+      "Polygon": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type","coordinates"],
+        "properties": {
+          "type": {"const": "Polygon"},
+          "coordinates": {
+            "type": "array",
+            "items": {"type": "array","items":{"$ref": "#/components/schemas/Position"},"minItems": 4},
+            "minItems": 1
+          }
+        }
+      },
+      "MultiPolygon": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type","coordinates"],
+        "properties": {
+          "type": {"const": "MultiPolygon"},
+          "coordinates": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {"type": "array","items":{"$ref": "#/components/schemas/Position"},"minItems": 4},
+              "minItems": 1
+            },
+            "minItems": 1
+          }
+        }
+      },
+      "MapFeature": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type","id","geometry","properties"],
+        "properties": {
+          "type": {"const": "Feature"},
+          "id": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+          "geometry": {
+            "oneOf": [
+              {"$ref": "#/components/schemas/Point"},
+              {"$ref": "#/components/schemas/Polygon"},
+              {"$ref": "#/components/schemas/MultiPolygon"}
+            ]
+          },
+          "properties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["subject_id","kind","name","feature_id"],
+            "properties": {
+              "subject_id": {"$ref": "#/components/schemas/BigIntId"},
+              "kind": {"type": "string","enum":["CITY","DISTRICT","ADMIN_DONG","COMMERCIAL_DISTRICT","PROPERTY"]},
+              "name": {"type": "string","minLength": 1},
+              "feature_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$",
+                "description": "Feature.id와 같은 타입 접두어 ID. Next.js 정적 경계와 MapLibre promoteId가 동일 값을 사용한다."
+              }
+            }
+          }
+        }
+      },
+      "BoundaryAsset": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["boundary_version","spatial_basis","level","href"],
+        "properties": {
+          "boundary_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+          "spatial_basis": {"type": "string","enum":["HISTORICAL","HARMONIZED"]},
+          "level": {"type": "string","enum":["CITY","DISTRICT","ADMIN_DONG"]},
+          "href": {"type": "string","pattern": "^/(?!/).+\\.geojson$","description": "Next.js 웹 origin 기준 경로 (외부 타일이 아님)."}
+        }
+      },
+      "StaticBoundaries": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type","boundary_version","spatial_basis","features"],
+        "properties": {
+          "type": {"const": "FeatureCollection"},
+          "boundary_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+          "spatial_basis": {"type": "string","enum":["HISTORICAL","HARMONIZED"]},
+          "features": {"type": "array","items":{"$ref": "#/components/schemas/MapFeature"}}
+        }
+      },
+      "MapObjects": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type","boundary_version","spatial_basis","features","next_cursor"],
+        "properties": {
+          "type": {"const": "FeatureCollection"},
+          "boundary_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+          "spatial_basis": {"type": "string","enum":["HISTORICAL","HARMONIZED"]},
+          "features": {"type": "array","items":{"$ref": "#/components/schemas/MapFeature"}},
+          "next_cursor": {"oneOf":[{"type": "string","minLength": 1,"maxLength": 512},{"type": "null"}]}
+        }
+      },
+      "RegionSearch": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["items","boundary_version","next_cursor"],
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["subject_id","kind","name","district_name","position","feature_id"],
+              "properties": {
+                "subject_id": {"$ref": "#/components/schemas/BigIntId"},
+                "kind": {"type": "string","enum":["DISTRICT","ADMIN_DONG"]},
+                "name": {"type": "string","minLength": 1},
+                "district_name": {"oneOf":[{"type": "string","minLength": 1},{"type": "null"}]},
+                "position": {"oneOf":[{"$ref": "#/components/schemas/Position"},{"type": "null"}]},
+                "feature_id": {"oneOf":[{"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},{"type": "null"}]}
+              }
+            }
+          },
+          "boundary_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+          "next_cursor": {"oneOf":[{"type": "string","minLength": 1,"maxLength": 512},{"type": "null"}]}
+        }
+      },
+      "MapMetrics": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["period","boundary_version","spatial_basis","context","entries","metric_code"],
+        "properties": {
+          "period": {"$ref": "#/components/schemas/Quarter"},
+          "boundary_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+          "spatial_basis": {"type": "string","enum":["HISTORICAL","HARMONIZED"]},
+          "context": {"type": "string","minLength": 1,"maxLength": 512,"description": "값을 재조회하기 위한 현재 공간·관측 문맥. 예측 조회는 항상 현재 승인 재검증."},
+          "entries": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["subject_id","feature_id","metric"],
+              "properties": {
+                "subject_id": {"$ref": "#/components/schemas/BigIntId"},
+                "feature_id": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+                "metric": {"oneOf":[{"$ref": "#/components/schemas/Metric"},{"$ref": "#/components/schemas/Forecast"}]}
+              },
+              "description": "metric 단일 지표 코드와 기간·범위는 요청과 일치. 각 feature_id는 같은 표시 경계 에셋의 ID."
+            }
+          },
+          "metric_code": {"type": "string","pattern": "^[a-z][a-z0-9]*(?:_[a-z0-9]+)*$"}
+        }
+      },
+      "Subject": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["subject_id","kind","name","location","geometry_status"],
+        "properties": {
+          "subject_id": {"$ref": "#/components/schemas/BigIntId"},
+          "kind": {"type": "string","enum":["DISTRICT","ADMIN_DONG","COMMERCIAL_DISTRICT","PROPERTY"]},
+          "name": {"type": "string","minLength": 1},
+          "location": {"oneOf":[{"$ref": "#/components/schemas/Position"},{"type": "null"}]},
+          "geometry_status": {"type": "string","enum":["VALID","REPAIRED","INVALID","REPAIR_FAILED","MISSING","PENDING"]}
+        },
+        "oneOf": [
+          {"properties":{"geometry_status":{"enum":["VALID","REPAIRED"]}}},
+          {
+            "properties": {"geometry_status":{"enum":["INVALID","REPAIR_FAILED","MISSING","PENDING"]},"location":{"type": "null"}}
+          }
+        ]
+      },
+      "Detail": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["subject","period","view","context","metrics","series","cross_market"],
+        "properties": {
+          "subject": {"$ref": "#/components/schemas/Subject"},
+          "period": {"$ref": "#/components/schemas/Quarter"},
+          "view": {"type": "string","enum":["summary","detail"]},
+          "context": {"type": "string","minLength": 1,"maxLength": 512},
+          "metrics": {"type": "array","items":{"$ref": "#/components/schemas/Metric"}},
+          "series": {
+            "type": "array",
+            "items": {"$ref": "#/components/schemas/Metric"},
+            "description": "summary: 빈 배열. detail: 기간 및 지표별로 분기 공백을 유지한 시계열."
+          },
+          "cross_market": {"type": "array","items":{"$ref": "#/components/schemas/CrossMarketAnalysis"}}
+        }
+      },
+      "SalePage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["context","period","items","next_cursor","availability","reason"],
+        "properties": {
+          "context": {"type": "string","minLength": 1,"maxLength": 512},
+          "period": {"$ref": "#/components/schemas/Quarter"},
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["sale_id","contract_date","sale_price_krw","exclusive_area_m2","floor","lineage"],
+              "properties": {
+                "sale_id": {"$ref": "#/components/schemas/BigIntId"},
+                "contract_date": {"type": "string","format": "date"},
+                "sale_price_krw": {"$ref": "#/components/schemas/BigIntText","description": "유효 매매 가격 KRW. 양수 BIGINT."},
+                "exclusive_area_m2": {"$ref": "#/components/schemas/DecimalText"},
+                "floor": {"oneOf":[{"type": "integer","minimum": -999,"maximum": 999},{"type": "null"}]},
+                "lineage": {"$ref": "#/components/schemas/Lineage","description": "원천 관측과 정제된 유효 매매의 게시 참조. 수집 내부 경로와 계보 원본을 반환하지 않는다."}
+              }
+            }
+          },
+          "next_cursor": {"oneOf":[{"type": "string","minLength": 1,"maxLength": 512},{"type": "null"}]},
+          "availability": {
+            "type": "string",
+            "enum": ["AVAILABLE","WITHHELD"],
+            "description": "AVAILABLE이면 reason=null, WITHHELD면 items=[], next_cursor=null 및 reason 필수."
+          },
+          "reason": {
+            "oneOf": [{"type": "string","enum":["DATA_UNAVAILABLE","LICENSE_RESTRICTED","QUALITY_FAILED"]},{"type": "null"}]
+          }
+        },
+        "oneOf": [
+          {"properties":{"availability":{"const": "AVAILABLE"},"reason":{"type": "null"}}},
+          {
+            "properties": {
+              "availability": {"const": "WITHHELD"},
+              "items": {"maxItems": 0},
+              "next_cursor": {"type": "null"},
+              "reason": {"enum":["DATA_UNAVAILABLE","LICENSE_RESTRICTED","QUALITY_FAILED"]}
+            }
+          }
+        ]
+      },
+      "ForecastResponse": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["subject_id","items"],
+        "properties": {
+          "subject_id": {"$ref": "#/components/schemas/BigIntId"},
+          "items": {"type": "array","items":{"$ref": "#/components/schemas/Forecast"},"maxItems": 4,"minItems": 1}
+        }
+      },
+      "EstimateRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["property_type","region_id","exclusive_area_m2","floor","construction_year"],
+        "properties": {
+          "property_type": {"type": "string","enum":["APARTMENT","OFFICETEL","ROW_MULTIFAMILY"]},
+          "region_id": {"$ref": "#/components/schemas/BigIntId"},
+          "exclusive_area_m2": {"type": "string","pattern": "^([1-9][0-9]*(\\.[0-9]+)?|0\\.[0-9]*[1-9][0-9]*)$"},
+          "floor": {"type": "integer","minimum": -999,"maximum": 999},
+          "construction_year": {"type": "integer","minimum": 1800,"maximum": 2200},
+          "property_id": {"$ref": "#/components/schemas/BigIntId"}
+        },
+        "description": "실시간 ML-01 요청. 면적은 양수, 준공연도는 미래 불가, 선택 property_id와 지역/유형이 검증되어야 한다. 최종 필수 입력은 승인 모델 서명과 일치해야 한다."
+      },
+      "EstimateResponse": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "task",
+              "publication_status",
+              "property_type",
+              "unit",
+              "value",
+              "request_prediction_id",
+              "model_version",
+              "feature_version",
+              "as_of_at",
+              "predicted_at",
+              "publication_id",
+              "uncertainty",
+              "explanation",
+              "label_version"
+            ],
+            "properties": {
+              "task": {"const": "ML-01"},
+              "publication_status": {"const": "PUBLISHED"},
+              "property_type": {"type": "string","enum":["APARTMENT","OFFICETEL","ROW_MULTIFAMILY"]},
+              "unit": {"const": "KRW"},
+              "value": {"$ref": "#/components/schemas/BigIntText","description": "유효 추정 매매 가격 KRW. 양수 BIGINT."},
+              "request_prediction_id": {"type": "string","format": "uuid"},
+              "model_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "feature_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"},
+              "as_of_at": {"type": "string","format": "date-time"},
+              "predicted_at": {"type": "string","format": "date-time"},
+              "publication_id": {"$ref": "#/components/schemas/BigIntId"},
+              "uncertainty": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["lower","upper","level"],
+                    "properties": {
+                      "lower": {"$ref": "#/components/schemas/BigIntText"},
+                      "upper": {"$ref": "#/components/schemas/BigIntText"},
+                      "level": {"type": "string","pattern": "^(0(\\.[0-9]+)?|1(\\.0+)?)$"}
+                    }
+                  },
+                  {"type": "null"}
+                ]
+              },
+              "explanation": {"type": "array","items":{"$ref": "#/components/schemas/Explanation"}},
+              "label_version": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"}
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["task","publication_status","property_type","reason"],
+            "properties": {
+              "task": {"const": "ML-01"},
+              "publication_status": {"const": "WITHHELD"},
+              "property_type": {"type": "string","enum":["APARTMENT","OFFICETEL","ROW_MULTIFAMILY"]},
+              "reason": {
+                "type": "string",
+                "enum": ["DATA_UNAVAILABLE","INSUFFICIENT_SAMPLE","QUALITY_FAILED","MODEL_NOT_APPROVED","PIT_UNVERIFIED","OUT_OF_SCOPE","LICENSE_RESTRICTED","VERSION_INCOMPATIBLE"]
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["task","publication_status","property_type","reason"],
+            "properties": {
+              "task": {"const": "ML-01"},
+              "publication_status": {"const": "WITHDRAWN"},
+              "property_type": {"type": "string","enum":["APARTMENT","OFFICETEL","ROW_MULTIFAMILY"]},
+              "reason": {"const": "MODEL_REVOKED"}
+            }
+          }
+        ],
+        "description": "ML-01 exact scope/type; withheld or withdrawn contains status and public reason only."
+      },
+      "Comparison": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kind","period","context","items"],
+        "properties": {
+          "kind": {"type": "string","enum":["ADMIN_DONG","COMMERCIAL_DISTRICT","PROPERTY"]},
+          "period": {"$ref": "#/components/schemas/Quarter"},
+          "context": {"type": "string","minLength": 1,"maxLength": 512},
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["subject_id","name","metrics","forecasts"],
+              "properties": {
+                "subject_id": {"$ref": "#/components/schemas/BigIntId"},
+                "name": {"type": "string","minLength": 1},
+                "metrics": {"type": "array","items":{"$ref": "#/components/schemas/Metric"}},
+                "forecasts": {"type": "array","items":{"$ref": "#/components/schemas/Forecast"},"maxItems": 4}
+              }
+            },
+            "minItems": 2,
+            "maxItems": 3
+          }
+        }
+      },
+      "BoundaryAssets": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["items"],
+        "properties": {"items":{"type": "array","items":{"$ref": "#/components/schemas/BoundaryAsset"}}}
+      },
+      "AnalysisWindow": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "start_period": {"$ref": "#/components/schemas/Quarter"},
+          "end_period": {"$ref": "#/components/schemas/Quarter"},
+          "sample_count": {"type": "string","pattern": "^(0|[1-9][0-9]{0,18})$"}
+        },
+        "required": ["start_period","end_period","sample_count"]
+      },
+      "CrossMarketAnalysis": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "kind": {"const": "CORRELATION"},
+              "residential_metric": {"type": "string","minLength": 1},
+              "commercial_metric": {"type": "string","minLength": 1},
+              "property_type": {"type": "string","enum":["APARTMENT","OFFICETEL","ROW_MULTIFAMILY"]},
+              "industry_code": {"type": "string","minLength": 1},
+              "method": {"type": "string","enum":["PEARSON","SPEARMAN"]},
+              "window": {"$ref": "#/components/schemas/AnalysisWindow"},
+              "result": {"$ref": "#/components/schemas/Metric"}
+            },
+            "required": ["kind","residential_metric","commercial_metric","property_type","industry_code","method","window","result"]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "kind": {"const": "ABLATION"},
+              "direction": {"type": "string","enum":["RESIDENTIAL_TO_COMMERCIAL","COMMERCIAL_TO_RESIDENTIAL"]},
+              "task": {"type": "string","enum":["ML-01","ML-02","ML-03"]},
+              "window": {"$ref": "#/components/schemas/AnalysisWindow"},
+              "evaluation_id": {"$ref": "#/components/schemas/BigIntId"},
+              "baseline": {"$ref": "#/components/schemas/Metric"},
+              "augmented": {"$ref": "#/components/schemas/Metric"}
+            },
+            "required": ["kind","direction","task","window","evaluation_id","baseline","augmented"]
+          }
+        ]
+      },
+      "Coverage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["basis","observed_count","expected_count"],
+        "properties": {
+          "basis": {"type": "string","minLength": 1},
+          "observed_count": {"type": "string","pattern": "^(0|[1-9][0-9]{0,18})$"},
+          "expected_count": {"oneOf":[{"type": "string","pattern": "^(0|[1-9][0-9]{0,18})$"},{"type": "null"}]}
+        }
+      }
+    },
+    "parameters": {
+      "period": {
+        "name": "period",
+        "in": "query",
+        "description": "KST 달력 기준 분기.",
+        "required": true,
+        "schema": {"$ref": "#/components/schemas/Quarter"}
+      },
+      "boundary": {
+        "name": "boundary_version",
+        "in": "query",
+        "description": "요청이 기대하는 경계 버전. 생략하면 해당 기간/지표의 제공 가능 기준.",
+        "schema": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"}
+      },
+      "boundaryRequired": {
+        "name": "boundary_version",
+        "in": "query",
+        "description": "요청 대상 경계 버전.",
+        "required": true,
+        "schema": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"}
+      },
+      "property": {
+        "name": "property_type",
+        "in": "query",
+        "description": "주거 지표에 적용할 단일 부동산 유형. M01은 APARTMENT.",
+        "schema": {"type": "string","enum":["APARTMENT","OFFICETEL","ROW_MULTIFAMILY"]}
+      },
+      "industry": {
+        "name": "industry_code",
+        "in": "query",
+        "description": "표준 단일 업종 코드. M01 다중 업종 합산 금지.",
+        "schema": {"type": "string","pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]{0,79}$"}
+      },
+      "context": {
+        "name": "context",
+        "in": "query",
+        "description": "서버가 반환한 기존 관측/공간 조회 문맥. 호환 검증 용도이며 비활성본 접근권이 아니다.",
+        "schema": {"type": "string","minLength": 1,"maxLength": 512}
+      },
+      "limit": {
+        "name": "limit",
+        "in": "query",
+        "description": "페이지 크기 (기본 30, 최대 100).",
+        "schema": {"type": "integer","minimum": 1,"maximum": 100,"default": 30},
+        "example": 30
+      },
+      "cursor": {
+        "name": "cursor",
+        "in": "query",
+        "description": "같은 필터 및 게시/경계 버전에서 받은 불투명 다음 페이지 커서.",
+        "schema": {"type": "string","minLength": 1,"maxLength": 512}
+      },
+      "subjectId": {
+        "name": "id",
+        "in": "path",
+        "description": "해당 유형의 공개 문자열 ID.",
+        "required": true,
+        "schema": {"$ref": "#/components/schemas/BigIntId"}
+      },
+      "kind": {
+        "name": "kind",
+        "in": "path",
+        "description": "대상의 자료 단위.",
+        "required": true,
+        "schema": {"type": "string","enum":["DISTRICT","ADMIN_DONG","COMMERCIAL_DISTRICT","PROPERTY"]}
+      },
+      "zoom": {
+        "name": "zoom",
+        "in": "query",
+        "description": "지도 확대 수준. 확대별 렌더링 정책 및 적용 한도는 후속 실측.",
+        "required": true,
+        "schema": {"type": "number","minimum": 0,"maximum": 24}
+      }
+    },
+    "responses": {
+      "Http404": {
+        "description": "요청 ID 또는 경계 버전이 없습니다.",
+        "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+        "content": {
+          "application/json": {
+            "schema": {"$ref": "#/components/schemas/Error"},
+            "examples": {
+              "example": {"value":{"code": "RESOURCE_NOT_FOUND","message": "요청 ID 또는 경계 버전이 없습니다.","request_id": "req-demo-01"}}
+            }
+          }
+        }
+      },
+      "Http409": {
+        "description": "게시본이 변경되었습니다. 지도를 다시 조회해 주세요.",
+        "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+        "content": {
+          "application/json": {
+            "schema": {"$ref": "#/components/schemas/Error"},
+            "examples": {
+              "example": {"value":{"code": "CONTEXT_STALE","message": "게시본이 변경되었습니다. 지도를 다시 조회해 주세요.","request_id": "req-demo-01"}},
+              "boundary": {"value":{"code": "BOUNDARY_VERSION_MISMATCH","message": "호환되는 지도 경계와 지표 쌍이 없습니다.","request_id": "req-demo-01"}},
+              "comparison": {"value":{"code": "COMPARISON_INCOMPATIBLE","message": "지표 정의 또는 공간 기준이 일치하지 않습니다.","request_id": "req-demo-01"}}
+            }
+          }
+        }
+      },
+      "Http422": {
+        "description": "필터 조합을 확인해 주세요.",
+        "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+        "content": {
+          "application/json": {
+            "schema": {"$ref": "#/components/schemas/Error"},
+            "examples": {
+              "example": {"value":{"code": "INVALID_REQUEST","message": "필터 조합을 확인해 주세요.","request_id": "req-demo-01"}},
+              "cursor": {"value":{"code": "CURSOR_SCOPE_MISMATCH","message": "현재 필터의 페이지 커서가 아닙니다.","request_id": "req-demo-01"}}
+            }
+          }
+        }
+      },
+      "Http429": {
+        "description": "잠시 후 다시 시도해 주세요.",
+        "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+        "content": {
+          "application/json": {
+            "schema": {"$ref": "#/components/schemas/Error"},
+            "examples": {"example":{"value":{"code": "RATE_LIMITED","message": "잠시 후 다시 시도해 주세요.","request_id": "req-demo-01"}}}
+          }
+        }
+      },
+      "Http500": {
+        "description": "일시적 오류가 발생했습니다.",
+        "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+        "content": {
+          "application/json": {
+            "schema": {"$ref": "#/components/schemas/Error"},
+            "examples": {"example":{"value":{"code": "INTERNAL_ERROR","message": "일시적 오류가 발생했습니다.","request_id": "req-demo-01"}}}
+          }
+        }
+      },
+      "Http503": {
+        "description": "일시적으로 요청을 처리할 수 없습니다.",
+        "headers": {"Cache-Control":{"schema":{"type": "string","const": "no-store"},"description": "게시/승인 재검증 없는 HTTP 재사용 금지."}},
+        "content": {
+          "application/json": {
+            "schema": {"$ref": "#/components/schemas/Error"},
+            "examples": {
+              "example": {"value":{"code": "SERVICE_UNAVAILABLE","message": "일시적으로 요청을 처리할 수 없습니다.","request_id": "req-demo-01"}}
+            }
+          }
+        }
+      }
+    }
+  },
+  "x-contract-examples": {
+    "static_boundaries": {
+      "schema": {"$ref": "#/components/schemas/StaticBoundaries"},
+      "value": {
+        "type": "FeatureCollection",
+        "boundary_version": "boundary-2025q4-v1",
+        "spatial_basis": "HISTORICAL",
+        "features": [
+          {
+            "type": "Feature",
+            "id": "dong-42",
+            "geometry": {"type": "MultiPolygon","coordinates":[[[[127.03,37.54],[127.04,37.54],[127.04,37.55],[127.03,37.54]]]]},
+            "properties": {"subject_id": "42","kind": "ADMIN_DONG","name": "예시행정동","feature_id": "dong-42"}
+          }
+        ]
+      }
+    }
+  }
+}
