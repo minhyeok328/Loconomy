@@ -109,3 +109,11 @@ Source ID 또는 영역별 상세 목록의 항목명을 기록했습니다. 승
 | E-MORT/E-LOAN/E-CPI/E-CCSI · P0 후보/P1 | 한국은행 [ECOS](https://ecos.bok.or.kr/api/) · JSON, 항목별 ID·지역 상세는 [거시 출처](residential-facilities-macro-evidence.md#거시경제-소스와-관측) | 전국 월 제한 응답. 지역 CPI 후보는 지역 표 별도 확인 · R-05~07, X-03/04/06, ML-01/02/03, AN-01 |
 | E-PERMIT/E-START/E-COMPLETE/E-RENT-RATIO · P1 | 국토교통부 [인허가 31](https://stat.molit.go.kr/portal/cate/statMetaView.do?hRsId=31) · [착공 471](https://stat.molit.go.kr/portal/cate/statMetaView.do?hRsId=471) · [준공 468](https://stat.molit.go.kr/portal/cate/statMetaView.do?hRsId=468), 한국부동산원 [연립 전환율 15047774](https://www.data.go.kr/data/15047774/fileData.do) · [오피스텔 전환율 15116742](https://www.data.go.kr/data/15116742/fileData.do) · XLS/CSV | 표·정의 확인. 실제 서울 전환율·공급량 파일 및 아파트 표 ID 검증 대기 · R-05/06/08, X-06, D-04, ML-01/02 |
 | C-CATCHMENT/C-SALES-CATCHMENT/C-SPEND-AREA/C-SPEND-CATCHMENT/C-FACILITY-AREA/C-FACILITY-CATCHMENT/C-APT-AREA/C-APT-CATCHMENT · P2 | 서울신용보증재단 [배후지 OA-22159](https://data.seoul.go.kr/dataList/OA-22159/S/1/datasetView.do), [배후지 매출 OA-15573](https://data.seoul.go.kr/dataList/OA-15573/S/1/datasetView.do), [상권 소비 OA-21278](https://data.seoul.go.kr/dataList/OA-21278/S/1/datasetView.do), [배후지 소비 OA-15571](https://data.seoul.go.kr/dataList/OA-15571/S/1/datasetView.do), [상권 집객 OA-15580](https://data.seoul.go.kr/dataList/OA-15580/S/1/datasetView.do), [배후지 집객 OA-15581](https://data.seoul.go.kr/dataList/OA-15581/S/1/datasetView.do), [상권 아파트 OA-15566](https://data.seoul.go.kr/dataList/OA-15566/S/1/datasetView.do), [배후지 아파트 OA-15574](https://data.seoul.go.kr/dataList/OA-15574/S/1/datasetView.do) · SHP/CSV/API | 파일 미확보. 소득 항목 제공 종료 및 소비 갱신 제한은 [상업 원천 증거](commercial-evidence.md). C-07, X-03/04/06용 후보 · ML-03, AN-01 |
+
+## 초기 기획에서 참고한 추가 출처
+
+다음 링크는 초기 목록을 보존한 것입니다. 해당 링크로부터 확보 여부·데이터 수준·이용 조건은 검증하지 않았으며, 위 목록의 검증된 자료를 대체하지 않습니다.
+
+- [부동산 실거래가 CSV 후보](https://www.data.go.kr/data/3050988/fileData.do)
+- [상권배후지 점포 후보](https://data.seoul.go.kr/dataList/OA-15578/A/1/datasetView.do)
+- [생활인구 후보](https://data.seoul.go.kr/dataList/OA-22178/S/1/datasetView.do)

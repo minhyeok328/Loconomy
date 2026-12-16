@@ -1,5 +1,7 @@
 # 데이터 설계
 
+**Grain(한 행의 단위)**은 표에서 한 줄이 무엇을 나타내는지입니다. 매매 원본의 한 행은 거래 한 건, 분기 집계의 한 행은 행정동·분기·부동산 유형의 조합입니다. **PIT(Point-in-Time)**는 기준일에 실제로 사용할 수 있었던 데이터만 사용하는 원칙입니다. 예를 들어 5월에 공개된 값은 4월 기준 예측에 넣지 않습니다.
+
 ## TASK-003 계약 기준과 구현 범위
 
 2026-12-15 기준 [Data Contract 인덱스](../data/contracts/README.md)의 **01~12 논리 계약이 승인**되었습니다. [07 Aggregation](../data/contracts/aggregation.md) 및 [08~12](../data/contracts/contracts-08-12.md)를 적용하되 모든 Entity·Metadata를 즉시 별도 테이블로 구현하지 않습니다.
