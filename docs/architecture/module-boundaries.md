@@ -1,8 +1,8 @@
 # Loconomy 모듈 경계
 
-**Project Phase 03 · TASK-001-R1 승인 정책 반영본**
+**Project Phase 04 · TASK-001-R1 승인 정책 및 TASK-006 경로·의존 규칙 반영본**
 
-애플리케이션별 책임과 의존성 규칙을 정의합니다. 경로와 인터페이스의 이름은 상세 설계에서 검토할 후보입니다. 시스템의 실행·저장 경계는 [시스템 아키텍처](system-architecture.md), 상태별 흐름과 버전은 [데이터 흐름](data-flow.md)에 정리합니다.
+애플리케이션별 책임과 의존성 규칙을 정의합니다. 경로·공개 의존·데이터 위치의 기준은 [모노레포 구조 명세](repository-layout.md)입니다. 아래 도메인·계층의 책임은 그대로 유지합니다. 시스템의 실행·저장 경계는 [시스템 아키텍처](system-architecture.md), 상태별 흐름과 버전은 [데이터 흐름](data-flow.md)에 정리합니다.
 
 ## 애플리케이션 관계
 
@@ -11,17 +11,20 @@ flowchart LR
     Web["apps/frontend · Next.js"] --> Contract["REST · OpenAPI · JSON과 GeoJSON"]
     Contract --> Backend["apps/backend · FastAPI"]
     Backend --> Shared["packages/loconomy_core · 제한된 공용 계약"]
-    Backend --> Serving["승인 모델 추론 Runtime"]
+    Backend --> Serving["packages/loconomy_inference · 승인 Artifact 추론 Runtime"]
     Serving --> Shared
     ETL["pipelines · ETL CLI"] --> Shared
     ML["ml · 학습과 배치 CLI"] --> Shared
     ML --> Serving
+    Backend --> DB["packages/loconomy_db · 물리 DB 매핑"]
+    ETL --> DB
+    ML --> DB
     ETL --> Handoff["게시 데이터 · Feature 스냅샷 · Manifest"]
     Handoff --> ML
     Handoff --> Backend
 ```
 
-HTTP와 게시 데이터·Artifact 계약이 애플리케이션 사이의 주 인터페이스입니다. API가 참조할 수 있는 ML 추론 Runtime은 전처리·서명 검증·역직렬화·추론에 한정된 패키지 공개 인터페이스입니다. 배치와 실시간 추론이 이를 함께 사용합니다. 구현 위치는 Phase 04에서 결정하되 API가 학습·튜닝·평가·CLI를 import하는 의존성은 허용하지 않습니다.
+HTTP와 게시 데이터·Artifact 계약이 애플리케이션 사이의 주 인터페이스입니다. API가 참조할 수 있는 ML 추론 Runtime은 전처리·서명 검증·역직렬화·추론에 한정된 패키지 공개 인터페이스입니다. 배치와 실시간 추론이 이를 함께 사용합니다. 위 Runtime을 `packages/loconomy_inference`로 분리하고 API가 학습·튜닝·평가·Registry 클라이언트·CLI를 import하는 의존성은 허용하지 않습니다.
 
 ## 프런트엔드
 
@@ -79,9 +82,9 @@ ETL CLI → Orchestration → 단계별 모듈입니다. 단계는 입력·출�
 
 ## 공유 계약과 데이터 접근
 
-| 공통 요소 | 제안 위치와 제한 |
+| 공통 요소 | 소유 위치와 제한 |
 | --- | --- |
-| DB Models | 여러 Python 실행 단위에서 같은 물리 모델을 써야 할 때만 공통 모델 패키지로 추출합니다. Alembic은 스키마의 단일 이력이며 ORM 타입은 서비스·HTTP 계약 바깥으로 노출하지 않습니다. |
+| DB Models | 물리 매핑은 `packages/loconomy_db`에서 공유하되 쿼리와 쓰기 책임은 각 소비 프로세스가 소유합니다. `infra/db/migrations/`는 서비스 DB의 단일 Alembic 이력이며 ORM 타입은 API 응답에 노출하지 않습니다. |
 | Configuration | 공통 설정 타입, 환경 이름, DB 연결 설정 해석만 공유합니다. 앱별 실제 Secret과 실행 기본값은 각 진입점에서 주입합니다. |
 | Domain Types / Data Contracts | 행정 코드, 분기, 공간 식별, 버전 참조, 데이터셋 Manifest와 상태처럼 여러 소비자가 같은 의미로 쓰는 타입을 공유합니다. REST DTO는 백엔드 API 소유입니다. |
 | Feature Definitions | 이름·타입·단위·기준 시점을 정의합니다. 전처리와 계산 로직은 이를 소유한 모듈의 공개 Runtime 또는 계약으로 제공합니다. |
@@ -96,7 +99,7 @@ ETL CLI → Orchestration → 단계별 모듈입니다. 단계는 입력·출�
 | `predictions` | 배치 추론 | API는 게시 버전만 읽습니다. ML-01은 요청 추론 결과를 응답으로 제공하는 초안입니다. |
 | `metadata`·MLflow·Artifact | 실행 소유 작업과 승인·등록 경계 | 실행·모델 버전을 참조할 수 있게 하되 API 응답은 제공 가능한 요약만 포함합니다. |
 
-일반 API는 비동기 연결, ETL·ML은 동기 연결과 별도 풀을 사용합니다. 데이터 계약의 변경은 영향을 받는 생산자와 소비자, 버전 호환 및 재계산 경로를 먼저 확인합니다. 아직 존재하지 않는 실제 디렉터리와 패키지는 상세 단계에서 확정합니다. 공간 병목이 확인되면 Geospatial의 조회 어댑터에서 MVT를 도입할 수 있고, 작업량이 증가하면 실행 인터페이스 뒤에서 스케줄러를 교체할 수 있습니다.
+일반 API는 비동기 연결, ETL·ML은 동기 연결과 별도 풀을 사용합니다. 데이터 계약의 변경은 영향을 받는 생산자와 소비자, 버전 호환 및 재계산 경로를 먼저 확인합니다. 이름과 역할은 TASK-006에서 확정했지만 실제 패키지·설정·마이그레이션 및 의존성 테스트는 아직 구현하지 않았습니다. 공간 병목이 확인되면 Geospatial의 조회 어댑터에서 MVT를 도입할 수 있고, 작업량이 증가하면 실행 인터페이스 뒤에서 스케줄러를 교체할 수 있습니다.
 
 ## MVP 요구사항 추적
 

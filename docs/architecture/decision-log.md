@@ -291,6 +291,18 @@ DEC는 이번 작업의 요구사항 식별자입니다. 결정과 그 근거는
 | 검증 요구사항 | [검수표](../data/schema/validation-strategy.md)의 시점·중복·공간·승인·철회 반례를 구현 단계에 검증합니다. 이 결정은 실제 적재나 모델 승인 기록이 아닙니다. |
 | 관련 문서 | [물리 설계](../data/schema/README.md) · [논리 계약](../data/contracts/README.md) · [데이터 설계](../design/data-design.md) |
 
+## ADR-019
+
+| 항목 | 내용 |
+| --- | --- |
+| Decision ID | ADR-019 |
+| 제목 | TASK-006 모노레포 디렉터리와 공개 의존 방향 |
+| 상태 | **Accepted(설계)** · 2026-12-16 |
+| 결정 | 앱·ETL·ML의 실행 진입점을 분리하고, 공통 계약·DB 물리 매핑·공용 추론 Runtime을 독립 책임으로 둡니다. Python 앱 사이를 직접 import하지 않고 API, 게시 DB, 버전 고정 Snapshot과 Artifact로 연결합니다. |
+| 이유 | FastAPI가 학습·MLflow Registry에 의존하지 않으면서 배치와 같은 전처리·추론을 사용합니다. ORM·Alembic 중복으로 스키마가 갈라지는 것을 막고, 공통 계약에 앱과 쿼리 규칙이 쌓이는 일을 제한합니다. |
+| 후속 | 실행 환경과 테스트/CI는 TASK-007. 원천·모델·배포 Gate는 별도이며 이 결정으로 바뀌지 않습니다. |
+| 근거 | [디렉터리·공개 의존·Git 경계](repository-layout.md) · [검토 기록](repository-layout-review.md) |
+
 ## 기존 문서 검토 결과
 
 | 충돌 또는 기존 증거 | 반영 결과 |
@@ -324,7 +336,7 @@ DEC는 이번 작업의 요구사항 식별자입니다. 결정과 그 근거는
 | 브랜드 색상 | Deferred | Project Phase 04 디자인과 09 검증. 접근성·명암·지도 범례 가독성 |
 | 클라우드 배포·Nginx·CDN | Deferred | Project Phase 10, 전체 로컬 완성 후. 메모리·데이터 크기·응답·추론 실측과 비용 |
 | 물리 ERD | Accepted(설계) | [ADR-018](#adr-018). 구현·실측 항목은 [물리 설계 등록부](../data/schema/decision-register.md)에서 추적 |
-| 상세 REST API/OpenAPI | Deferred | Project Phase 04. 기능별 응답 상태, 호환 비교, 경계·지표·모델 승인 계약 선행 |
-| 최종 디렉터리·패키지 구조 | Deferred | Project Phase 04. 공개 인터페이스와 공통 계약·런타임 의존성 확인 |
+| 상세 REST API/OpenAPI | 완료(설계) | [TASK-005 계약과 검수](../design/api/README.md). 서버·화면 구현 및 모델/게시 승인 검증은 별도 |
+| 최종 디렉터리·패키지 구조 | Accepted(설계) | [ADR-019](#adr-019). 실제 실행 설정·검증은 TASK-007 또는 해당 구현 단계 |
 
 Project Phase 04에서 데이터 계약, 물리 ERD, 상세 REST/OpenAPI, 모노레포 디렉터리·패키지, 개발·테스트 규칙을 설계할 수 있습니다. 원천 증거와 모델 결과로 결정할 사항은 상위 정책과 분리해 후속 검증합니다. Project Phase 03 아키텍처 문서 검토 후 TASK-002 Data Discovery를 완료하고, Project Phase 04 TASK-003 논리 계약을 승인 완료했습니다. 01~12 논리 계약은 ADR-017, TASK-004 물리 설계는 ADR-018을 따릅니다.

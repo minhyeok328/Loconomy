@@ -1,11 +1,16 @@
 # Local data outputs. Keep manifests and shareable profiling results in Git.
 /data/raw/
+/data/staging/
 /data/processed/
 /data/features/
 /data/predictions/
 /data/backups/
 
+# Generated visualization data (source assets remain tracked)
+/apps/frontend/public/boundaries/
+
 # Model binaries and MLflow run data
+/artifacts/
 mlruns/
 mlartifacts/
 *.pkl
@@ -36,12 +41,17 @@ build/
 *.tsbuildinfo
 
 # Test outputs
+/playwright/.cache/
+/playwright/.auth/
+/apps/frontend/playwright/.auth/
+/tests/e2e/playwright/.auth/
 coverage/
 .coverage
 .coverage.*
 htmlcov/
 playwright-report/
 test-results/
+.cache/
 
 # Local environment variables and credentials
 .env

@@ -5,7 +5,7 @@
   <p>주거·상업 시장 연계 데이터 분석 및 AI 예측 플랫폼</p>
 </div>
 
-> **Project Phase 04 — TASK-005 REST API 계약 설계 완료 · TASK-002 원천 부분 검증.** 서울 전체의 아파트 매매·커피/음료 업종 자료로 일부 결합 가능성을 검증했습니다. 그래프의 모델 성능은 가상 예시입니다.
+> **Project Phase 04 — TASK-006 모노레포 구조 설계 완료 · TASK-002 원천 부분 검증.** 서울 전체의 아파트 매매·커피/음료 업종 자료로 일부 결합 가능성을 검증했습니다. 그래프의 모델 성능은 가상 예시입니다.
 
 ## 1. 프로젝트 개요
 
@@ -36,6 +36,7 @@ Loconomy는 서울의 주거 시장과 상업 시장 데이터를 연결해 지�
 - 아키텍처 초안 — [시스템 아키텍처](docs/architecture/system-architecture.md) · [데이터 흐름](docs/architecture/data-flow.md) · [모듈 경계](docs/architecture/module-boundaries.md) · [의사결정 기록](docs/architecture/decision-log.md)
 - TASK-004 · Phase 04 PostgreSQL/PostGIS — [물리 설계 목차](docs/data/schema/README.md) · [ERD](docs/data/schema/physical-erd.md) · [테이블 명세](docs/data/schema/table-specification.md) · [검수표](docs/data/schema/validation-strategy.md)
 - TASK-005 · Phase 04 REST/API — [응답 계약](docs/design/api/README.md) · [OpenAPI](docs/design/api/openapi.json) · [검토 기록](docs/design/api/validation.md)
+- TASK-006 · Phase 04 모노레포 — [구조·책임·의존 규칙](docs/architecture/repository-layout.md) · [검토 기록](docs/architecture/repository-layout-review.md)
 - TASK-003 · Phase 04 Data Contract — [계약 인덱스](docs/data/contracts/README.md) · [확정 계약 01~06](docs/data/contracts/contracts-01-06.md) · [집계 계약 07](docs/data/contracts/aggregation.md) · [확정 계약 08~12](docs/data/contracts/contracts-08-12.md) · [미결정 등록부](docs/data/contracts/decision-register.md)
 - TASK-002 · Phase 04-00 Data Discovery — [출처 카탈로그](docs/data/source-catalog.md) · [원천 스키마](docs/data/source-schema.md) · [데이터 사전](docs/data/data-dictionary.md) · [매핑 초안](docs/data/source-to-target-mapping.md) · [타당성 보고서](docs/data/data-feasibility-report.md) · [프로파일링 Notebook](notebooks/02_source_profiling.ipynb)
 
@@ -247,34 +248,16 @@ Project Phase 06~09는 마일스톤별로 반복하는 작업 영역입니다. �
 
 | Milestone | 버전 | 범위 |
 | --- | --- | --- |
-| 01 · Core Vertical Slice | v0.1 Preview | 서울 전체 아파트 매매와 핵심 업종 3~5개를 연결해 지도·상세·교차 분석을 검증합니다. |
+| 01 · Core Vertical Slice | v0.1 Preview | 서울 전체 아파트 매매와 핵심 업종 3개(한식음식점·미용실·커피-음료)를 연결해 지도·상세·교차 분석을 검증합니다. |
 | 02 · Domain Expansion | v0.5 Preview | 오피스텔·연립/다세대·전월세, 추가 업종·피처, 시장 유형과 시차 분석을 확장합니다. |
 | 03 · MVP Completion | v1.0 | 비교·목적별 지표를 완성하고 33개 기능과 필수 데이터·모델 범위를 로컬에서 검수합니다. |
 
 머신러닝 내부 작업 순서는 **ML Stage**, 프로젝트 단계는 **Project Phase**, 서비스 통합 단위는 **Milestone**으로 표기합니다. 식별자는 작업 `TASK-XXX`, 아키텍처 결정 `ADR-XXX`, 기능 요구사항 `R-XX`·`C-XX`·`X-XX`·`M-XX`·`D-XX`, 머신러닝 과제 `ML-01`~`ML-03`, 분석 과제 `AN-01`을 사용합니다. [마일스톤과 Preview 정책](docs/planning/mvp-scope.md#개발-마일스톤) · [기능별 일정](docs/planning/functional-requirements.md)
 
-## 9. 모노레포 구조 초안
+## 9. 모노레포 구조
 
-```text
-loconomy/
-├── apps/
-│   ├── frontend/           # Next.js
-│   └── backend/            # FastAPI
-├── pipelines/              # 수집·검증·변환·적재
-├── ml/                     # 학습·평가·추론
-├── packages/
-│   └── loconomy_core/      # Python 공통 모듈 후보
-├── assets/
-│   ├── branding/logo.png
-│   └── examples/           # 가상 분석 및 모델 이미지
-├── data/                   # 원본 데이터는 Git에서 제외
-├── notebooks/              # EDA 및 실험
-├── infra/                  # 로컬 컨테이너 환경
-├── docs/
-├── compose.yaml
-└── README.md
-```
+[확정 디렉터리 트리·의존성·저장 규칙](docs/architecture/repository-layout.md)을 구현 기준으로 사용합니다. 현재 추적된 자료는 문서·브랜딩 자산·검토용 데이터 요약·노트북이며, 앱·패키지·실행/테스트 설정은 아직 구성하지 않았습니다.
 
 ## 10. 차별화 목표 및 현재 상태
 
-현재 **Project Phase 04 — 상세 설계**입니다. TASK-003 논리 계약 01~12, TASK-004 물리 설계와 TASK-005 REST/OpenAPI 계약을 정리했습니다. 실제 적재·마이그레이션·API/화면 구현과 성능 검증은 별도입니다. 서울 아파트 매매와 커피·음료 업종의 과거 데이터 결합은 일부 검증했습니다. 전체 데이터 확보 범위, 시점 검증 및 모델 성능은 후속 검증 대상입니다. v1.0은 로컬에서 판정하고 배포 환경은 전체 서비스 완성과 실측 이후 선정합니다. [의사결정 기록](docs/architecture/decision-log.md)
+현재 **Project Phase 04 — 상세 설계**입니다. TASK-003 논리 계약 01~12, TASK-004 물리 설계, TASK-005 REST/OpenAPI 계약, TASK-006 디렉터리·모듈 경계를 정리했습니다. 로컬 개발·테스트 환경은 아직 구성하지 않았습니다. 실제 적재·마이그레이션·API/화면 구현과 성능 검증은 별도입니다. 서울 아파트 매매와 커피·음료 업종의 과거 데이터 결합은 일부 검증했습니다. 전체 데이터 확보 범위, 시점 검증 및 모델 성능은 후속 검증 대상입니다. v1.0은 로컬에서 판정하고 배포 환경은 전체 서비스 완성과 실측 이후 선정합니다. [의사결정 기록](docs/architecture/decision-log.md)

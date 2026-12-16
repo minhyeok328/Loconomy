@@ -76,7 +76,7 @@ ML-01은 FastAPI에서 실시간으로 추론합니다. 서버 시작 시 승인
 
 ## 로컬 개발과 배포
 
-- GitHub 모노레포에서 프런트엔드, 백엔드, ETL, ML을 관리합니다. `apps/frontend/`, `apps/backend/`, `pipelines/`, `ml/`, `packages/loconomy_core/`, `infra/`는 디렉터리 초안이며 공통 코드의 경계는 시스템 아키텍처에서 정합니다.
+- [모노레포 구조 명세](../architecture/repository-layout.md)에 앱·ETL·ML, 공통 계약·DB·추론 Runtime의 소유 경계와 테스트·인프라·데이터 경로를 정리했습니다. 실제 디렉터리 및 실행 환경은 후속 작업에서 구성합니다.
 - Docker Compose로 PostgreSQL/PostGIS, MLflow, 앱의 로컬 통합 환경을 구성합니다. 프런트엔드와 API의 로컬 직접 실행도 지원하고 ETL·학습은 필요할 때 실행하는 작업으로 둡니다. 패키지 관리는 프런트엔드 pnpm, Python uv와 `pyproject.toml`을 사용합니다.
 - `.env.example`로 필요한 설정을 공유합니다. 개발 단계에서는 Python·Docker 로그와 헬스 체크로 상태를 확인합니다. GitHub Actions로 변경 영역에 맞춰 검사·빌드·테스트를 실행합니다.
 - 브랜치 운영 초안은 릴리스용 `main`과 통합용 `develop`을 두고 PR로 병합하는 방식입니다. 실제 저장소 규칙과 브랜치 보호 설정은 도입할 때 결정합니다.
