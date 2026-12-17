@@ -17,6 +17,7 @@ conflicts = [[
 members = [
     "loconomy-api",
     "loconomy-etl",
+    "loconomy-ml",
     "loconomy-workspace",
 ]
 
@@ -734,6 +735,21 @@ dependencies = [
 requires-dist = [
     { name = "psycopg", extras = ["binary"], specifier = ">=3.2,<4" },
     { name = "typer", specifier = ">=0.15,<1" },
+]
+
+[[package]]
+name = "loconomy-ml"
+version = "0.1.0"
+source = { editable = "ml" }
+dependencies = [
+    { name = "scikit-learn" },
+    { name = "threadpoolctl" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "scikit-learn", specifier = ">=1.8,<2" },
+    { name = "threadpoolctl", specifier = ">=3.6,<4" },
 ]
 
 [[package]]

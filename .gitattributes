@@ -2,3 +2,9 @@
 # Digests include exact ETL code and documented source indexes. Do not convert Raw files.
 /pipelines/src/loconomy_etl/*.py text eol=lf
 /data/manifests/task-008-*-index.json text eol=lf
+/docs/ml/task-009-track-a-protocol.json text eol=lf
+/docs/ml/task-009-track-a-seasonal-protocol.json text eol=lf
+/docs/ml/task-009-reverse-protocol.json text eol=lf
+/docs/ml/task-009-avm-protocol.json text eol=lf
+/docs/ml/task-009-avm-diagnostic-protocol.json text eol=lf
+/docs/ml/task-009-same-complex-protocol.json text eol=lf

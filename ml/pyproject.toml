@@ -1,0 +1,15 @@
+[project]
+name = "loconomy-ml"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["scikit-learn>=1.8,<2", "threadpoolctl>=3.6,<4"]
+
+[project.scripts]
+loconomy-ml = "loconomy_ml.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.27,<2"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/loconomy_ml"]

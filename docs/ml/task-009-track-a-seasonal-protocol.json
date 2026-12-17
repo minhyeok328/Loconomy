@@ -1,0 +1,16 @@
+{
+  "protocol": "loconomy-ml02-track-a-season-volume-v1",
+  "scope": "development research only; approved before inspecting this experiment",
+  "years": [2021, 2022, 2023, 2024],
+  "final_holdout_start": "2025-01-01",
+  "source_eligibility": "reuse first pilot hashes, snapshot/address rules, unresolved codes, anchor/as-of, 30-day residential lag and 60/90/141/180-day common coffee availability",
+  "evaluation_set": "only previously scored development folds; intersect both test and train with explicitly available seasonal history; refit same tree on common train rows",
+  "seasonal_naive": "same transition one year before: target quarter minus four divided by anchor quarter minus four less one",
+  "arms": ["persistence_zero_change", "seasonal_naive", "same_residential_tree", "same_residential_tree_plus_coffee_90"],
+  "residential_tree": "first pilot identical features and hyperparameters; seasonal is a comparator, not a new tree feature",
+  "volume": "count in anchor minus one at 30-day lag: 10–19, 20–49, 50+. Group test errors without refitting or selecting by target volume",
+  "volatility": "show median absolute observed target change per tier; not used to select inputs",
+  "score": "paired MAE in percentage points, RMSE secondary; exact sample peers, quarter blocks and purged labels, score minimums unchanged",
+  "reporting": "pooled weighted-by-row and per-fold MAE; count 903-row overlap, fold removals, broad gu and dated retained-share only; do not publish predictions or keys",
+  "non_goals": "no reverse direction, ML-03, model approvals, final holdout inspection, or hindsight threshold changes"
+}

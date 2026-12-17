@@ -17,6 +17,8 @@
 !apps/frontend/src/**
 !pipelines/
 !pipelines/pyproject.toml
+!ml/
+!ml/pyproject.toml
 !infra/
 !infra/db/
 !infra/db/alembic.ini

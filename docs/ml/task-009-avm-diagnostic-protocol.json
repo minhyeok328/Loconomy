@@ -1,0 +1,15 @@
+{
+  "id":"ml01-comparable-errors-diagnostic-v1",
+  "scope":"no new model fit, same 77533 scored common records of original ML-01",
+  "years":[2021,2022,2023,2024],
+  "holdout":"no 2025 trade/market files",
+  "windows":"original 2022Q2-2023Q4; 2024 is shown separately",
+  "known_predicted_price_krw":{"lower_than": [500000000,1000000000], "source":"known similar-sales median KRW/m2 times focal area, not target contract price"},
+  "known_comparable_count":{"lower_than": [10,20], "source":"previous maximum four mature quarters for same tentative area and age band"},
+  "age_years":{"lower_than":[10,20,35],"source":"contract year minus reported construction year"},
+  "cross":"known price × known comparable count",
+  "minimum_cell_n":100,
+  "large_error_diagnostic":"absolute percentage error above 20; not a release threshold",
+  "metrics":["MAE KRW","MdAPE percent","share within 20 percent","large-error count and share of all errors"],
+  "scope_limit":"descriptive group composition only, no individual predictions or row keys released"
+}

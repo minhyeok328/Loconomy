@@ -12,6 +12,8 @@ on:
       - "apps/**"
       - "infra/**"
       - "pipelines/**"
+      - "ml/**"
+      - "notebooks/task_009*.py"
       - "tests/**"
       - "compose.yaml"
       - "package.json"
@@ -45,9 +47,9 @@ jobs:
       - name: Python lint, typecheck and unit tests
         run: |
           uv sync --locked --all-packages
-          uv run --locked ruff check apps/backend infra pipelines tests
+          uv run --locked ruff check apps/backend infra pipelines tests ml notebooks/task_009*.py
           uv run --locked pyright
-          uv run --locked pytest apps/backend/tests tests/integration/test_m01_etl.py -q
+          uv run --locked pytest apps/backend/tests ml/tests tests/integration/test_m01_etl.py -q
       - name: Frontend lint, typecheck, unit tests and build
         env:
           NEXT_TELEMETRY_DISABLED: "1"

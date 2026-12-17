@@ -21,7 +21,7 @@ default-groups = ["dev"]
 conflicts = [[{ group = "dev" }, { group = "tracking" }]]
 
 [tool.uv.workspace]
-members = ["apps/backend", "pipelines"]
+members = ["apps/backend", "pipelines", "ml"]
 
 [tool.ruff]
 target-version = "py312"
@@ -31,9 +31,9 @@ line-length = 100
 select = ["E4", "E7", "E9", "F", "I"]
 
 [tool.pyright]
-include = ["apps/backend/src", "apps/backend/tests", "pipelines/src", "infra/db/migrations", "tests/integration"]
+include = ["apps/backend/src", "apps/backend/tests", "pipelines/src", "ml/src", "ml/tests", "infra/db/migrations", "tests/integration"]
 pythonVersion = "3.12"
 typeCheckingMode = "basic"
 
 [tool.pytest.ini_options]
-testpaths = ["apps/backend/tests", "tests/integration"]
+testpaths = ["apps/backend/tests", "ml/tests", "tests/integration"]

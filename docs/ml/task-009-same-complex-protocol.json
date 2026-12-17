@@ -1,0 +1,45 @@
+{
+  "id": "track-a-ml01-same-complex-candidate-v1",
+  "freeze": "before scores or group outcome inspection",
+  "input_years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "holdout": "2025 transaction data never opened; two previously verified December 2025 address snapshot files used only for approximate research geocoding",
+  "source": "four approved Seoul apartment CSVs with manifest byte-sha and row counts; active latest-extraction records only; equal-price or exact-equal records not deduplicated without identity",
+  "candidate": {
+    "name": "same-complex candidate, not certified",
+    "key": "reported Seoul gu and legal dong + raw parcel normalized and corroborated by main/sub lot fields + NFC whitespace-collapsed casefold original complex name; keep punctuation and lot, no alias/fuzzy/multi-lot pooling",
+    "construction": "match exact reported construction year; if mature eligible historical records for the base key contain more than one construction year or disagree with focal year, exclude candidate at that origin",
+    "other_names_same_lot": "keep separate; report only aggregate distinct collisions, never use another name's trade",
+    "same_name_multiple_lots": "keep separate; no merging",
+    "address": "same baseline sole dong snapshot candidates; no new geocoding source",
+    "exclude_name_tokens": [
+      "",
+      "-",
+      "--",
+      "(공란)",
+      "미상",
+      "없음",
+      "비공개",
+      "nan",
+      "null",
+      "none",
+      "n/a"
+    ]
+  },
+  "feature_as_of": "start of focal contract quarter KST; quarter end plus assumed 30 calendar days; only last four released whole quarters from same available clock as prior study, no target quarter, no current-year rollup",
+  "eligibility": "valid active trade; usable location, construction year and floor per prior ML-01. Regional and candidate comparables both on same area and age bands as original (area cutoffs 60/85/102 sqm; age 10/20/35 years). Minimum five each; each historical trade contributes one normalized KRW/m2 price.",
+  "fixed_scoring_quarters": "2022Q2–2023Q4 primary; 2024Q1–2024Q4 separately; fixed to already scored time windows of prior experiment, no model training and no 2025 cohort",
+  "arms": [
+    "same-time regional (dong + same area/age bands) median KRW/m2 times focal area",
+    "same-time same-complex candidate (+ same bands), median KRW/m2 times focal area",
+    "optional same-complex candidate when eligible, otherwise regional; compared with regional on the wider regional-covered cohort"
+  ],
+  "direct_cohort": "same eligible target rows with both arms present, paired and disjoint by target transaction quarter; period min 100 for publishing performance, all cohorts counted",
+  "reference_scope": "do not require coffee or train a model; previous study was restricted by coffee availability and cannot be compared directly",
+  "summary": "MAE KRW, median absolute percentage error, and hit share within ±20%; subgroup diagnostics only n>=100; predicted regional price <5/5–10/10+ hundred million KRW, historical regional comparison counts 5–9/10–19/20+, and same-candidate counts 5–9/10–19/20+",
+  "limits": "research Track A, later revisions, cancellations, possible mistaken complex aliases and snapshot membership remain; pooled scores transaction weighted and correlated by period/location; no model/release/serving threshold approval"
+}

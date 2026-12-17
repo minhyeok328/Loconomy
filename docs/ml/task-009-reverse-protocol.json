@@ -1,0 +1,29 @@
+{
+  "id": "track-a-housing-to-commercial-development",
+  "frozen_before_model_fits": true,
+  "years": [2021, 2022, 2023],
+  "definition_cutoff": "2024-01-01 KST",
+  "holdout": "2025 and later not opened; 2024 excluded from all features and labels",
+  "industries_primary_common": ["CS100010", "CS100001", "CS200028"],
+  "industries_sensitivity": ["CS300001", "CS100008"],
+  "commercial_lag_primary_days": 90,
+  "commercial_lag_sensitivity_days": [60, 90, 141, 180],
+  "residential_lag_days": 30,
+  "positive_denominator": "anchor sales positive; target may be observed zero; absent and null never filled",
+  "target": "next-quarter nominal estimated sales / anchor-quarter estimated sales minus one",
+  "as_of": "final second of anchor quarter KST; anchor sales is a label denominator only",
+  "native_features": ["log latest known commercial sales", "QoQ from latest two known commercial quarters"],
+  "extra_features": ["log1p prior-quarter observed apartment count", "log prior-quarter apartment median KRW/m2"],
+  "hypotheses": {
+    "H1": "Twin tree commercial only versus both residential features, coffee primary",
+    "H2": "Same split/settings/rows: add apartment count only, price only, both",
+    "H3": "Repeat H1/H2 with all three primary industries on same geographic-time sample. Additional industries only as explicit secondary if common-five has adequate folds.",
+    "H4": "Compare delayed feature/lookback assumptions at 60/90/141/180 on their intersection; training label safety stays at slowest 180 day assumption for H4 only, not cherry-picked."
+  },
+  "seasonal": "prior-year same transition, compare on its own paired subset; no score if two scoring windows are unavailable",
+  "folds": "expanding, entire origin quarter grouped, train label complete and known at test issue, no label crossing test origin, test label mature before 2024",
+  "minimums": {"train_rows": 100, "test_rows": 30, "train_origins": 2, "score_folds": 2},
+  "model": "same HistGradientBoostingRegressor fixed seed 17, 30 iterations, leaves 8, min leaf 4, early stopping false",
+  "metrics": ["row weighted MAE in percentage points", "RMSE", "fold-specific MAE", "base sales < 100M / 100M–500M / ≥500M diagnostic only"],
+  "claims": "exploratory multiple comparison, no prediction product, no ML-03 labels, no model selection, admission or publication"
+}

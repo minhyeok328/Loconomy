@@ -1,0 +1,22 @@
+{
+  "id": "track-a-ml01-matched-residential-avm",
+  "years": [2021, 2022, 2023, 2024],
+  "holdout": "2025 prices and sales untouched",
+  "freeze": "before model fitting and scores",
+  "space": "single administrative-dong candidate in December 2025 address snapshot, exclude unresolved codes and multi-candidates; no complex/coordinate record matching",
+  "sale_status": "verified source files with explicit cancels excluded; latest revision bias remains",
+  "common_candidate": "valid apartment trade, positive price and area, recorded floor and construction year, single research dong candidate, previous mature residential and observed coffee sales",
+  "comparison_floor": {"train_rows": 300, "test_rows": 100, "training_origin_year_quarters": 2},
+  "legacy_cancellation_duplicates": "input records distinguished by source row; exact duplicate full-record diagnostics only, no merging equal prices or addresses; exclude target rows beyond period; no transaction-level export",
+  "as_of": "start of contract quarter KST; features from earlier completed quarters only",
+  "residential_delay_days": 30,
+  "coffee_delay_days": 90,
+  "resid_comparables": "last four observed quarters with available civil-day publication delay, same dong, same four-bucket area band and same four-bucket construction-age band; minimum five. Q origin freezes summary and resembles user-known unit characteristics",
+  "area_cutoffs_m2": [60, 85, 102],
+  "age_cutoffs_years": [10, 20, 35],
+  "target": "known contract price KRW; target price is never a feature",
+  "arms": ["comparable median KRW/m2 times area", "fixed residential tree: log area, age, floor, trailing median KRW/m2 and comparable count", "same tree plus log1p latest mature dong coffee sales only"],
+  "estimator": "HistGradientBoostingRegressor seed 17, 30 iterations, 8 leaves, min leaf 4, early stopping false; fit log total price, exponentiate without post-fit calibration",
+  "time_split": "Expanding earlier quarter vintages; require publication assumed by test origin, rows wholly disjoint. 2024 test quarters form separate observation regime; use pre-2024 plus mature observations; coffee primary native definition from 2021–23 only, 2024 scored with a separate regime report; don't compare 2023-to-2024 growth",
+  "report": "each regime MAE & RMSE (KRW), median APE & within20% diagnostic; fair common rows and quarters; no approval or price claims"
+}

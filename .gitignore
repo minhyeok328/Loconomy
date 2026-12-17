@@ -22,6 +22,7 @@ mlartifacts/
 
 # Python environments and tool caches
 .venv/
+.venv-tracking/
 venv/
 __pycache__/
 *.py[cod]
