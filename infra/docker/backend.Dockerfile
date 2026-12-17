@@ -5,6 +5,7 @@ WORKDIR /workspace
 ENV UV_LINK_MODE=copy UV_COMPILE_BYTECODE=1 UV_PYTHON_DOWNLOADS=never
 COPY pyproject.toml uv.lock ./
 COPY apps/backend/pyproject.toml apps/backend/pyproject.toml
+COPY pipelines/pyproject.toml pipelines/pyproject.toml
 RUN uv sync --locked --no-default-groups --no-install-workspace --package loconomy-api
 COPY apps/backend/src apps/backend/src
 RUN uv sync --locked --no-default-groups --no-editable --package loconomy-api

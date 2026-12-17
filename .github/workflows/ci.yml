@@ -11,6 +11,7 @@ on:
       - ".python-version"
       - "apps/**"
       - "infra/**"
+      - "pipelines/**"
       - "tests/**"
       - "compose.yaml"
       - "package.json"
@@ -44,9 +45,9 @@ jobs:
       - name: Python lint, typecheck and unit tests
         run: |
           uv sync --locked --all-packages
-          uv run --locked ruff check apps/backend infra tests
+          uv run --locked ruff check apps/backend infra pipelines tests
           uv run --locked pyright
-          uv run --locked pytest apps/backend/tests -q
+          uv run --locked pytest apps/backend/tests tests/integration/test_m01_etl.py -q
       - name: Frontend lint, typecheck, unit tests and build
         env:
           NEXT_TELEMETRY_DISABLED: "1"
@@ -80,6 +81,20 @@ jobs:
           docker compose --env-file .env.example config -q
           docker compose --env-file .env.example up --build --wait --wait-timeout 120
           uv run --locked pytest tests/integration -q
+      - name: Verify M01 ETL in a separate fixture database
+        env:
+          LOCONOMY_ETL_DSN: postgresql://loconomy_etl_fixture:fixture-local-only@127.0.0.1:5432/loconomy_etl_validation
+          LOCONOMY_ETL_STAGING_DSN: postgresql://loconomy_etl_fixture:fixture-local-only@127.0.0.1:5432/loconomy_etl_validation
+        run: |
+          docker compose --env-file .env.example exec -T db psql -v ON_ERROR_STOP=1 -U loconomy_bootstrap -d postgres <<'SQL'
+          CREATE ROLE loconomy_etl_fixture LOGIN PASSWORD 'fixture-local-only';
+          CREATE DATABASE loconomy_etl_validation OWNER loconomy_etl_fixture;
+          REVOKE ALL ON DATABASE loconomy_etl_validation FROM PUBLIC;
+          \connect loconomy_etl_validation
+          CREATE EXTENSION postgis;
+          SQL
+          LOCONOMY_DB_NAME=loconomy_etl_validation LOCONOMY_DB_USER=loconomy_etl_fixture LOCONOMY_DB_PASSWORD=fixture-local-only uv run --locked alembic -c infra/db/alembic.ini upgrade head
+          uv run --locked pytest tests/integration/test_m01_postgis.py -q
       - name: Service status on failure
         if: failure()
         run: docker compose --env-file .env.example ps -a

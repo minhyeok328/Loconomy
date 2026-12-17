@@ -1,0 +1,20 @@
+{
+  "inputs": [
+    {
+      "path": "task-002/rt-apt-2026-seongdong.csv",
+      "source": "R-APT",
+      "area": "SEOUL-SEONGDONG-SAMPLE",
+      "start": "2026-11-01",
+      "end_exclusive": "2026-11-08",
+      "completeness": "COMPLETE",
+      "sha256": "889110507dc2dd960e0297363a056c50520eb3bed738fe3dc86600e23dc637b3",
+      "encoding": "cp949",
+      "expected_rows": 18,
+      "collected_at": "2026-12-09T20:49:05.609699+09:00",
+      "available_at": "2026-12-09T20:49:05.609699+09:00",
+      "availability_basis": "VERIFIED",
+      "evidence_type": "COLLECTION_SNAPSHOT",
+      "evidence_ref": "task-002-rt-2026-download.json: exact bytes for externally limited Seongdong one-week sample scope"
+    }
+  ]
+}

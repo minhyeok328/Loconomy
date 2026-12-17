@@ -1,0 +1,91 @@
+{
+  "apt_2021_2025": {
+    "rows": 233375,
+    "active": 220577,
+    "cancelled": 12798,
+    "active_krw": "255094012490000",
+    "historically_mapped": 0,
+    "version": "d385230f572912489f3d5e116aa8803023a57e9d4474ba427b78fd8362a2a5d3",
+    "manifest_sha256": "81e4d65a6387189981bb3137cd63d098d11029d7147c644c5100761d607ee6e3",
+    "source_scopes": 5,
+    "unknown": 0
+  },
+  "apt_2026_week": {
+    "rows": 18,
+    "active": 18,
+    "cancelled": 0,
+    "active_krw": "36692000000",
+    "historically_mapped": 0,
+    "version": "e4ba015b676155ece27233a94fa352df299c505d688fcf9a4f0dab759cf085ba",
+    "manifest_sha256": "401b63fca5f0900c5426395234cc840131178b0c3e20b75e03a1c43aaa6504b7",
+    "source_scopes": 1,
+    "unknown": 0
+  },
+  "address_current_candidate": {
+    "scope": "TASK-002 2025-12 address evidence diagnostic only",
+    "by_year": {
+      "2021": {
+        "input": 43429,
+        "active": 41951,
+        "matched": 41348,
+        "ambiguous": 94,
+        "unmatched": 509,
+        "invalid": 0
+      },
+      "2022": {
+        "input": 12801,
+        "active": 12047,
+        "matched": 11821,
+        "ambiguous": 17,
+        "unmatched": 209,
+        "invalid": 0
+      },
+      "2023": {
+        "input": 35582,
+        "active": 34034,
+        "matched": 33738,
+        "ambiguous": 45,
+        "unmatched": 251,
+        "invalid": 0
+      },
+      "2024": {
+        "input": 57775,
+        "active": 55183,
+        "matched": 54678,
+        "ambiguous": 71,
+        "unmatched": 434,
+        "invalid": 0
+      },
+      "2025": {
+        "input": 83788,
+        "active": 77362,
+        "matched": 76744,
+        "ambiguous": 73,
+        "unmatched": 545,
+        "invalid": 0
+      }
+    }
+  },
+  "historic_geography": false,
+  "source_gate": "PARTIALLY_VERIFIED",
+  "typed_postgis_replay": {
+    "platform": "Windows x64; Python 3.13.12 with scratch-only dependencies",
+    "postgres": "17.12",
+    "postgis": "3.7",
+    "migration": "0002_m01_typed",
+    "as_of": "2026-12-17T00:00:00+09:00",
+    "source_snapshots": 6,
+    "distinct_source_hashes": 6,
+    "etl_runs": 2,
+    "lineage_edges": 6,
+    "facts": 233393,
+    "unique_observations": 233393,
+    "historical_marts": 0,
+    "missing_cancellation_evidence": 0,
+    "stale_cutoff": "2025-12-31T23:59:59+09:00 rejected report versions captured in 2026",
+    "per_scope_create_flags": [
+      true,
+      false
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "dataset_version": "35f15ef73f054139466bdc7df56b1aa83b96dc23892a33896342ebd20bd60d07",
+  "as_of": "2026-12-17T00:00:00+09:00",
+  "transform_sha256": "366b8118bc94383c845d5682c749953cc541fc80b5aec39367c24c9d8aa2afa8",
+  "input": {
+    "input_rows": 3015650,
+    "m01_rows": 214142,
+    "mapping_unverified": 214142,
+    "outside_m01_industries": 2801508
+  },
+  "selected_inputs": 20,
+  "outputs": {
+    "commercial-quarterly.jsonl": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "eda.json": {
+      "rows": 1,
+      "sha256": "404fba09d4a4f9a1a6e0783ff224ffcead408ab54b298c386b24eca42b657c66"
+    },
+    "exploratory-commercial.jsonl": {
+      "rows": 116785,
+      "sha256": "2f7ecbe4d843f4ccfeacd3852a7e429b085baf9acfb6f340c3539937ab2213b2"
+    },
+    "residential-quarterly.jsonl": {
+      "rows": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "source-observations.jsonl": {
+      "rows": 214142,
+      "sha256": "9e3c5797cade075d9858236ef12643f0a965b36298586bd89bb173bbed0b03c7"
+    }
+  },
+  "historically_mapped_residential_rows": 0,
+  "historically_mapped_commercial_rows": 0,
+  "scope": "20 exact-byte official commercial annual ZIPs; no admitted residential or historical mapping",
+  "diagnostics": {
+    "opening_close_pair_observed": 116785,
+    "rows": 116785,
+    "store_lt_5_candidate_warning": 26658,
+    "reported_closing_gt_100pct": 29
+  }
+}
