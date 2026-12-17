@@ -32,6 +32,7 @@ select = ["E4", "E7", "E9", "F", "I"]
 
 [tool.pyright]
 include = ["apps/backend/src", "apps/backend/tests", "pipelines/src", "ml/src", "ml/tests", "infra/db/migrations", "tests/integration"]
+extraPaths = ["notebooks"]
 pythonVersion = "3.12"
 typeCheckingMode = "basic"
 

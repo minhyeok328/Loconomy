@@ -9,7 +9,8 @@ from task_009_eda_five import INDUSTRIES, summarize_quarter
 def test_common_sample_requires_all_ten_observations_but_allows_observed_zero():
     q = 2023 * 4
     full = {(d, q, k): 7 for d in ("A", "B") for k in INDUSTRIES}
-    sales, stores = dict(full), dict(full)
+    sales = dict(full)
+    stores: dict[tuple[str, int, str], int | None] = dict(full)
     code = next(iter(INDUSTRIES))
     sales["A", q, code] = 0
     stores["B", q, code] = None
