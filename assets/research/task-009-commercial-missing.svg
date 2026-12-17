@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 320" role="img" aria-labelledby="title desc">
+<title id="title">다섯 업종의 미관측률 (%)</title><desc id="desc">추정매출과 점포를 같은 0~3% 척도로 비교. 2021~23과 2024는 별도 기간입니다.</desc>
+<rect width="830" height="320" rx="16" fill="#f4f8f5"/>
+<g font-family="Malgun Gothic,Apple SD Gothic Neo,Noto Sans CJK KR,sans-serif" font-size="15" fill="#17352e">
+<text x="18" y="32" font-size="23" font-weight="700">다섯 업종의 미관측률 (%)</text>
+<text x="18" y="56">모든 막대 공통: 0~3% · 0.00%는 미관측 없음</text>
+<text x="128" y="95" font-weight="700">매출 2021~23</text>
+<text x="304" y="95" font-weight="700">매출 2024</text>
+<text x="480" y="95" font-weight="700">점포 2021~23</text>
+<text x="656" y="95" font-weight="700">점포 2024</text>
+<text x="18" y="135">한식</text>
+<rect x="128" y="123" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="128" y="123" width="18.3007" height="8" rx="4" fill="#347d63"/>
+<text x="236" y="131" font-size="13">0.55%</text>
+<rect x="304" y="123" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="304" y="123" width="23.5294" height="8" rx="4" fill="#70578d"/>
+<text x="412" y="131" font-size="13">0.71%</text>
+<rect x="480" y="123" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="480" y="123" width="1.3072" height="8" rx="4" fill="#347d63"/>
+<text x="588" y="131" font-size="13">0.04%</text>
+<rect x="656" y="123" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="656" y="123" width="0.0000" height="8" rx="4" fill="#70578d"/>
+<text x="764" y="131" font-size="13">0.00%</text>
+<text x="18" y="168">미용실</text>
+<rect x="128" y="156" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="128" y="156" width="39.2157" height="8" rx="4" fill="#347d63"/>
+<text x="236" y="164" font-size="13">1.18%</text>
+<rect x="304" y="156" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="304" y="156" width="39.2157" height="8" rx="4" fill="#70578d"/>
+<text x="412" y="164" font-size="13">1.18%</text>
+<rect x="480" y="156" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="480" y="156" width="8.4967" height="8" rx="4" fill="#347d63"/>
+<text x="588" y="164" font-size="13">0.25%</text>
+<rect x="656" y="156" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="656" y="156" width="7.8431" height="8" rx="4" fill="#70578d"/>
+<text x="764" y="164" font-size="13">0.24%</text>
+<text x="18" y="201">커피·음료</text>
+<rect x="128" y="189" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="128" y="189" width="43.7908" height="8" rx="4" fill="#347d63"/>
+<text x="236" y="197" font-size="13">1.31%</text>
+<rect x="304" y="189" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="304" y="189" width="39.2157" height="8" rx="4" fill="#70578d"/>
+<text x="412" y="197" font-size="13">1.18%</text>
+<rect x="480" y="189" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="480" y="189" width="2.6144" height="8" rx="4" fill="#347d63"/>
+<text x="588" y="197" font-size="13">0.08%</text>
+<rect x="656" y="189" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="656" y="189" width="7.8431" height="8" rx="4" fill="#70578d"/>
+<text x="764" y="197" font-size="13">0.24%</text>
+<text x="18" y="234">슈퍼마켓</text>
+<rect x="128" y="222" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="128" y="222" width="43.1373" height="8" rx="4" fill="#347d63"/>
+<text x="236" y="230" font-size="13">1.29%</text>
+<rect x="304" y="222" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="304" y="222" width="25.4902" height="8" rx="4" fill="#70578d"/>
+<text x="412" y="230" font-size="13">0.76%</text>
+<rect x="480" y="222" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="480" y="222" width="0.0000" height="8" rx="4" fill="#347d63"/>
+<text x="588" y="230" font-size="13">0.00%</text>
+<rect x="656" y="222" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="656" y="222" width="0.0000" height="8" rx="4" fill="#70578d"/>
+<text x="764" y="230" font-size="13">0.00%</text>
+<text x="18" y="267">분식</text>
+<rect x="128" y="255" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="128" y="255" width="83.0065" height="8" rx="4" fill="#347d63"/>
+<text x="236" y="263" font-size="13">2.49%</text>
+<rect x="304" y="255" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="304" y="255" width="92.1569" height="8" rx="4" fill="#70578d"/>
+<text x="412" y="263" font-size="13">2.76%</text>
+<rect x="480" y="255" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="480" y="255" width="7.8431" height="8" rx="4" fill="#347d63"/>
+<text x="588" y="263" font-size="13">0.24%</text>
+<rect x="656" y="255" width="100" height="8" rx="4" fill="#dce8e2"/>
+<rect x="656" y="255" width="7.8431" height="8" rx="4" fill="#70578d"/>
+<text x="764" y="263" font-size="13">0.24%</text>
+<text x="18" y="302" font-size="13">자료: 서울신용보증재단 · 서울 열린데이터광장 OA-22175·OA-22172, 2021~24 Loconomy 가공 집계</text>
+</g></svg>

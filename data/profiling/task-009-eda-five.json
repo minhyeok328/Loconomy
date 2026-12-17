@@ -1,0 +1,1778 @@
+{
+  "years": [
+    2021,
+    2022,
+    2023,
+    2024
+  ],
+  "holdout_opened": false,
+  "model_run": false,
+  "industries": {
+    "CS100001": "한식",
+    "CS200028": "미용실",
+    "CS100010": "커피·음료",
+    "CS300001": "슈퍼마켓",
+    "CS100008": "분식"
+  },
+  "verified_sources": 8,
+  "input_rows": {
+    "C-SALES-DONG/2021": 70071,
+    "C-SALES-DONG/2022": 69440,
+    "C-SALES-DONG/2023": 68643,
+    "C-SALES-DONG/2024": 67900,
+    "C-STORES-DONG/2021": 140395,
+    "C-STORES-DONG/2022": 140621,
+    "C-STORES-DONG/2023": 141235,
+    "C-STORES-DONG/2024": 141001
+  },
+  "quarters": [
+    {
+      "quarter": "2021Q1",
+      "denominator": 425,
+      "common": 404,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 422,
+            "zero": 0,
+            "missing": 3,
+            "explicit_null": 0,
+            "total_all": 2542491504216,
+            "total_common": 2523659428878
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 49837,
+            "total_common": 49359
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 262799095486,
+            "total_common": 260574644410
+          },
+          "stores": {
+            "observed": 423,
+            "zero": 0,
+            "missing": 2,
+            "explicit_null": 0,
+            "total_all": 18867,
+            "total_common": 18565
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 418,
+            "zero": 0,
+            "missing": 7,
+            "explicit_null": 0,
+            "total_all": 512934662055,
+            "total_common": 504834714630
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 18194,
+            "total_common": 17945
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 418,
+            "zero": 0,
+            "missing": 7,
+            "explicit_null": 0,
+            "total_all": 1282548894055,
+            "total_common": 1248822151011
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8962,
+            "total_common": 8765
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 414,
+            "zero": 0,
+            "missing": 11,
+            "explicit_null": 0,
+            "total_all": 270250235920,
+            "total_common": 267735127764
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 8798,
+            "total_common": 8663
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2021Q2",
+      "denominator": 425,
+      "common": 404,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 422,
+            "zero": 0,
+            "missing": 3,
+            "explicit_null": 0,
+            "total_all": 3033981797950,
+            "total_common": 3011480079570
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 49813,
+            "total_common": 49308
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 282490687629,
+            "total_common": 280313626935
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 18960,
+            "total_common": 18653
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 418,
+            "zero": 0,
+            "missing": 7,
+            "explicit_null": 0,
+            "total_all": 659367554094,
+            "total_common": 648997165346
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 18653,
+            "total_common": 18402
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 419,
+            "zero": 0,
+            "missing": 6,
+            "explicit_null": 0,
+            "total_all": 1291060388998,
+            "total_common": 1253329611216
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8889,
+            "total_common": 8687
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 413,
+            "zero": 0,
+            "missing": 12,
+            "explicit_null": 0,
+            "total_all": 305103459607,
+            "total_common": 302573058458
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 8868,
+            "total_common": 8743
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2021Q3",
+      "denominator": 425,
+      "common": 406,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 422,
+            "zero": 0,
+            "missing": 3,
+            "explicit_null": 0,
+            "total_all": 2573753807233,
+            "total_common": 2556637995502
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 49603,
+            "total_common": 49142
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 286518359152,
+            "total_common": 284847896321
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 19036,
+            "total_common": 18764
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 419,
+            "zero": 0,
+            "missing": 6,
+            "explicit_null": 0,
+            "total_all": 638729239071,
+            "total_common": 629575522222
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 18974,
+            "total_common": 18728
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 419,
+            "zero": 0,
+            "missing": 6,
+            "explicit_null": 0,
+            "total_all": 1386628703803,
+            "total_common": 1346985414234
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8778,
+            "total_common": 8591
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 414,
+            "zero": 0,
+            "missing": 11,
+            "explicit_null": 0,
+            "total_all": 279728806640,
+            "total_common": 277795352217
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 8882,
+            "total_common": 8761
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2021Q4",
+      "denominator": 425,
+      "common": 406,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 422,
+            "zero": 0,
+            "missing": 3,
+            "explicit_null": 0,
+            "total_all": 3301750610647,
+            "total_common": 3278230788063
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 50079,
+            "total_common": 49614
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 285685019733,
+            "total_common": 283943756044
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 19243,
+            "total_common": 18972
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 419,
+            "zero": 0,
+            "missing": 6,
+            "explicit_null": 0,
+            "total_all": 680809621498,
+            "total_common": 670155371142
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 19628,
+            "total_common": 19379
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 419,
+            "zero": 0,
+            "missing": 6,
+            "explicit_null": 0,
+            "total_all": 1268263226313,
+            "total_common": 1236267289943
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8734,
+            "total_common": 8551
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 413,
+            "zero": 0,
+            "missing": 12,
+            "explicit_null": 0,
+            "total_all": 301199898721,
+            "total_common": 299121439858
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 8979,
+            "total_common": 8864
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2022Q1",
+      "denominator": 425,
+      "common": 407,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 423,
+            "zero": 0,
+            "missing": 2,
+            "explicit_null": 0,
+            "total_all": 2743080447165,
+            "total_common": 2724450889771
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 50055,
+            "total_common": 49625
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 261529254560,
+            "total_common": 259945682902
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 19402,
+            "total_common": 19146
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 419,
+            "zero": 0,
+            "missing": 6,
+            "explicit_null": 0,
+            "total_all": 584458209693,
+            "total_common": 575816859030
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 19953,
+            "total_common": 19709
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 1129908449321,
+            "total_common": 1100981231311
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8621,
+            "total_common": 8452
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 414,
+            "zero": 0,
+            "missing": 11,
+            "explicit_null": 0,
+            "total_all": 274291294745,
+            "total_common": 272509840479
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 9023,
+            "total_common": 8914
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2022Q2",
+      "denominator": 425,
+      "common": 408,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 423,
+            "zero": 0,
+            "missing": 2,
+            "explicit_null": 0,
+            "total_all": 3731650757503,
+            "total_common": 3701627976062
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 50358,
+            "total_common": 49934
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 287935591315,
+            "total_common": 286202642894
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 19554,
+            "total_common": 19299
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 752260195980,
+            "total_common": 737465627375
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 20580,
+            "total_common": 20334
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 1151470610930,
+            "total_common": 1119601918724
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8590,
+            "total_common": 8436
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 415,
+            "zero": 0,
+            "missing": 10,
+            "explicit_null": 0,
+            "total_all": 328813173720,
+            "total_common": 326106563350
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 9047,
+            "total_common": 8946
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2022Q3",
+      "denominator": 425,
+      "common": 409,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 423,
+            "zero": 0,
+            "missing": 2,
+            "explicit_null": 0,
+            "total_all": 3636484687596,
+            "total_common": 3609878857665
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 49471,
+            "total_common": 49065
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 283040571020,
+            "total_common": 281342686271
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 19559,
+            "total_common": 19324
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 754154945814,
+            "total_common": 741470470525
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 20731,
+            "total_common": 20496
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 1156167302320,
+            "total_common": 1124498051638
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8423,
+            "total_common": 8281
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 416,
+            "zero": 0,
+            "missing": 9,
+            "explicit_null": 0,
+            "total_all": 325624605906,
+            "total_common": 323381213120
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 8921,
+            "total_common": 8820
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2022Q4",
+      "denominator": 425,
+      "common": 407,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 423,
+            "zero": 0,
+            "missing": 2,
+            "explicit_null": 0,
+            "total_all": 3996228223637,
+            "total_common": 3960766540941
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 50066,
+            "total_common": 49619
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 274176763282,
+            "total_common": 271992304506
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 19755,
+            "total_common": 19488
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 732120495583,
+            "total_common": 719562884993
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 1,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 21330,
+            "total_common": 21076
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 419,
+            "zero": 0,
+            "missing": 6,
+            "explicit_null": 0,
+            "total_all": 1118199139780,
+            "total_common": 1084455941960
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8415,
+            "total_common": 8261
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 415,
+            "zero": 0,
+            "missing": 10,
+            "explicit_null": 0,
+            "total_all": 341354236990,
+            "total_common": 338891226339
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 9017,
+            "total_common": 8909
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2023Q1",
+      "denominator": 425,
+      "common": 406,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 423,
+            "zero": 0,
+            "missing": 2,
+            "explicit_null": 0,
+            "total_all": 3762911405853,
+            "total_common": 3733066927477
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 49948,
+            "total_common": 49489
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 273617845322,
+            "total_common": 270585973378
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 19760,
+            "total_common": 19480
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 707566707098,
+            "total_common": 697364538823
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 21373,
+            "total_common": 21103
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 418,
+            "zero": 0,
+            "missing": 7,
+            "explicit_null": 0,
+            "total_all": 1184571102327,
+            "total_common": 1150799771625
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8304,
+            "total_common": 8151
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 414,
+            "zero": 0,
+            "missing": 11,
+            "explicit_null": 0,
+            "total_all": 323601852762,
+            "total_common": 320747103043
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 9039,
+            "total_common": 8919
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2023Q2",
+      "denominator": 425,
+      "common": 408,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 423,
+            "zero": 0,
+            "missing": 2,
+            "explicit_null": 0,
+            "total_all": 3889044286141,
+            "total_common": 3858885486275
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 49831,
+            "total_common": 49393
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 283083153662,
+            "total_common": 280867719964
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 19853,
+            "total_common": 19607
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 763682071752,
+            "total_common": 751252929467
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 21563,
+            "total_common": 21317
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 1145387155397,
+            "total_common": 1113065952207
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8255,
+            "total_common": 8106
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 415,
+            "zero": 0,
+            "missing": 10,
+            "explicit_null": 0,
+            "total_all": 349223755202,
+            "total_common": 346835919611
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 9021,
+            "total_common": 8914
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2023Q3",
+      "denominator": 425,
+      "common": 410,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 423,
+            "zero": 0,
+            "missing": 2,
+            "explicit_null": 0,
+            "total_all": 3815149710083,
+            "total_common": 3789042352498
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 49637,
+            "total_common": 49282
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 283703992121,
+            "total_common": 282080964309
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 19899,
+            "total_common": 19688
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 754262532596,
+            "total_common": 743567538074
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 21503,
+            "total_common": 21288
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 421,
+            "zero": 0,
+            "missing": 4,
+            "explicit_null": 0,
+            "total_all": 1182040235487,
+            "total_common": 1149524356560
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8196,
+            "total_common": 8066
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 416,
+            "zero": 0,
+            "missing": 9,
+            "explicit_null": 0,
+            "total_all": 340238851626,
+            "total_common": 338570777158
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 9067,
+            "total_common": 8976
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2023Q4",
+      "denominator": 425,
+      "common": 410,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 423,
+            "zero": 0,
+            "missing": 2,
+            "explicit_null": 0,
+            "total_all": 4105165293262,
+            "total_common": 4070919440648
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 49887,
+            "total_common": 49533
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 276254886498,
+            "total_common": 274729179209
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 19979,
+            "total_common": 19765
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 726009527525,
+            "total_common": 714202869464
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 21528,
+            "total_common": 21312
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 421,
+            "zero": 0,
+            "missing": 4,
+            "explicit_null": 0,
+            "total_all": 1185741277780,
+            "total_common": 1154451201840
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8136,
+            "total_common": 8006
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 414,
+            "zero": 0,
+            "missing": 11,
+            "explicit_null": 0,
+            "total_all": 353456997907,
+            "total_common": 351811845189
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 9238,
+            "total_common": 9143
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2024Q1",
+      "denominator": 425,
+      "common": 408,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 422,
+            "zero": 0,
+            "missing": 3,
+            "explicit_null": 0,
+            "total_all": 3877994687371,
+            "total_common": 3848912377483
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 50674,
+            "total_common": 50259
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 274587586537,
+            "total_common": 272980329287
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 20099,
+            "total_common": 19855
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 696233795694,
+            "total_common": 686667301194
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 21619,
+            "total_common": 21372
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 421,
+            "zero": 0,
+            "missing": 4,
+            "explicit_null": 0,
+            "total_all": 1170312842140,
+            "total_common": 1137392375331
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8145,
+            "total_common": 7996
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 414,
+            "zero": 0,
+            "missing": 11,
+            "explicit_null": 0,
+            "total_all": 329051007001,
+            "total_common": 327533011569
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 9345,
+            "total_common": 9243
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2024Q2",
+      "denominator": 425,
+      "common": 408,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 422,
+            "zero": 0,
+            "missing": 3,
+            "explicit_null": 0,
+            "total_all": 4053035124812,
+            "total_common": 4022461445229
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 51213,
+            "total_common": 50791
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 279910423647,
+            "total_common": 278146032331
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 20108,
+            "total_common": 19868
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 782358164451,
+            "total_common": 768639878592
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 21520,
+            "total_common": 21277
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 423,
+            "zero": 0,
+            "missing": 2,
+            "explicit_null": 0,
+            "total_all": 1188642423235,
+            "total_common": 1155132122435
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8214,
+            "total_common": 8060
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 413,
+            "zero": 0,
+            "missing": 12,
+            "explicit_null": 0,
+            "total_all": 339756772301,
+            "total_common": 337720229009
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 9395,
+            "total_common": 9297
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2024Q3",
+      "denominator": 425,
+      "common": 408,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 422,
+            "zero": 0,
+            "missing": 3,
+            "explicit_null": 0,
+            "total_all": 3873742135864,
+            "total_common": 3845356107346
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 51531,
+            "total_common": 51102
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 276302628525,
+            "total_common": 274578733329
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 20146,
+            "total_common": 19903
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 757806597179,
+            "total_common": 746839419814
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 21302,
+            "total_common": 21058
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 422,
+            "zero": 0,
+            "missing": 3,
+            "explicit_null": 0,
+            "total_all": 1194980499785,
+            "total_common": 1160853579276
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8227,
+            "total_common": 8075
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 413,
+            "zero": 0,
+            "missing": 12,
+            "explicit_null": 0,
+            "total_all": 311369861636,
+            "total_common": 309632603345
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 9335,
+            "total_common": 9240
+          }
+        }
+      }
+    },
+    {
+      "quarter": "2024Q4",
+      "denominator": 425,
+      "common": 407,
+      "industries": {
+        "CS100001": {
+          "sales": {
+            "observed": 422,
+            "zero": 0,
+            "missing": 3,
+            "explicit_null": 0,
+            "total_all": 4230012388626,
+            "total_common": 4186583761000
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 51951,
+            "total_common": 51477
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 264843258813,
+            "total_common": 262747272705
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 20200,
+            "total_common": 19927
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 420,
+            "zero": 0,
+            "missing": 5,
+            "explicit_null": 0,
+            "total_all": 732275078706,
+            "total_common": 718011975271
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 21096,
+            "total_common": 20825
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 421,
+            "zero": 0,
+            "missing": 4,
+            "explicit_null": 0,
+            "total_all": 1152505770249,
+            "total_common": 1118517510503
+          },
+          "stores": {
+            "observed": 425,
+            "zero": 0,
+            "missing": 0,
+            "explicit_null": 0,
+            "total_all": 8316,
+            "total_common": 8153
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 413,
+            "zero": 0,
+            "missing": 12,
+            "explicit_null": 0,
+            "total_all": 320251182272,
+            "total_common": 311244518764
+          },
+          "stores": {
+            "observed": 424,
+            "zero": 0,
+            "missing": 1,
+            "explicit_null": 0,
+            "total_all": 9314,
+            "total_common": 9197
+          }
+        }
+      }
+    }
+  ],
+  "periods": {
+    "2021–23": {
+      "union": 5100,
+      "common": 4885,
+      "common_share": 0.957843137254902,
+      "industry": {
+        "CS100001": {
+          "sales": {
+            "observed": 5072,
+            "coverage": 0.9945098039215686,
+            "common_share_of_observed_keys": 0.9631309148264984,
+            "common_share_of_observed_value": 0.9923891834089276,
+            "explicit_null": 0,
+            "zero": 0
+          },
+          "stores": {
+            "observed": 5098,
+            "coverage": 0.9996078431372549,
+            "common_share_of_observed_keys": 0.958218909376226,
+            "common_share_of_observed_value": 0.9912760927854858,
+            "explicit_null": 0,
+            "zero": 0
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 5040,
+            "coverage": 0.9882352941176471,
+            "common_share_of_observed_keys": 0.9692460317460317,
+            "common_share_of_observed_value": 0.9929933261902868,
+            "explicit_null": 0,
+            "zero": 0
+          },
+          "stores": {
+            "observed": 5087,
+            "coverage": 0.9974509803921568,
+            "common_share_of_observed_keys": 0.9602909376842933,
+            "common_share_of_observed_value": 0.9866761877477369,
+            "explicit_null": 0,
+            "zero": 0
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 5033,
+            "coverage": 0.9868627450980392,
+            "common_share_of_observed_keys": 0.9705940790780846,
+            "common_share_of_observed_value": 0.9840208581073804,
+            "explicit_null": 0,
+            "zero": 0
+          },
+          "stores": {
+            "observed": 5096,
+            "coverage": 0.9992156862745099,
+            "common_share_of_observed_keys": 0.9585949764521193,
+            "common_share_of_observed_value": 0.9880291791320028,
+            "explicit_null": 0,
+            "zero": 1
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 5034,
+            "coverage": 0.9870588235294118,
+            "common_share_of_observed_keys": 0.9704012713547875,
+            "common_share_of_observed_value": 0.9724344726730804,
+            "explicit_null": 0,
+            "zero": 0
+          },
+          "stores": {
+            "observed": 5100,
+            "coverage": 1.0,
+            "common_share_of_observed_keys": 0.957843137254902,
+            "common_share_of_observed_value": 0.9809389753966159,
+            "explicit_null": 0,
+            "zero": 0
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 4973,
+            "coverage": 0.9750980392156863,
+            "common_share_of_observed_keys": 0.982304443997587,
+            "common_share_of_observed_value": 0.9929321116183387,
+            "explicit_null": 0,
+            "zero": 0
+          },
+          "stores": {
+            "observed": 5088,
+            "coverage": 0.9976470588235294,
+            "common_share_of_observed_keys": 0.9601022012578616,
+            "common_share_of_observed_value": 0.9876923076923076,
+            "explicit_null": 0,
+            "zero": 0
+          }
+        }
+      }
+    },
+    "2024": {
+      "union": 1700,
+      "common": 1631,
+      "common_share": 0.9594117647058824,
+      "industry": {
+        "CS100001": {
+          "sales": {
+            "observed": 1688,
+            "coverage": 0.9929411764705882,
+            "common_share_of_observed_keys": 0.9662322274881516,
+            "common_share_of_observed_value": 0.9918009096440221,
+            "explicit_null": 0,
+            "zero": 0
+          },
+          "stores": {
+            "observed": 1700,
+            "coverage": 1.0,
+            "common_share_of_observed_keys": 0.9594117647058824,
+            "common_share_of_observed_value": 0.9915274457196558,
+            "explicit_null": 0,
+            "zero": 0
+          }
+        },
+        "CS200028": {
+          "sales": {
+            "observed": 1680,
+            "coverage": 0.9882352941176471,
+            "common_share_of_observed_keys": 0.9708333333333333,
+            "common_share_of_observed_value": 0.9934362525212207,
+            "explicit_null": 0,
+            "zero": 0
+          },
+          "stores": {
+            "observed": 1696,
+            "coverage": 0.9976470588235294,
+            "common_share_of_observed_keys": 0.9616745283018868,
+            "common_share_of_observed_value": 0.9875858130671732,
+            "explicit_null": 0,
+            "zero": 0
+          }
+        },
+        "CS100010": {
+          "sales": {
+            "observed": 1680,
+            "coverage": 0.9882352941176471,
+            "common_share_of_observed_keys": 0.9708333333333333,
+            "common_share_of_observed_value": 0.9836576642948602,
+            "explicit_null": 0,
+            "zero": 0
+          },
+          "stores": {
+            "observed": 1696,
+            "coverage": 0.9976470588235294,
+            "common_share_of_observed_keys": 0.9616745283018868,
+            "common_share_of_observed_value": 0.9882506985281223,
+            "explicit_null": 0,
+            "zero": 0
+          }
+        },
+        "CS300001": {
+          "sales": {
+            "observed": 1687,
+            "coverage": 0.9923529411764705,
+            "common_share_of_observed_keys": 0.966804979253112,
+            "common_share_of_observed_value": 0.9714123830389179,
+            "explicit_null": 0,
+            "zero": 0
+          },
+          "stores": {
+            "observed": 1700,
+            "coverage": 1.0,
+            "common_share_of_observed_keys": 0.9594117647058824,
+            "common_share_of_observed_value": 0.9812169472980365,
+            "explicit_null": 0,
+            "zero": 0
+          }
+        },
+        "CS100008": {
+          "sales": {
+            "observed": 1653,
+            "coverage": 0.9723529411764706,
+            "common_share_of_observed_keys": 0.9866908650937689,
+            "common_share_of_observed_value": 0.9890048111301428,
+            "explicit_null": 0,
+            "zero": 0
+          },
+          "stores": {
+            "observed": 1696,
+            "coverage": 0.9976470588235294,
+            "common_share_of_observed_keys": 0.9616745283018868,
+            "common_share_of_observed_value": 0.9889807162534435,
+            "explicit_null": 0,
+            "zero": 0
+          }
+        }
+      }
+    }
+  }
+}

@@ -19,6 +19,7 @@
 | 결합이 어디까지 검증됐는지 | [타당성 보고서](data/data-feasibility-report.md) · [상업](data/commercial-evidence.md) · [공간·인구](data/spatial-population-evidence.md) · [주거·시설·거시](data/residential-facilities-macro-evidence.md) · [프로파일링 노트북](../notebooks/02_source_profiling.ipynb) |
 | 자료가 언제 공개됐고 이용 가능한지 | [출처·이용 조건·공개 시점](DATA_SOURCES.md) |
 | 데이터에서 한 행의 단위와 결측·버전을 어떻게 다루는지 | [데이터 설계](design/data-design.md) · [Data Contract 01~12](data/contracts/README.md) · [집계 규칙](data/contracts/aggregation.md) · [계약 미결정 목록](data/contracts/decision-register.md) |
+| 서울 상권 관측 자료가 얼마나 겹치는지 | [5업종 EDA 결론과 차트](ml/task-009-eda-story.md) |
 | DB 테이블과 조회 규칙 | [물리 설계 목차](data/schema/README.md) · [물리 ERD](data/schema/physical-erd.md) · [테이블 명세](data/schema/table-specification.md) · [인덱스](data/schema/indexing-strategy.md) · [DB 검수표](data/schema/validation-strategy.md) |
 | 지도·상세·예측의 API 요청과 응답 | [REST 계약](design/api/README.md) · [OpenAPI](design/api/openapi.json) · [API 검토 기록](design/api/validation.md) |
 | 모델이 무엇을 예측하고 언제 게시되는지 | [ML 설계와 백테스트·승인 기준](design/ml-design.md) |
