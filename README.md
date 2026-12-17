@@ -5,7 +5,7 @@
   <p>서울의 주거와 상권을 한 지도에서 살펴봅니다.</p>
 </div>
 
-> **현재: 상세 설계 완료.** TASK-006 모노레포 구조까지 정리했습니다. [TASK-007 개발 환경 구축](https://github.com/minhyeok328/Loconomy/issues/8)은 미착수이며, 앱과 예측 모델은 아직 서비스하지 않습니다.
+> **현재: 상세 설계 완료.** TASK-006 모노레포 구조까지 정리했습니다. [TASK-007 개발 환경 구축](https://github.com/minhyeok328/Loconomy/issues/8)의 범위는 [로컬 개발 환경](docs/architecture/local-development.md)에 정리했습니다. 지도·분석 앱과 예측 모델은 아직 서비스하지 않습니다.
 
 ## 프로젝트 개요
 

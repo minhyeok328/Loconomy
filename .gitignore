@@ -39,6 +39,7 @@ node_modules/
 dist/
 build/
 *.tsbuildinfo
+/apps/frontend/next-env.d.ts
 
 # Test outputs
 /playwright/.cache/

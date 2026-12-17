@@ -1,0 +1,88 @@
+name: Development foundation
+on:
+  push:
+    branches: [main]
+    paths: &paths
+      - ".github/workflows/ci.yml"
+      - ".dockerignore"
+      - ".gitattributes"
+      - ".env.example"
+      - ".node-version"
+      - ".python-version"
+      - "apps/**"
+      - "infra/**"
+      - "tests/**"
+      - "compose.yaml"
+      - "package.json"
+      - "pnpm-*.yaml"
+      - "pyproject.toml"
+      - "uv.lock"
+  pull_request:
+    branches: [main]
+    paths: *paths
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.13.15"
+          enable-cache: false
+      - name: Python lint, typecheck and unit tests
+        run: |
+          uv sync --locked --all-packages
+          uv run --locked ruff check apps/backend infra tests
+          uv run --locked pyright
+          uv run --locked pytest apps/backend/tests -q
+      - name: Frontend lint, typecheck, unit tests and build
+        env:
+          NEXT_TELEMETRY_DISABLED: "1"
+        run: |
+          npm install --global pnpm@11.25.0
+          pnpm install --frozen-lockfile
+          pnpm lint
+          pnpm typecheck
+          pnpm test
+          pnpm build
+  compose-smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      COMPOSE_PROJECT_NAME: loconomy-smoke-ci
+      LOCONOMY_SMOKE: "1"
+      LOCONOMY_SMOKE_API_URL: http://127.0.0.1:8000
+      LOCONOMY_SMOKE_WEB_URL: http://127.0.0.1:3000
+      LOCONOMY_SMOKE_MLFLOW_URL: http://127.0.0.1:5000
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.13.15"
+          enable-cache: false
+      - name: Run HTTP, migration, data isolation and volume smoke tests
+        run: |
+          uv sync --locked --all-packages
+          docker compose --env-file .env.example config -q
+          docker compose --env-file .env.example up --build --wait --wait-timeout 120
+          uv run --locked pytest tests/integration -q
+      - name: Service status on failure
+        if: failure()
+        run: docker compose --env-file .env.example ps -a
+      - name: Remove only this job's disposable project
+        if: always()
+        run: docker compose --env-file .env.example down -v
