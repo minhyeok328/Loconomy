@@ -2,7 +2,7 @@
 
 **두 방향 모두 상대 시장 정보의 안정적인 이득은 확인하지 못했다. 개별 아파트 추정은 트리보다 유사 거래 기준이 나았고, 같은 단지 후보로 좁히면 평균은 개선됐지만 매 분기 나아지지는 않았다.**
 
-[공개 5업종 EDA](task-009-eda-story.md) · [합성 평가와 MLflow](task-009-evaluation.md) · [Issue #10](https://github.com/minhyeok328/Loconomy/issues/10)
+[공개 5업종 EDA](task-009-eda-story.md) · [한 분기·연속 쇠퇴 모의 예측](task-009-persistence.md) · [합성 평가와 MLflow](task-009-evaluation.md) · [Issue #10](https://github.com/minhyeok328/Loconomy/issues/10)
 
 여기의 수치는 서울 전체 **개발 표본의 모델 평가 오차**다. 시장 가격, 가격·거래량 추이, 행정동별 집계, 원본 행, 개별 예측은 공개하지 않는다. 사용한 것은 2021~24 관측이며 2025년 **최종 평가의 실거래·상권 원본은 열지 않았다.** 비교 대상이 같은 표 안에서만 숫자를 비교할 수 있다.
 
