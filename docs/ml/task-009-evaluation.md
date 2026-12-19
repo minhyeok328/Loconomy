@@ -2,7 +2,7 @@
 
 [Issue #10](https://github.com/minhyeok328/Loconomy/issues/10) · [ML 설계](../design/ml-design.md) · [Data Contract 10/11](../data/contracts/contracts-08-12.md#10-feature) · [TASK-008 원천 검증](../data/task-008-m01-evidence.md)
 
-**이 문서는 합성 평가 경로만 다룬다.** 실제 Track A 탐색은 [연구 보고서](task-009-research.md)에 별도로 정리했다. TASK-008은 관측 Fact를 실제 적재했지만, 같은 공간·당시 가용 시점을 함께 입증한 역사 Mart를 만들지 못했다. 제한된 2026 표본이나 현재 주소를 당시 검증된 Track B 정답 또는 피처로 간주하지 않는다. CLI는 합성 자료만 생성하며 실제 데이터 경로, 모델 등록·게시, 최종 Holdout 옵션을 받지 않는다.
+**이 문서는 합성 평가 경로만 다룬다.** 실제 Track A 탐색은 [EDA 종합](task-009-eda-summary.md)과 [실험별 재현 기록](task-009-research.md)에서 확인한다. TASK-008은 관측 Fact를 실제 적재했지만, 같은 공간·당시 가용 시점을 함께 입증한 역사 Mart를 만들지 못했다. 제한된 2026 표본이나 현재 주소를 당시 검증된 Track B 정답 또는 피처로 간주하지 않는다. CLI는 합성 자료만 생성하며 실제 데이터 경로, 모델 등록·게시, 최종 Holdout 옵션을 받지 않는다.
 
 | 모델 | 합성 기준선과 비교 | 평가 단위 |
 | --- | --- | --- |
@@ -32,5 +32,5 @@ UV_PROJECT_ENVIRONMENT=.venv-tracking uv run --locked --no-default-groups --grou
 ## 실제 검증 전 필요한 근거와 결정
 
 - 실제 Feature Snapshot: Track A 출처별 지연 가정, Track B 당시 원본 및 시점별 도형·코드, 유사 거래/전년 동기 입력의 실제 생성 경로와 PIT 점검.
-- ML-03: 2/3 사건 후보의 최종 감소율, 모집단과 공식 지표 비교, 불균형·완전 관측 선택 편향 검토. 잠정 임계는 실제 신호 계산에 적용하지 않았다.
+- ML-03: 2/3 사건 후보의 최종 감소율, 모집단과 공식 지표 비교, 불균형·완전 관측 선택 편향 검토. 이 CLI는 실제 신호를 계산하지 않는다. 별도 [실데이터 연구](task-009-persistence.md)에서 잠정 임계를 적용했지만, 제품 라벨로 승인한 것은 아니다.
 - 80%는 모델 공통 합격 기준이 아니다. 기준선·개발 검증 후 모델별 기준·표본·지역 안정성·불확실성과 필수 승인 범위를 최종 Holdout 전에 확정한다. 이 합성 경로에는 실제 성능, 예측, 모델 승인·게시 결과가 없다.

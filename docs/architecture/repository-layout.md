@@ -2,9 +2,9 @@
 
 [Issue #7](https://github.com/minhyeok328/Loconomy/issues/7) · [검토 기록](repository-layout-review.md) · [도메인 경계](module-boundaries.md)
 
-이 문서는 코드를 둘 경로, 허용하는 의존 방향, Git에 올릴 파일을 정합니다. 서비스별 책임과 경계를 나눈 이유는 [모듈 경계](module-boundaries.md)를 보세요. 아래에 표시한 새 앱·패키지·실행 설정은 아직 구성하지 않았습니다.
+이 문서는 코드를 둘 경로, 허용하는 의존 방향, Git에 올릴 파일을 정합니다. 서비스별 책임과 경계를 나눈 이유는 [모듈 경계](module-boundaries.md)를 보세요. 아래 트리는 TASK-006에서 정한 목표 구조입니다. 실제로 구현된 범위는 [현재 진행 현황](../README.md#현재-진행-현황)을 따릅니다.
 
-## 현재 상태와 목표 트리
+## TASK-006 설계 당시와 목표 트리
 
 TASK-006 착수 기준에 Git으로 확인된 상위 경로는 assets/, data/manifests/, data/profiling/, docs/, notebooks/ 및 README.md·AGENTS.md·.gitignore·LICENSE다. 노트북과 산하 Python은 TASK-002 조사 증거다. 아래에서 기존으로 표시하지 않은 앱·패키지·테스트·인프라 경로는 **후속 구현 목표**다. 빈 디렉터리나 README만 있는 가짜 패키지를 미리 만들지 않는다.
 

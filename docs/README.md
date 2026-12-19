@@ -2,6 +2,15 @@
 
 프로젝트가 궁금하면 [저장소 README](../README.md)부터, 구현하거나 검토할 때는 아래에서 필요한 기준 문서로 바로 이동하세요. 설계 문서와 실제 검증 증거를 구분했습니다.
 
+## 현재 진행 현황
+
+| 작업 | 확인된 상태 |
+| --- | --- |
+| [TASK-007 #8](https://github.com/minhyeok328/Loconomy/issues/8) · 개발 환경 | 완료. 로컬 실행·검증 기반이 있으며 웹은 개발 상태 확인 화면입니다. |
+| [TASK-008 #9](https://github.com/minhyeok328/Loconomy/issues/9) · 첫 ETL | 확보한 M01 원천 검증 완료. 당시 공간 매핑·가용성을 입증하지 못한 관측은 원천 Fact로 남깁니다. [검증 기록](data/task-008-m01-evidence.md) |
+| [TASK-009 #10](https://github.com/minhyeok328/Loconomy/issues/10) · EDA와 예측 연구 | [EDA·실험 결론](ml/task-009-eda-summary.md)을 정리했습니다. 이슈는 열려 있고, 실측 Track B와 2025년 최종 평가·서비스 모델 승인은 남아 있습니다. |
+| [TASK-010 #11](https://github.com/minhyeok328/Loconomy/issues/11) · 관측 API | 착수 범위를 정했습니다. 첫 구현 대상은 지역 검색이며, 현재 API는 health/readiness만 제공합니다. 미승인 예측은 제공하지 않습니다. |
+
 ## 처음 읽는 순서
 
 1. [서비스 개요](planning/service-overview.md): 누가 무엇을 알아보고, 주거와 상권을 왜 함께 분석하는지.
@@ -19,10 +28,9 @@
 | 결합이 어디까지 검증됐는지 | [타당성 보고서](data/data-feasibility-report.md) · [상업](data/commercial-evidence.md) · [공간·인구](data/spatial-population-evidence.md) · [주거·시설·거시](data/residential-facilities-macro-evidence.md) · [프로파일링 노트북](../notebooks/02_source_profiling.ipynb) |
 | 자료가 언제 공개됐고 이용 가능한지 | [출처·이용 조건·공개 시점](DATA_SOURCES.md) |
 | 데이터에서 한 행의 단위와 결측·버전을 어떻게 다루는지 | [데이터 설계](design/data-design.md) · [Data Contract 01~12](data/contracts/README.md) · [집계 규칙](data/contracts/aggregation.md) · [계약 미결정 목록](data/contracts/decision-register.md) |
-| 서울 상권 관측 자료가 얼마나 겹치는지 | [5업종 EDA 결론과 차트](ml/task-009-eda-story.md) |
 | DB 테이블과 조회 규칙 | [물리 설계 목차](data/schema/README.md) · [물리 ERD](data/schema/physical-erd.md) · [테이블 명세](data/schema/table-specification.md) · [인덱스](data/schema/indexing-strategy.md) · [DB 검수표](data/schema/validation-strategy.md) |
 | 지도·상세·예측의 API 요청과 응답 | [REST 계약](design/api/README.md) · [OpenAPI](design/api/openapi.json) · [API 검토 기록](design/api/validation.md) |
-| 연구에서 어떤 결론을 내렸는지 | [EDA 종합: 주거·상권에서 확인한 것](ml/task-009-eda-summary.md) · [Track A 결과와 재현](ml/task-009-research.md) |
+| EDA·예측 연구를 어디서 읽는지 | [EDA 종합](ml/task-009-eda-summary.md) · [실험·차트 재현](ml/task-009-eda-summary.md#부록-실험과-차트-재현) |
 | 모델이 무엇을 예측하고 언제 게시되는지 | [ML 설계와 백테스트·승인 기준](design/ml-design.md) |
 | 로컬에서 실행하고 테스트하기 | [개발 환경·마이그레이션·스모크 가이드](architecture/local-development.md) |
 | 실행 구성과 데이터 이동 | [시스템 아키텍처](architecture/system-architecture.md) · [데이터 흐름](architecture/data-flow.md) · [기술 스택](design/tech-stack.md) |
