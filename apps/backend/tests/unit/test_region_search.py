@@ -31,7 +31,12 @@ def test_region_search_rejects_invalid_request(
 
 
 def test_region_search_fails_closed_without_verified_data() -> None:
-    with TestClient(create_app(Settings())) as client:
+    from loconomy_api.regions import RegionSnapshot
+
+    async def no_data(period: str) -> RegionSnapshot | None:
+        return None
+
+    with TestClient(create_app(Settings(), region_reader=no_data)) as client:
         response = client.get(URL, params={"q": "성동", "period": "2024Q1"})
     assert response.status_code == 503
     assert response.headers["cache-control"] == "no-store"
@@ -133,3 +138,18 @@ def test_region_reader_unexpected_error_returns_a_safe_response() -> None:
     assert response.headers["cache-control"] == "no-store"
     assert response.json()["code"] == "INTERNAL_ERROR"
     assert "sensitive internal diagnostic" not in response.text
+
+
+def test_withdrawal_during_a_request_does_not_return_results_or_a_cursor() -> None:
+    from loconomy_api.regions import RegionSnapshot
+
+    async def withdrawn() -> bool:
+        return False
+
+    async def read(period: str) -> RegionSnapshot:
+        return RegionSnapshot("v1", frozenset({"v1"}), (), publication_id=5, is_current=withdrawn)
+
+    with TestClient(create_app(Settings(), region_reader=read)) as client:
+        response = client.get(URL, params={"q": "모형", "period": "2023Q2"})
+    assert (response.status_code, response.json()["code"]) == (503, "SERVICE_UNAVAILABLE")
+    assert "items" not in response.json()

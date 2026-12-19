@@ -45,7 +45,7 @@ def sql(db: str, query: str) -> str:
 
 def test_database_boundary_and_migration() -> None:
     assert sql("loconomy", "SELECT PostGIS_Version()")
-    assert sql("loconomy", "SELECT version_num FROM alembic_version") == "0002_m01_typed"
+    assert sql("loconomy", "SELECT version_num FROM alembic_version") == "0003_region_search"
     assert sql(
         "loconomy", "SELECT has_database_privilege('loconomy_web','loconomy_mlflow','CONNECT')"
     ) == "f"
