@@ -8,12 +8,15 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.ext.asyncio import create_async_engine
 
+from .regions import RegionReader, create_region_router
 from .settings import Settings
 
 Probe = Callable[[], Awaitable[bool]]
 
 
-def create_app(settings: Settings, *, probe: Probe | None = None) -> FastAPI:
+def create_app(
+    settings: Settings, *, probe: Probe | None = None, region_reader: RegionReader | None = None,
+) -> FastAPI:
     engine = create_async_engine(
         settings.database_url(),
         connect_args={"connect_timeout": 3, "options": "-c statement_timeout=2500"},
@@ -58,6 +61,7 @@ def create_app(settings: Settings, *, probe: Probe | None = None) -> FastAPI:
             headers={"Cache-Control": "no-store"},
         )
 
+    app.include_router(create_region_router(region_reader))
     return app
 
 
