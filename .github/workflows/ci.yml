@@ -97,6 +97,21 @@ jobs:
           SQL
           LOCONOMY_DB_NAME=loconomy_etl_validation LOCONOMY_DB_USER=loconomy_etl_fixture LOCONOMY_DB_PASSWORD=fixture-local-only uv run --locked alembic -c infra/db/alembic.ini upgrade head
           uv run --locked pytest tests/integration/test_m01_postgis.py -q
+      - name: Verify region search through the real read-only API role
+        env:
+          LOCONOMY_REGION_FIXTURE_DSN: postgresql://loconomy_etl_fixture:fixture-local-only@127.0.0.1:5432/loconomy_region_fixture
+          LOCONOMY_DB_NAME: loconomy_region_fixture
+        run: |
+          docker compose --env-file .env.example exec -T db psql -v ON_ERROR_STOP=1 -U loconomy_bootstrap -d postgres <<'SQL'
+          CREATE DATABASE loconomy_region_fixture OWNER loconomy_etl_fixture;
+          REVOKE ALL ON DATABASE loconomy_region_fixture FROM PUBLIC;
+          GRANT CONNECT ON DATABASE loconomy_region_fixture TO loconomy_web;
+          \connect loconomy_region_fixture
+          CREATE EXTENSION postgis;
+          SQL
+          LOCONOMY_DB_USER=loconomy_etl_fixture LOCONOMY_DB_PASSWORD=fixture-local-only uv run --locked alembic -c infra/db/alembic.ini upgrade head
+          source .env.example
+          LOCONOMY_DB_USER=loconomy_web LOCONOMY_DB_PASSWORD="$LOCONOMY_API_PASSWORD" uv run --locked pytest tests/integration/test_region_postgis.py -q
       - name: Service status on failure
         if: failure()
         run: docker compose --env-file .env.example ps -a
