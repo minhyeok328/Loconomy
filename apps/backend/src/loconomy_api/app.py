@@ -8,6 +8,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.ext.asyncio import create_async_engine
 
+from .region_store import postgis_region_reader
 from .regions import RegionReader, create_region_router
 from .settings import Settings
 
@@ -61,7 +62,8 @@ def create_app(
             headers={"Cache-Control": "no-store"},
         )
 
-    app.include_router(create_region_router(region_reader))
+    reader = region_reader if region_reader is not None else postgis_region_reader(engine)
+    app.include_router(create_region_router(reader))
     return app
 
 

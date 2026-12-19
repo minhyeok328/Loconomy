@@ -86,6 +86,8 @@ class RegionSnapshot:
     version: str
     known_versions: frozenset[str]
     items: tuple[RegionItem, ...]
+    publication_id: int | None = None
+    is_current: Callable[[], Awaitable[bool]] | None = None
 
 
 type RegionReader = Callable[[str], Awaitable[RegionSnapshot | None]]
@@ -104,6 +106,7 @@ class CursorState:
     scope: SearchScope
     version: str
     offset: int
+    publication_id: int | None
     expires_at: float
 
 
@@ -181,7 +184,9 @@ def create_region_router(reader: RegionReader | None) -> APIRouter:
             snapshot = None
         if snapshot is None:
             return error(503, "SERVICE_UNAVAILABLE", "검증된 지역 검색 자료가 준비되지 않았습니다.")
-        if state is not None and state.version != snapshot.version:
+        if state is not None and (state.version, state.publication_id) != (
+            snapshot.version, snapshot.publication_id,
+        ):
             return error(409, "CONTEXT_STALE", "검색 결과가 변경되었습니다. 다시 조회해 주세요.")
         if query.boundary_version is not None and query.boundary_version != snapshot.version:
             if query.boundary_version not in snapshot.known_versions:
@@ -191,10 +196,19 @@ def create_region_router(reader: RegionReader | None) -> APIRouter:
         offset = state.offset if state is not None else 0
         matches = rank(snapshot.items, scope.term)
         end = offset + query.limit
+        if snapshot.is_current is not None:
+            try:
+                current = await snapshot.is_current()
+            except (SQLAlchemyError, TimeoutError, OSError):
+                current = False
+            if not current:
+                return error(503, "SERVICE_UNAVAILABLE", "검색 자료의 현재 게시 상태를 확인할 수 없습니다.")
         next_cursor = None
         if end < len(matches):
             next_cursor = token_urlsafe(24)
-            cursors[next_cursor] = CursorState(scope, snapshot.version, end, monotonic() + 900)
+            cursors[next_cursor] = CursorState(
+                scope, snapshot.version, end, snapshot.publication_id, monotonic() + 900,
+            )
             if len(cursors) > 2048:
                 cursors.popitem(last=False)
 
