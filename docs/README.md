@@ -9,7 +9,7 @@
 | [TASK-007 #8](https://github.com/minhyeok328/Loconomy/issues/8) · 개발 환경 | 완료. 로컬 실행·검증 기반이 있으며 웹은 개발 상태 확인 화면입니다. |
 | [TASK-008 #9](https://github.com/minhyeok328/Loconomy/issues/9) · 첫 ETL | 확보한 M01 원천 검증 완료. 당시 공간 매핑·가용성을 입증하지 못한 관측은 원천 Fact로 남깁니다. [검증 기록](data/task-008-m01-evidence.md) |
 | [TASK-009 #10](https://github.com/minhyeok328/Loconomy/issues/10) · EDA와 예측 연구 | [EDA·실험 결론](ml/task-009-eda-summary.md)을 정리했습니다. 이슈는 열려 있고, 실측 Track B와 2025년 최종 평가·서비스 모델 승인은 남아 있습니다. |
-| [TASK-010 #11](https://github.com/minhyeok328/Loconomy/issues/11) · 관측 API | [지역 검색](design/api/README.md#지역-검색의-현재-구현)은 검증된 게시 사전을 PostGIS에서 읽습니다. 합성 자료로 확인했으며 실제 서울 자료는 게시하지 않았습니다. 지도·상세·예측은 아직 제공하지 않습니다. |
+| [TASK-010 #11](https://github.com/minhyeok328/Loconomy/issues/11) · 관측 API | [관측 API 검증](design/api/task-010-observation-verification.md): 지역 검색·관측 지도·상세의 게시 데이터 조회를 합성 PostGIS에서 확인했습니다. 실제 서울 자료·건별 매매·승인된 예측은 아직 제공하지 않습니다. |
 
 ## 처음 읽는 순서
 
