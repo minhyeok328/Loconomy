@@ -22,7 +22,7 @@
 | 서울 상권 관측 자료가 얼마나 겹치는지 | [5업종 EDA 결론과 차트](ml/task-009-eda-story.md) |
 | DB 테이블과 조회 규칙 | [물리 설계 목차](data/schema/README.md) · [물리 ERD](data/schema/physical-erd.md) · [테이블 명세](data/schema/table-specification.md) · [인덱스](data/schema/indexing-strategy.md) · [DB 검수표](data/schema/validation-strategy.md) |
 | 지도·상세·예측의 API 요청과 응답 | [REST 계약](design/api/README.md) · [OpenAPI](design/api/openapi.json) · [API 검토 기록](design/api/validation.md) |
-| 실제로 어떤 예측 실험을 했는지 | [TASK-009 Track A 결과와 재현](ml/task-009-research.md) |
+| 연구에서 어떤 결론을 내렸는지 | [EDA 종합: 주거·상권에서 확인한 것](ml/task-009-eda-summary.md) · [Track A 결과와 재현](ml/task-009-research.md) |
 | 모델이 무엇을 예측하고 언제 게시되는지 | [ML 설계와 백테스트·승인 기준](design/ml-design.md) |
 | 로컬에서 실행하고 테스트하기 | [개발 환경·마이그레이션·스모크 가이드](architecture/local-development.md) |
 | 실행 구성과 데이터 이동 | [시스템 아키텍처](architecture/system-architecture.md) · [데이터 흐름](architecture/data-flow.md) · [기술 스택](design/tech-stack.md) |
