@@ -49,3 +49,5 @@ Parallel Routes와 Intercepting Routes는 오버레이 진입, 독립 URL 직접
 - 회원가입 없이 전체 탐색·상세·비교를 이용할 수 있습니다. 지도 렌더러는 MapLibre GL JS를 사용합니다. 배경 지도·지오코딩 공급자, 브랜드 색, 구체적인 경로와 화면 규격은 후속 설계에서 선택합니다. [기술 스택](tech-stack.md#지도와-공간-시각화)
 
 [기능 요구사항](../planning/functional-requirements.md) · [검수 기준](../planning/acceptance-criteria.md)
+
+[TASK-011 로컬 화면 구현 및 실행](task-011-local-preview.md)
