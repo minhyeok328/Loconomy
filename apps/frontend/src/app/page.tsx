@@ -1,10 +1,16 @@
 import { isReady } from "../lib/status";
+import { Suspense } from "react";
+import Atlas from "../atlas/atlas";
+import { sampleSeries } from "../atlas/sample";
+import "maplibre-gl/dist/maplibre-gl.css";
+import "../atlas/atlas.css";
 
 export const dynamic = "force-dynamic";
 
 async function apiIsReady() {
   // Server-only: never expose the internal URL as a NEXT_PUBLIC variable.
-  const internal = process.env.LOCONOMY_API_INTERNAL_URL ?? "http://127.0.0.1:8000";
+  const internal =
+    process.env.LOCONOMY_API_INTERNAL_URL ?? "http://127.0.0.1:8000";
   try {
     const response = await fetch(new URL("/readyz", internal), {
       cache: "no-store",
@@ -16,15 +22,28 @@ async function apiIsReady() {
   }
 }
 
-export default async function Home() {
+async function ApiStatus() {
   const ready = await apiIsReady();
   return (
-    <main>
-      <h1>Loconomy 개발 환경</h1>
-      <p data-api-status={ready ? "ready" : "unavailable"}>
-        {ready ? "API와 데이터베이스가 연결되었습니다." : "API 연결을 기다리고 있습니다."}
-      </p>
-      <p>지도와 분석 기능은 아직 제공하지 않습니다.</p>
-    </main>
+    <p hidden data-api-status={ready ? "ready" : "unavailable"}>
+      {ready
+        ? "API와 데이터베이스가 연결되었습니다."
+        : "API 연결을 기다리고 있습니다."}
+    </p>
+  );
+}
+
+export default function Home() {
+  return (
+    <>
+      <Suspense fallback={<p>성수동 지도를 준비하고 있습니다…</p>}>
+        <Atlas
+          data={process.env.NODE_ENV === "development" ? sampleSeries() : []}
+        />
+      </Suspense>
+      <Suspense>
+        <ApiStatus />
+      </Suspense>
+    </>
   );
 }
