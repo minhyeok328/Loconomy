@@ -15,7 +15,7 @@ corepack pnpm --filter @loconomy/frontend dev --hostname 127.0.0.1 --port 3011
 
 - [지도](http://127.0.0.1:3011/preview)
 - [가상 행정동 상세 직접 접속](http://127.0.0.1:3011/preview/detail/demo-d1)
-- 기본 /와 /healthz는 기존 환경 진단 책임을 유지합니다.
+- 기본 `/`는 [성수동 지도 화면](ui-ux-design.md#확정한-지도-화면)입니다. API 연결 상태는 첫 화면의 `data-api-status`에 남기고 웹 상태 확인은 `/healthz`에서 제공합니다. 이 문서의 외부 요청 없는 검증은 `/preview`에만 해당합니다.
 - `LOCONOMY_LOCAL_PREVIEW=1`인 개발 서버에서만 테스트 경로가 열립니다. 운영 빌드는 해당 값으로 실행해도 404를 반환합니다.
 
 ## 화면 및 데이터 흐름

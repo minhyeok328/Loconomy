@@ -332,8 +332,8 @@ DEC는 이번 작업의 요구사항 식별자입니다. 결정과 그 근거는
 | Next.js 상세 오버레이 구현 | Proposed | Project Phase 04 설계 후보와 09 프로토타입. 직접 접속·새로고침·지도 복귀·초점 검증 |
 | GeoJSON 단순화 허용 오차 | Proposed | Project Phase 04 기준 설계, 06·09 표본 검증. 위상, 틈·중첩, 파일 크기·렌더링 |
 | 개별 상권 경계 제공 방식 | Proposed | Project Phase 04 및 09 지도 실측. 정적/Viewport 응답 크기·변경 주기·지연 비교 |
-| 지도 타일·지오코딩 공급자 | Deferred | Project Phase 04·09 검토, 적용 전 결정. 서울 커버리지, 품질·약관·비용·요청 한도 |
-| 브랜드 색상 | Deferred | Project Phase 04 디자인과 09 검증. 접근성·명암·지도 범례 가독성 |
+| 배경 지도 및 색상 | Accepted(첫 화면) | [Loconomy Custom C안](../design/ui-ux-design.md#확정한-지도-화면). OpenFreeMap Bright와 네이비·민트 선택 마커를 적용합니다. |
+| 공개 운영 조건 및 지오코딩 | Deferred | 서울 전역 커버리지, 이용 조건, 요청 한도와 가용성을 검토하고 지오코딩 공급자를 결정합니다. |
 | 클라우드 배포·Nginx·CDN | Deferred | Project Phase 10, 전체 로컬 완성 후. 메모리·데이터 크기·응답·추론 실측과 비용 |
 | 물리 ERD | Accepted(설계) | [ADR-018](#adr-018). 구현·실측 항목은 [물리 설계 등록부](../data/schema/decision-register.md)에서 추적 |
 | 상세 REST API/OpenAPI | 완료(설계) | [TASK-005 계약과 검수](../design/api/README.md). 서버·화면 구현 및 모델/게시 승인 검증은 별도 |
