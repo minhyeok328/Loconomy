@@ -4,6 +4,9 @@
 !package.json
 !pnpm-lock.yaml
 !pnpm-workspace.yaml
+!assets/
+!assets/branding/
+!assets/branding/logo.png
 !apps/
 !apps/backend/
 !apps/backend/pyproject.toml

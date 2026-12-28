@@ -6,6 +6,7 @@ COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY apps/frontend/package.json apps/frontend/package.json
 RUN pnpm install --frozen-lockfile
 COPY apps/frontend/ apps/frontend/
+COPY assets/branding/logo.png assets/branding/logo.png
 RUN pnpm --filter @loconomy/frontend build
 ENV NODE_ENV=production
 USER node
