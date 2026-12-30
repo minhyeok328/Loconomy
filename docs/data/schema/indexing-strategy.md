@@ -1,6 +1,6 @@
 # 조회 경로와 인덱스
 
-[목차](README.md) · [테이블 명세](table-specification.md) · [검수표](validation-strategy.md)
+[목차](README.md) · [테이블 명세](table-specification.md) · [DB 불변조건](validation-strategy.md)
 
 **제약을 지키는 인덱스와 조회를 빠르게 하는 인덱스를 구분한다.** 아래는 물리 설계다. 현재 인덱스를 생성했거나 응답 시간을 실측한 결과가 아니다. V는 `dataset_version_id`, Q는 `period_id`다.
 
@@ -58,4 +58,4 @@ B-tree는 동등 조건을 앞에, 기간·정렬 조건을 뒤에 둔다. 분�
 
 원천 크기·분기별 편차를 반영한 데이터로 지도 전역/좁은 Viewport, 지역 상세·비교, 업종별 추이, 원천 재처리·계보, 철회 조회를 비교한다. `EXPLAIN (ANALYZE, BUFFERS)`로 추정/실행 행 수, 필터 손실, 버퍼 읽기, 정렬·임시 파일을 확인한다. 적재 시간·인덱스 크기·쓰기 비용도 기록한다. 공간 검색 조건의 좌표계를 맞추고 검색 대상 geom에 매번 변환 함수를 씌워 인덱스 경로를 잃지 않는지 확인한다.
 
-전역 지도의 분기 우선 인덱스, 지역명 검색, BRIN·파티셔닝·Materialized View·공유 캐시·복제는 실측 이후 결정한다. 파티션 키와 기존 업무 유일성이 충돌하거나 철회 후 캐시를 즉시 차단할 수 없다면 도입하지 않는다. [보류 근거](decision-register.md)
+전역 지도의 분기 우선 인덱스, 지역명 검색, BRIN·파티셔닝·Materialized View·공유 캐시·복제는 실측 이후 결정한다. 파티션 키와 기존 업무 유일성이 충돌하거나 철회 후 캐시를 즉시 차단할 수 없다면 도입하지 않는다. [보류 근거](../contracts/decision-register.md)

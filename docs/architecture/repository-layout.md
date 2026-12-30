@@ -1,8 +1,8 @@
 # TASK-006 · 모노레포 구조와 의존 규칙
 
-[Issue #7](https://github.com/minhyeok328/Loconomy/issues/7) · [검토 기록](repository-layout-review.md) · [도메인 경계](module-boundaries.md)
+[Issue #7](https://github.com/minhyeok328/Loconomy/issues/7)
 
-이 문서는 코드를 둘 경로, 허용하는 의존 방향, Git에 올릴 파일을 정합니다. 서비스별 책임과 경계를 나눈 이유는 [모듈 경계](module-boundaries.md)를 보세요. 아래 트리는 TASK-006에서 정한 목표 구조입니다. 실제로 구현된 범위는 [현재 진행 현황](../README.md#현재-진행-현황)을 따릅니다.
+웹과 API는 OpenAPI 계약을 공유합니다. API·ETL·ML은 서로의 실행 코드를 가져오지 않고 게시 데이터와 버전을 고정한 스냅샷으로 연결합니다. DB 변경은 Alembic 이력 하나로 관리합니다. 아래 트리는 TASK-006에서 정한 목표 구조입니다. 실제로 구현된 범위는 [현재 진행 현황](../README.md#현재-진행-현황)을 따릅니다.
 
 ## TASK-006 설계 당시와 목표 트리
 
@@ -102,4 +102,4 @@ loconomy_core ──> 다른 Loconomy 패키지 없음
 
 [.gitignore](../../.gitignore)는 새 파일의 추적 방지 장치이지 보안 경계가 아니다. 이미 추적된 파일에는 적용되지 않으며 강제 추가로 우회할 수 있다. 릴리스/푸시 전 staging 목록과 공개 허용 여부를 검토한다. 비밀이 이미 커밋되면 파일을 지우는 것만으로 노출이 없어지지 않으므로 별도 폐기·회전 및 저장소 조치가 필요하다. 이 TASK에서 Secret 파일, 디렉터리, 볼륨 또는 데이터는 만들거나 옮기지 않는다.
 
-[Git 제외 규칙 참고](https://git-scm.com/docs/gitignore) · [시스템 아키텍처](system-architecture.md) · [데이터 흐름](data-flow.md) · [기술 스택](../design/tech-stack.md)
+[Git 제외 규칙 참고](https://git-scm.com/docs/gitignore) · [시스템 아키텍처](system-architecture.md) · [기술 스택](../design/tech-stack.md)

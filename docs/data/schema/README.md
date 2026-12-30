@@ -9,8 +9,8 @@
 | 저장 위치, 개체 간 관계와 선택적 FK | [물리 ERD](physical-erd.md) |
 | 테이블별 Grain, 자료형, PK·FK, 업무 키와 제약 | [테이블 명세](table-specification.md) |
 | PIT·지도·상세·비교·게시 조회와 인덱스 근거 | [인덱스 전략](indexing-strategy.md) |
-| DB·적재·게시 책임, 반례와 기대 결과 | [검수표](validation-strategy.md) |
-| ERD-DEC-01~32, 실측이 필요한 항목과 결정 시점 | [결정 등록부](decision-register.md) |
+| 재적재와 게시·철회 테스트 | [DB 불변조건](validation-strategy.md) |
+| 실측이 필요한 항목과 결정 시점 | [미결정 사항](../contracts/decision-register.md) |
 
 ## 구현 순서
 

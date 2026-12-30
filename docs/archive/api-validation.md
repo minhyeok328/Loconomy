@@ -1,6 +1,6 @@
 # TASK-005 · 계약 검토 기록
 
-[설계 안내](README.md) · [OpenAPI 명세](openapi.json) · [Issue #6](https://github.com/minhyeok328/Loconomy/issues/6)
+[설계 안내](../design/api/README.md) · [OpenAPI 명세](../design/api/openapi.json) · [Issue #6](https://github.com/minhyeok328/Loconomy/issues/6)
 
 2026-12-16 기준. 아래 예시는 합성 데이터다. 브라우저, FastAPI, DB, ML 또는 실제 게시본을 연결해 검증한 결과가 아니다.
 
@@ -9,7 +9,7 @@
 - [OpenAPI 3.1 공식 문서 스키마](https://spec.openapis.org/oas/3.1/schema/2026-11-05)로 openapi.json 전체를 검증했다. JSON Schema Draft 2020-12로 컴포넌트 30개와 내부 참조 201개를 확인했다.
 - 10개 오퍼레이션의 요청 예시 10개를 경로 변수·쿼리 타입·필수 조건과 대조했다. 응답·본문·정적 GeoJSON 예시의 스키마 검증은 105건(공통 오류 예시 참조를 오퍼레이션별로 포함)이다. 계약 간 관계는 추가로 24개를 단언했다.
 - 유효하지 않은 페이로드 36개가 거부됐다. 예: 큰 ID 숫자/지수형 문자열, 미관측 0 대체, 관측값 null, 관측 계보 없음, 부분 범위 표시 없음, 위도/경도 순서 오류, 미승인/철회의 값·설명·버전 포함.
-- [M01/M03 범위](../../planning/mvp-scope.md#개발-마일스톤), [지도 아키텍처](../tech-stack.md#지도와-공간-시각화), [논리 집계 및 직렬화](../../data/contracts/contracts-01-06.md), [결측·승인·게시](../../data/contracts/contracts-08-12.md), [활성본·철회](../../data/schema/validation-strategy.md)와 계약을 대조했다.
+- [M01/M03 범위](../planning/mvp-scope.md#개발-마일스톤), [지도 아키텍처](../design/tech-stack.md), [논리 집계 및 직렬화](../data/contracts/contracts-01-06.md), [결측·승인·게시](../data/contracts/contracts-08-12.md), [활성본·철회](../data/schema/validation-strategy.md)와 계약을 대조했다.
 
 - 변경 Markdown의 저장소 내부 링크 73개(고유 목적지 36개, 앵커 7개 포함)를 base tree 및 변경 예정본에서 확인했다.
 
@@ -30,5 +30,5 @@
 
 - FastAPI·Pydantic 실제 HTTP 응답과 프런트 Zod·Adapter의 계약 호환성, 잘못된 Page Cursor·뒤로가기·새로고침·동시 게시 전환의 검증은 구현 후에 한다.
 - 실제 PostGIS에서 거리·Viewport·정적 경계 ID 결합·도형 간 틈/중첩/단순화 오차와 전송 크기를 비교한다. 개별 상권 폴리곤 전송 방법, 한도·정렬 성능은 실측 전 확정하지 않았다.
-- 출처 커버리지·좌표·거래 식별 근거, 저표본 및 NUMERIC 정밀도, 실제 모델 입력 서명·합격선·승인 범위, 철회·공유 캐시 무효화 실측은 [ERD 결정 등록부](../../data/schema/decision-register.md) 및 [논리 계약 미결정](../../data/contracts/decision-register.md)에서 추적한다. PARTIALLY_VERIFIED 원천 Gate와 Release Gate는 그대로다.
+- 출처 커버리지·좌표·거래 식별 근거, 저표본 및 NUMERIC 정밀도, 실제 모델 입력 서명·합격선·승인 범위, 철회·공유 캐시 무효화 실측은 [미결정 사항](../data/contracts/decision-register.md)에서 추적한다. PARTIALLY_VERIFIED 원천 Gate와 Release Gate는 그대로다.
 - TASK-006, 마이그레이션·ETL·API·UI 구현, 서버/배포, 실제 모델·공간 데이터 검증은 본 작업의 완료 조건에 포함하지 않는다.

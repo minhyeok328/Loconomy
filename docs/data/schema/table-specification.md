@@ -1,13 +1,13 @@
 # 테이블 명세
 
-[설계 목차](README.md) · [ERD](physical-erd.md) · [인덱스](indexing-strategy.md) · [검수표](validation-strategy.md)
+[설계 목차](README.md) · [ERD](physical-erd.md) · [인덱스](indexing-strategy.md) · [DB 불변조건](validation-strategy.md)
 
 ## 표기와 공통 제약
 
 - A = 첫 적재 필수, B = M01 내 후속, C = 이후 확장. 조건부는 해당 기능의 근거 확보 후에만 도입한다. `?`만 NULL 허용이며 나머지는 NOT NULL이다. 각 표의 PK는 별도 표기가 없으면 `BIGINT GENERATED ALWAYS AS IDENTITY`다. 모든 물리 테이블에는 `created_at TIMESTAMPTZ`가 있다. View에는 별도 PK를 만들지 않는다.
 - `→`는 FK다. PK와 같은 타입을 쓴다. `V`는 `dataset_version_id BIGINT → metadata.dataset_version`, `Q`는 `period_id BIGINT → core.period`다. Q는 분기만 허용한다(적재 검증). `U(...)`는 UNIQUE, `XOR`는 정확히 한 쪽만 존재하는 CHECK다. 참조 삭제는 RESTRICT가 기본이다. 키·내용 정정은 새 버전으로 만들며, 실행 상태와 게시 효력 종료 기록은 이력 보존을 전제로 갱신한다.
 - 식별 코드·분류·URI·해시는 TEXT로 보존한다. 코드의 선행 0은 유지하고 필수 키의 빈 문자열은 거부한다. 고정 분류는 TEXT + CHECK다. 타입을 생략한 이름·버전·상태·참조 문자열·사유·범위 키는 TEXT다. 해시는 SHA-256이 기본이다. `T`는 UTC 기준 TIMESTAMPTZ, `D`는 한국 영업일 DATE, `N`은 유한한 NUMERIC, `I`는 INTEGER다. 원천 KST 시각은 시간대를 보존해 변환하고 날짜만 있는 증거에 임의 시각을 붙이지 않는다.
-- 원화는 BIGINT(만원은 정확히 ×10,000), 면적 ㎡·거리 m·단가 KRW/㎡·비율은 N이다. 실제 건수는 0 이상 정수다. 합계는 범위를 확인하고 필요 시 정확한 N을 쓴다. 비율 0.05는 5%, %p는 별도 `_change_pp`다. 음수 층·증감률을 허용한다. 고정 소수 자릿수는 [S01](decision-register.md) 실측 전 강제하지 않는다. BIGINT·NUMERIC 외부 표현은 [계약 03](../contracts/contracts-01-06.md#03-data-type--unit)의 문자열 기준을 유지한다.
+- 원화는 BIGINT(만원은 정확히 ×10,000), 면적 ㎡·거리 m·단가 KRW/㎡·비율은 N이다. 실제 건수는 0 이상 정수다. 합계는 범위를 확인하고 필요 시 정확한 N을 쓴다. 비율 0.05는 5%, %p는 별도 `_change_pp`다. 음수 층·증감률을 허용한다. 고정 소수 자릿수는 [S01](../contracts/decision-register.md) 실측 전 강제하지 않는다. BIGINT·NUMERIC 외부 표현은 [계약 03](../contracts/contracts-01-06.md#03-data-type--unit)의 문자열 기준을 유지한다.
 
 ## A · 출처와 재현
 

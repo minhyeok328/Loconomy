@@ -1,6 +1,6 @@
 # 물리 ERD · Loconomy
 
-[목차](README.md) · [컬럼과 제약](table-specification.md) · [검수표](validation-strategy.md)
+[목차](README.md) · [컬럼과 제약](table-specification.md) · [DB 불변조건](validation-strategy.md)
 
 PostgreSQL 한 DB에서 PostGIS를 사용하고 책임별로 다섯 스키마를 둔다. 아래 그림은 같은 테이블을 대문자로 표시한다. 왼쪽 `||`는 자식당 부모 하나, `o|`는 부모가 없거나 하나, 오른쪽 `o{`는 부모당 자식 0개 이상, `o|`는 최대 하나다. 주요 FK를 표시하며, 반복되는 버전·기간 FK와 과제별 조건은 표 명세를 따른다. **관계선은 합계가 보존되는 JOIN을 보증하지 않는다.**
 

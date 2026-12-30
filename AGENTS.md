@@ -13,7 +13,7 @@ Loconomy는 서울의 주거·상업 시장을 공간·시간으로 연결해 �
 - 대용량 CSV, JSON, 로그, Notebook의 전체 내용을 컨텍스트에 로드하지 않습니다. 데이터 분석은 필요한 컬럼, 샘플, 집계 및 프로파일링 결과를 중심으로 수행합니다.
 - 현재 TASK에 적용되는 서비스 범위와 기준은 [MVP 범위](docs/planning/mvp-scope.md), [기능 요구사항](docs/planning/functional-requirements.md), [검수 기준](docs/planning/acceptance-criteria.md)을 확인합니다. 나머지 기획·설계 문서는 [README](README.md#개발-전-문서)에서 찾습니다.
 - Data Contract 작업은 [TASK-003 계약 인덱스](docs/data/contracts/README.md)에서 승인 상태·Milestone별 CORE/EXTENSION·미결 근거를 확인합니다. 01~12는 승인된 논리 계약이며 실측 및 물리 구현은 별도입니다. 물리 ERD·API는 계약과 구분합니다.
-- 기존 결정은 [의사결정 기록](docs/architecture/decision-log.md)과 관련 설계 문서에서 확인합니다. TASK에 해당하는 [시스템 아키텍처](docs/architecture/system-architecture.md), [데이터 흐름](docs/architecture/data-flow.md), [모듈 경계](docs/architecture/module-boundaries.md)를 검토합니다.
+- 기존 결정은 [의사결정 기록](docs/architecture/decision-log.md)과 관련 설계 문서에서 확인합니다. TASK에 해당하는 [시스템 아키텍처와 데이터 흐름](docs/architecture/system-architecture.md)를 검토합니다.
 
 ## 작업 범위와 자원 사용
 
@@ -25,7 +25,7 @@ Loconomy는 서울의 주거·상업 시장을 공간·시간으로 연결해 �
 
 ## 구현 원칙
 
-- Next.js App Router·React·TypeScript strict, MapLibre GL JS, FastAPI·Pydantic·OpenAPI, PostgreSQL·PostGIS·SQLAlchemy, Python ETL과 MLflow를 구현 기준으로 삼습니다. 세부 도구와 검토 중인 항목은 [기술 스택](docs/design/tech-stack.md)을 따릅니다.
+- Next.js App Router·React·TypeScript strict, MapLibre GL JS, FastAPI·Pydantic·OpenAPI, PostgreSQL·PostGIS·SQLAlchemy, Python ETL과 MLflow를 구현 기준으로 삼습니다. 채택한 도구와 용도은 [기술 스택](docs/design/tech-stack.md)을 따릅니다.
 - 로컬 우선, 모노레포, 모듈러 모놀리스, 도메인별 책임과 API-first 계약을 유지합니다. 배포 환경은 전체 서비스 완성과 실측 뒤 결정합니다. MVP의 분산 인프라·별도 Feature Store는 도입 범위 밖입니다.
 - [마일스톤](docs/planning/mvp-scope.md#개발-마일스톤)에서 작업의 범위·선행 조건을 확인합니다. Project Phase 06~09는 수직 기능 단위로 반복합니다. v0.x는 Preview이며 v1.0은 [Release Quality Gate](docs/planning/acceptance-criteria.md#품질-검증-gate)로 판정합니다.
 - 기존 모듈과 계약을 재사용하고 생산자와 소비자의 책임을 분리합니다. 공통 패키지는 여러 실행 단위에 필요한 계약·타입 중심으로 유지합니다. 타입·입력을 경계에서 검증하고 변경 범위에 해당하는 실패·재실행·동시성 흐름을 확인합니다.

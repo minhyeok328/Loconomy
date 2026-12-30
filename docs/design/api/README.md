@@ -1,6 +1,6 @@
 # TASK-005 · REST API와 데이터 응답 계약
 
-[Issue #6](https://github.com/minhyeok328/Loconomy/issues/6) · [OpenAPI 3.1 계약](openapi.json) · [검토 기록](validation.md)
+[Issue #6](https://github.com/minhyeok328/Loconomy/issues/6) · [OpenAPI 3.1 계약](openapi.json)
 
 지도에서 본 값과 상세가 같은 관측·게시 기준을 써야 한다. 자료가 없는 것과 값이 0인 것을 구별하고, 승인되지 않은 예측은 브라우저까지 보내지 않는다. 이 문서는 구현 기준이다. FastAPI·UI·ETL·마이그레이션 구현, 모델 승인, 공개 배포가 아니다.
 
@@ -101,4 +101,4 @@
 
 ## 증거가 더 필요한 결정
 
-원천 Gate는 PARTIALLY_VERIFIED다. 과거 경계/시점별 정합, 개별 부동산 식별, 좌표와 용도별 이용 조건, 수치 precision과 저표본 기준, 모델·필수 승인 범위, 경계 전송·공간 조회 성능은 [물리 설계 미결정 등록부](../../data/schema/decision-register.md), [논리 계약 미결정 등록부](../../data/contracts/decision-register.md)에 따른다. 실측 항목을 전역 기본값으로 확정하지 않는다. 이 문서에는 새 데이터 해석·모델 승인 정책·MVP 범위 변경이 없다.
+원천 Gate는 PARTIALLY_VERIFIED다. 과거 경계/시점별 정합, 개별 부동산 식별, 좌표와 용도별 이용 조건, 수치 precision과 저표본 기준, 모델·필수 승인 범위, 경계 전송·공간 조회 성능은 [미결정 사항](../../data/contracts/decision-register.md)에 따른다. 실측 항목을 전역 기본값으로 확정하지 않는다. 이 문서에는 새 데이터 해석·모델 승인 정책·MVP 범위 변경이 없다.

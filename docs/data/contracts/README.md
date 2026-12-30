@@ -21,7 +21,7 @@ Loconomy는 **서울의 주거·상업 시장을 각 원천 Grain 그대로 보�
 | 11 | Prediction | ACCEPTED | [08~12](contracts-08-12.md#11-prediction) |
 | 12 | Publication | ACCEPTED | [08~12](contracts-08-12.md#12-publication) |
 
-**01~12 논리 계약 승인 완료.** 실제 데이터·모델 검증 및 물리 구현과 구분한다. DEC-18~20은 [결정 등록부](decision-register.md)에 기록한다.
+**01~12 논리 계약 승인 완료.** 실제 데이터·모델 검증 및 물리 구현과 구분한다. DEC-18~20의 관측값 선택, 학습 라벨과 부분 게시 규칙은 [계약 08~12](contracts-08-12.md)를 따른다.
 
 ## 결정 상태 vs 구현 우선순위
 
@@ -51,8 +51,8 @@ Loconomy는 **서울의 주거·상업 시장을 각 원천 Grain 그대로 보�
 1. [계약 01~06](contracts-01-06.md) — 이미 승인된 불변 조건과 미정 물리 결정.
 2. [계약 07](aggregation.md) — Core/Extension을 분리한 지표·집계 정책.
 3. [계약 08~12](contracts-08-12.md) — 결측·계보·Feature·Prediction·Publication.
-4. [미결정·근거 등록부](decision-register.md) — `status`, `decision_due`, `required_evidence`; 실제 증거가 있을 때만 상태 변경.
+4. [미결정·근거 등록부](decision-register.md) — 상태, 결정 시점, 필요한 근거; 실제 증거가 있을 때만 상태 변경.
 5. [원천 데이터 사전](../data-dictionary.md), [상업 검증 근거](../commercial-evidence.md), [타당성 보고서](../data-feasibility-report.md) — 실측/공식 문서 근거. 이 계약은 원천 스키마 자체를 변경하지 않는다.
 6. [데이터 설계](../../design/data-design.md), [의사결정 기록](../../architecture/decision-log.md), [마일스톤](../../planning/mvp-scope.md) — 기존 상위 결정. 모순이 발견되면 해당 문서와 본 계약을 함께 조정한다.
 
-TASK-002 원천 검증의 Gate는 `PARTIALLY_VERIFIED`이며, 공식 과거 버전, 주소·건축물 정밀 연결, 일부 좌표/경계, 이용 조건 등은 아직 완전 검증되지 않았다. 승인한 논리 계약을 구체화한 [TASK-004 물리 설계](../schema/README.md)와 [실측 미결정 항목](../schema/decision-register.md)을 함께 확인한다.
+TASK-002 원천 검증의 Gate는 `PARTIALLY_VERIFIED`이며, 공식 과거 버전, 주소·건축물 정밀 연결, 일부 좌표/경계, 이용 조건 등은 아직 완전 검증되지 않았다. 승인한 논리 계약을 구체화한 [TASK-004 물리 설계](../schema/README.md)를 확인한다.

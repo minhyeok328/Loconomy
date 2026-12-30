@@ -1,5 +1,11 @@
 # TASK-002 Data Feasibility Report
 
+**TASK-002 판정은 `PARTIALLY_VERIFIED`입니다.** 성동구 매매 18건을 필지만으로 건축물 표제부와 연결하자 304행으로 늘었습니다. 단지 후보를 좁혀도 거래한 건물을 특정하기 어렵습니다. 당시 경계와 공개 시점도 추가 확인이 필요합니다.
+
+[실제 결합 검증](#2-실제-결합-검증) · [후속 M01 적재 결과](task-008-m01-evidence.md)
+
+---
+
 ## K-apt 15058453 기본정보 재검증
 
 **2026-12-10 KST · 승인 후 단건 확인.** R1에서 HTTP 403이었던 S2의 동일 코드를 재조회해 HTTP 200·내부 코드 `00`·단지 1건을 확인했습니다. 아래 R1 표의 기본정보 403은 당시 기록입니다. 나머지 API와 원천은 기존 증거를 재사용했습니다. [수집 Manifest](../../data/manifests/task-002-r1-kapt-basic-recheck.json) · [재검증 증거](residential-facilities-macro-evidence.md#k-apt-15058453-기본정보-재검증)
@@ -75,7 +81,7 @@ Track A 분석에는 지연 가정과 당시 버전 부재를 함께 기록합�
 
 Notebook 03의 코드 셀 7개를 실행했습니다. 원본 144개(기존 77개와 R1 신규 67개)의 크기·SHA-256·Git 제외 여부, 기존 Notebook과 분석 자료 보존, 내부 링크 143개, `git diff --check`를 확인했습니다. 세 환경변수의 존재와 신규 산출물·응답에 키가 포함되지 않았음을 확인했습니다. 서울 인증, 승인이 거절된 조회, 2026 전체 및 시점별 공간 매핑은 부분 검증 또는 차단으로 기록했습니다.
 
-**Phase 04-00 · 2026-12-09(KST).** 서울 2021~2025 완결 기간과 2026년 최신 가용 자료가 목표입니다. 실제 관측·프로파일 범위는 [출처 카탈로그](source-catalog.md), [원천 스키마](source-schema.md), [Notebook](../../notebooks/02_source_profiling.ipynb)에 기록했습니다. 자료에 있는 과거 분기와 그 당시 입수 가능했던 버전을 구분합니다. [DEC-08/13](../architecture/decision-log.md#task-001-r1-정책-추적)
+**Phase 04-00 · 2026-12-09(KST).** 서울 2021~2025 완결 기간과 2026년 최신 가용 자료가 목표입니다. 실제 관측·프로파일 범위는 [출처 카탈로그](source-catalog.md), [원천 스키마](source-schema.md), [Notebook](../../notebooks/02_source_profiling.ipynb)에 기록했습니다. 자료에 있는 과거 분기와 그 당시 입수 가능했던 버전을 구분합니다. [시점 검증](../architecture/decision-log.md#adr-005) · [원천 타당성](../architecture/decision-log.md#adr-016)
 
 ## 1. 실제 확보 범위
 

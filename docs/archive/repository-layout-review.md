@@ -1,6 +1,6 @@
 # TASK-006 · 구조 설계 검토 기록
 
-[모노레포 구조](repository-layout.md) · [Issue #7](https://github.com/minhyeok328/Loconomy/issues/7)
+[모노레포 구조](../architecture/repository-layout.md) · [Issue #7](https://github.com/minhyeok328/Loconomy/issues/7)
 
 ## 검토 결과
 
