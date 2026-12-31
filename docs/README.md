@@ -7,10 +7,10 @@
 | 작업 | 확인된 상태 |
 | --- | --- |
 | [TASK-007 #8](https://github.com/minhyeok328/Loconomy/issues/8) · 개발 환경 | 완료. 로컬 실행·검증 기반을 마련했습니다. |
-| 웹 첫 화면 | [성수동 지도 실행 및 화면 범위](design/ui-ux-design.md#확정한-지도-화면). 실제 배경 지도와 개발 전용 예시 지표를 구분합니다. |
 | [TASK-008 #9](https://github.com/minhyeok328/Loconomy/issues/9) · 첫 ETL | 확보한 M01 원천 검증 완료. 당시 공간 매핑·가용성을 입증하지 못한 관측은 원천 Fact로 남깁니다. [검증 기록](data/task-008-m01-evidence.md) |
 | [TASK-009 #10](https://github.com/minhyeok328/Loconomy/issues/10) · EDA와 예측 연구 | [EDA·실험 결론](ml/task-009-eda-summary.md)을 정리했습니다. 이슈는 열려 있고, 실측 Track B와 2025년 최종 평가·서비스 모델 승인은 남아 있습니다. |
 | [TASK-010 #11](https://github.com/minhyeok328/Loconomy/issues/11) · 관측 API | [관측 API 검증](design/api/task-010-observation-verification.md): 지역 검색·관측 지도·상세의 게시 데이터 조회를 합성 PostGIS에서 확인했습니다. 실제 서울 자료·건별 매매·승인된 예측은 아직 제공하지 않습니다. |
+| [TASK-011 #12](https://github.com/minhyeok328/Loconomy/issues/12) · 지도 화면 | [성수동 지도](design/ui-ux-design.md#확정한-지도-화면)에서 지역 검색·상세·비교를 구현했습니다. 개발 서버에서는 예시 지표를 사용하며, 실자료 화면은 별도 로컬 환경에서 검토 중입니다. |
 
 ## 처음 읽는 순서
 
